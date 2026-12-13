@@ -144,6 +144,28 @@ Prerequisites: `gh` (authenticated), `bun`, `git`, and Python 3. The
 deployed demo's title comes from the workflow's `VITE_APP_TITLE` (see
 Deploy above) — `--title` in the script only affects its local build check.
 
+## Video (HyperFrames)
+
+`scripts/make_video.py` turns the active preset's `public/apps.json` into a
+HyperFrames film (1920×1080): title/stats → lowest-rated apps → complaint
+themes → verbatim quality-ranked review quotes → outro. Demo identity is
+passed in (`--title`/`--subtitle`/`--site-line`), never hardcoded.
+
+```sh
+python3 scripts/make_video.py --title "eRupee Voice" \
+  --subtitle "What India says about its CBDC apps" \
+  --site-line "ccagentorg.github.io/uservoice" \
+  --out video-projects/erupee-voice
+cd video-projects/erupee-voice
+npx hyperframes preview    # edit in Studio / the HyperFrames desktop app
+npx hyperframes render --quality draft -o renders/erupee-voice.mp4
+```
+
+Agent workflow + editorial rules (verbatim-quote selection, reading-time
+holds, deliberate silence for muted lobby screens): see
+[`skills/uservoice-video/SKILL.md`](./skills/uservoice-video/SKILL.md).
+Renders are gitignored — regenerate from data instead of committing MP4s.
+
 ## Limitations
 
 - Data is a build-time snapshot — the site does **not** scrape at runtime.

@@ -143,7 +143,8 @@ Done for a demo instance (e.g. eRupee Voice) when **all** of these hold:
 
 - **Now (v1):** split done, generic UI, fetcher script with swappable
   scraper/gplayapi backends, AgriStack + eRupee Voice presets, 1-click demo
-  prompts on the dashboard.
+  prompts on the dashboard, HyperFrames video generation from `apps.json`
+  (`scripts/make_video.py` + `skills/uservoice-video/`).
 - **Next:** scheduled data refresh (GitHub Actions cron committing
   `public/apps.json`); review filters in the UI (rating, date, language,
   app) on the rotator; per-app detail linking from dashboard row to that
