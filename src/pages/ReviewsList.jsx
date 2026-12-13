@@ -100,7 +100,7 @@ export default function ReviewsList() {
         appsRef.current = meta;
         setApps([...meta]);
         setLoading(false);
-        if (!e.parquet) { // legacy JSON: reviews are already in meta
+        if (!e.parquet && !e.parquetDir) { // legacy JSON: reviews are already in meta
           meta.forEach((_, i) => loadedRef.current.add(i));
           setLoadedCount(meta.reduce((s, a) => s + (a.reviews?.length || 0), 0));
           return;

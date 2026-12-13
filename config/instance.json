@@ -8,8 +8,8 @@
       "subtitle": "What India says about its CBDC apps",
       "preset": "config/presets/erupee.json",
       "appsData": "data/erupee-apps.json",
-      "parquet": "data/erupee.parquet",
-      "maxReviewsPerApp": 2000
+      "maxReviewsPerApp": 2000,
+      "parquetDir": "data/erupee"
     },
     {
       "id": "aeps",
@@ -17,8 +17,8 @@
       "subtitle": "BHIM Aadhaar (AePS) apps from Indian banks, in users' own words",
       "preset": "config/presets/aeps.json",
       "appsData": "data/aeps-apps.json",
-      "parquet": "data/aeps.parquet",
-      "maxReviewsPerApp": 2000
+      "maxReviewsPerApp": 2000,
+      "parquetDir": "data/aeps"
     },
     {
       "id": "upi",
@@ -26,8 +26,8 @@
       "subtitle": "What India says about its UPI apps",
       "preset": "config/presets/upi.json",
       "appsData": "data/upi-apps.json",
-      "parquet": "data/upi.parquet",
-      "maxReviewsPerApp": 2000
+      "maxReviewsPerApp": 2000,
+      "parquetDir": "data/upi"
     },
     {
       "id": "lending",
@@ -35,8 +35,8 @@
       "subtitle": "What borrowers say about loan apps in India",
       "preset": "config/presets/lending.json",
       "appsData": "data/lending-apps.json",
-      "parquet": "data/lending.parquet",
-      "maxReviewsPerApp": 2000
+      "maxReviewsPerApp": 2000,
+      "parquetDir": "data/lending"
     },
     {
       "id": "investment",
@@ -44,8 +44,8 @@
       "subtitle": "What investors say about mutual-fund, stock and digital-gold apps",
       "preset": "config/presets/investment.json",
       "appsData": "data/investment-apps.json",
-      "parquet": "data/investment.parquet",
-      "maxReviewsPerApp": 2000
+      "maxReviewsPerApp": 2000,
+      "parquetDir": "data/investment"
     },
     {
       "id": "insurance",
@@ -53,8 +53,8 @@
       "subtitle": "What policyholders say about insurance apps in India",
       "preset": "config/presets/insurance.json",
       "appsData": "data/insurance-apps.json",
-      "parquet": "data/insurance.parquet",
-      "maxReviewsPerApp": 2000
+      "maxReviewsPerApp": 2000,
+      "parquetDir": "data/insurance"
     }
   ]
 }

@@ -150,7 +150,7 @@ export default function Reviews() {
           poolRef.current = p;
           setLoading(false);
         };
-        if (!entry.parquet) { // legacy JSON: reviews already in meta
+        if (!entry.parquet && !entry.parquetDir) { // legacy JSON: reviews already in meta
           publish(meta);
           return;
         }

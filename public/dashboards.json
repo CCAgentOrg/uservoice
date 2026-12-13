@@ -5,7 +5,6 @@
   "subtitle": "What India says about its CBDC apps",
   "data": "data/erupee-apps.json",
   "appsData": "data/erupee-apps.json",
-  "parquet": "data/erupee.parquet",
   "preset": "config/presets/erupee.json",
   "source": "scraper",
   "appCount": 24,
@@ -48,7 +47,8 @@
    ],
    "newest": "2026-12-12T12:32:45Z",
    "oldest": "2022-12-05T10:02:12Z"
-  }
+  },
+  "parquetDir": "data/erupee"
  },
  {
   "id": "aeps",
@@ -56,7 +56,6 @@
   "subtitle": "BHIM Aadhaar (AePS) apps from Indian banks, in users' own words",
   "data": "data/aeps-apps.json",
   "appsData": "data/aeps-apps.json",
-  "parquet": "data/aeps.parquet",
   "preset": "config/presets/aeps.json",
   "source": "scraper",
   "appCount": 48,
@@ -99,7 +98,8 @@
    ],
    "newest": "2026-12-12T12:22:03Z",
    "oldest": "2017-09-12T15:26:48Z"
-  }
+  },
+  "parquetDir": "data/aeps"
  },
  {
   "id": "upi",
@@ -107,7 +107,6 @@
   "subtitle": "What India says about its UPI apps",
   "data": "data/upi-apps.json",
   "appsData": "data/upi-apps.json",
-  "parquet": "data/upi.parquet",
   "preset": "config/presets/upi.json",
   "source": "scraper",
   "appCount": 50,
@@ -150,7 +149,8 @@
    ],
    "newest": "2026-12-12T12:34:49Z",
    "oldest": "2016-08-29T16:43:06Z"
-  }
+  },
+  "parquetDir": "data/upi"
  },
  {
   "id": "lending",
@@ -158,7 +158,6 @@
   "subtitle": "What borrowers say about loan apps in India",
   "data": "data/lending-apps.json",
   "appsData": "data/lending-apps.json",
-  "parquet": "data/lending.parquet",
   "preset": "config/presets/lending.json",
   "source": "scraper",
   "appCount": 50,
@@ -201,7 +200,8 @@
    ],
    "newest": "2026-12-12T12:36:06Z",
    "oldest": "2024-02-18T06:56:49Z"
-  }
+  },
+  "parquetDir": "data/lending"
  },
  {
   "id": "investment",
@@ -209,7 +209,6 @@
   "subtitle": "What investors say about mutual-fund, stock and digital-gold apps",
   "data": "data/investment-apps.json",
   "appsData": "data/investment-apps.json",
-  "parquet": "data/investment.parquet",
   "preset": "config/presets/investment.json",
   "source": "scraper",
   "appCount": 50,
@@ -252,7 +251,8 @@
    ],
    "newest": "2026-12-12T12:36:40Z",
    "oldest": "2020-12-28T08:02:40Z"
-  }
+  },
+  "parquetDir": "data/investment"
  },
  {
   "id": "insurance",
@@ -260,7 +260,6 @@
   "subtitle": "What policyholders say about insurance apps in India",
   "data": "data/insurance-apps.json",
   "appsData": "data/insurance-apps.json",
-  "parquet": "data/insurance.parquet",
   "preset": "config/presets/insurance.json",
   "source": "scraper",
   "appCount": 50,
@@ -303,6 +302,7 @@
    ],
    "newest": "2026-12-12T12:37:30Z",
    "oldest": "2015-12-07T05:26:03Z"
-  }
+  },
+  "parquetDir": "data/insurance"
  }
 ]

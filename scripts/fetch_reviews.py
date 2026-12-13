@@ -31,7 +31,7 @@ Multi-dashboard instances:
     python3 scripts/fetch_reviews.py --instance config/instance.json --all-reviews
 fetches every dashboard preset listed in the instance file and publishes,
 per dashboard, <stem>-apps.json (metadata + summaries, no reviews) and
-<stem>.parquet (flattened reviews, snappy; needs pyarrow, else a JSON
+<stem>/<appId>.parquet per app (snappy; needs pyarrow, else a JSON
 fallback), plus the public/dashboards.json manifest the site switches on.
 Single-preset mode still writes plain JSON to --out.
 
@@ -314,9 +314,10 @@ def list_summary(apps):
 def write_dashboard_outputs(apps, stem, public_dir):
     """Write one dashboard's published outputs under public/:
     <stem>-apps.json (app metadata + per-app summary, NO reviews — this
-    is all the apps dashboard needs) and <stem>.parquet (flattened
-    reviews, snappy + dictionary encoded, read client-side via WASM
-    codecs). Without pyarrow, falls back to a single full JSON file.
+    is all the apps dashboard needs) and <stem>/<appId>.parquet per app
+    (flattened reviews, snappy + dictionary encoded, read client-side
+    via WASM codecs; per-app files so static gzip hosting needs no
+    byte-range reads). Without pyarrow, falls back to a single JSON file.
     Returns (apps_data_rel, parquet_rel_or_None) relative to public/."""
     apps_meta = [{k: v for k, v in a.items() if k != "reviews"}
                  | {"summary": app_summary(a)} for a in apps]
@@ -343,28 +344,32 @@ def write_dashboard_outputs(apps, stem, public_dir):
         ("title", pa.string()), ("text", pa.string()),
     ])
     columns = list(schema.names)
-    parquet_path = stem.with_suffix(".parquet")
-    # One row group per app (in apps order): the client can range-read a
-    # single app's reviews on demand without downloading the whole file.
-    with pq.ParquetWriter(str(parquet_path), schema, compression="snappy",
-                          use_dictionary=True, write_statistics=True) as writer:
-        for a in apps:
-            cols = {name: [] for name in columns}
-            for r in a.get("reviews") or []:
-                cols["app_id"].append(a["appId"])
-                cols["app_name"].append(a.get("name"))
-                cols["state"].append(a.get("state"))
-                cols["category"].append(a.get("category"))
-                cols["id"].append(r.get("id"))
-                cols["user_name"].append(r.get("userName"))
-                cols["date"].append(r.get("date"))
-                cols["score"].append(r.get("score"))
-                cols["score_text"].append(r.get("scoreText"))
-                cols["url"].append(r.get("url"))
-                cols["title"].append(r.get("title"))
-                cols["text"].append(r.get("text"))
-            writer.write_table(pa.table(cols, schema=schema))
-    return apps_rel, str(parquet_path.relative_to(public_dir))
+    # One Parquet FILE per app (public/data/<stem>/<appId>.parquet):
+    # the client fetches only the apps it shows (on-demand), and plain
+    # whole-file GETs work on gzip static hosting where byte-range
+    # reads against a gzipped Parquet stream would corrupt offsets.
+    out_dir = stem.parent / stem.name
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for a in apps:
+        cols = {name: [] for name in columns}
+        for r in a.get("reviews") or []:
+            cols["app_id"].append(a["appId"])
+            cols["app_name"].append(a.get("name"))
+            cols["state"].append(a.get("state"))
+            cols["category"].append(a.get("category"))
+            cols["id"].append(r.get("id"))
+            cols["user_name"].append(r.get("userName"))
+            cols["date"].append(r.get("date"))
+            cols["score"].append(r.get("score"))
+            cols["score_text"].append(r.get("scoreText"))
+            cols["url"].append(r.get("url"))
+            cols["title"].append(r.get("title"))
+            cols["text"].append(r.get("text"))
+        pq.write_table(pa.table(cols, schema=schema),
+                       out_dir / f"{a['appId']}.parquet",
+                       compression="snappy", use_dictionary=True,
+                       write_statistics=True)
+    return apps_rel, str(out_dir.relative_to(public_dir))
 
 
 class FetchConfigError(Exception):
@@ -484,7 +489,7 @@ def main(argv=None):
                 print(f"skip dashboard {d.get('id')}: no apps fetched", file=sys.stderr)
                 continue
             # Published outputs per dashboard: <stem>-apps.json (metadata +
-            # per-app summary, no reviews) and <stem>.parquet (reviews).
+            # per-app summary, no reviews) and <stem>/<appId>.parquet (reviews).
             # The instance entry's appsData/data names the apps file; the
             # stem is its basename minus a trailing "-apps".
             rel = Path(d.get("appsData") or d["data"])
@@ -498,7 +503,7 @@ def main(argv=None):
                 "subtitle": d.get("subtitle", ""),
                 "data": apps_rel,
                 "appsData": apps_rel,
-                "parquet": parquet_rel,
+                "parquetDir": parquet_rel,
                 "preset": d["preset"],
                 "source": source,
                 "appCount": len(apps),

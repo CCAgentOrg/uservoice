@@ -440,10 +440,23 @@ def load_apps(data_arg):
         manifest_path = ROOT / "public/dashboards.json"
         if manifest_path.exists():
             entry = json.loads(manifest_path.read_text())[0]
-            rel = entry.get("parquet") or entry.get("data")
+            rel = entry.get("parquetDir") or entry.get("parquet") or entry.get("data")
             path = ROOT / "public" / rel
         else:
             path = ROOT / "public/apps.json"
+    if path.is_dir():
+        # Per-app Parquet directory: <stem>/<appId>.parquet + <stem>-apps.json
+        import pyarrow.parquet as pq
+
+        apps = json.loads((path.parent / (path.name + "-apps.json")).read_text())
+        for app in apps:
+            rows = pq.read_table(path / f"{app['appId']}.parquet").to_pylist()
+            app["reviews"] = [{
+                "id": r["id"], "userName": r["user_name"], "date": r["date"],
+                "score": r["score"], "scoreText": r["score_text"],
+                "url": r["url"], "title": r["title"], "text": r["text"],
+            } for r in rows]
+        return apps
     if path.suffix == ".parquet":
         import pyarrow.parquet as pq
 

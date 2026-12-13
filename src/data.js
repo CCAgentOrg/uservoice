@@ -54,6 +54,18 @@ function rowToReview(r) {
 export async function fetchAppReviews(entry, appsMeta, appIndex) {
   const app = appsMeta?.[appIndex];
   if (!app) return [];
+  const [{ parquetReadObjects, asyncBufferFromBlob, asyncBufferFromUrl }, { compressors }] =
+    await Promise.all([import("hyparquet"), import("hyparquet-compressors")]);
+  if (entry?.parquetDir) {
+    // One Parquet file per app: a plain GET (gzip-safe on static hosting,
+    // unlike byte-range reads against a gzipped stream).
+    const res = await fetch(`${BASE_URL}${entry.parquetDir}/${app.appId}.parquet`);
+    if (!res.ok) throw new Error(`HTTP ${res.status} for ${app.appId}.parquet`);
+    const rows = await parquetReadObjects({
+      file: asyncBufferFromBlob(await res.blob()), compressors,
+    });
+    return rows.map(rowToReview);
+  }
   const expected = app.summary?.reviewCount;
   if (!entry?.parquet || expected == null) {
     const apps = await fetchApps(entry);
@@ -62,8 +74,6 @@ export async function fetchAppReviews(entry, appsMeta, appIndex) {
   if (expected === 0) return [];
   let start = 0;
   for (let i = 0; i < appIndex; i++) start += appsMeta[i].summary?.reviewCount || 0;
-  const [{ parquetReadObjects, asyncBufferFromUrl }, { compressors }] =
-    await Promise.all([import("hyparquet"), import("hyparquet-compressors")]);
   const file = await asyncBufferFromUrl({ url: `${BASE_URL}${entry.parquet}` });
   const rows = await parquetReadObjects({
     file, compressors, rowStart: start, rowEnd: start + expected,
@@ -73,7 +83,7 @@ export async function fetchAppReviews(entry, appsMeta, appIndex) {
 
 export async function fetchReviewsData(entry) {
   const apps = await fetchApps(entry);
-  if (!entry?.parquet) return apps;
+  if (!entry?.parquet && !entry?.parquetDir) return apps;
   for (let i = 0; i < apps.length; i++) {
     try {
       apps[i].reviews = await fetchAppReviews(entry, apps, i);
