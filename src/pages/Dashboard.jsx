@@ -147,7 +147,8 @@ export default function Dashboard() {
     });
   };
 
-  const totalInstalls = useMemo(() => apps.reduce((s, a) => s + (a.maxInstalls || 0), 0), [apps]);
+  const totalInstalls = useMemo(
+    () => apps.reduce((s, a) => s + (a.maxInstalls || a.minInstalls || 0), 0), [apps]);
   const totalReviews = useMemo(
     () => apps.reduce((s, a) => s + (a.summary?.reviewCount ?? a.reviews?.length ?? 0), 0), [apps]);
 

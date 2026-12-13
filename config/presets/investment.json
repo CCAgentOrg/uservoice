@@ -1,0 +1,206 @@
+{
+  "_comment": "UserVoice preset: Investment Voice \u2014 Investment apps from the inventory (query in mutual fund/stock market/digital gold), ranked by installs, top 50. Source: banking-apps-india inventory (data/expansion/universe.json); installs from inventory or gplayapi metadata. Source=scraper so --all-reviews paginates past the deployed gplayapi 500/app ceiling.",
+  "source": "scraper",
+  "apps": [
+    {
+      "appId": "com.nextbillion.groww",
+      "category": "mutual-fund"
+    },
+    {
+      "appId": "com.msf.angelmobile",
+      "category": "mutual-fund"
+    },
+    {
+      "appId": "com.tradingview.tradingviewapp",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.fusionmedia.investing",
+      "category": "stocks"
+    },
+    {
+      "appId": "in.upstox.app",
+      "category": "mutual-fund"
+    },
+    {
+      "appId": "com.dhan.live",
+      "category": "stocks"
+    },
+    {
+      "appId": "in.indwealth",
+      "category": "mutual-fund"
+    },
+    {
+      "appId": "com.yahoo.mobile.client.android.finance",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.kotak.neo",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.paytmmoney",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.smartspends",
+      "category": "mutual-fund"
+    },
+    {
+      "appId": "com.zerodha.kite3",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.indiainfoline",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.fivepaisa.trade",
+      "category": "mutual-fund"
+    },
+    {
+      "appId": "com.bloomberg.android.plus",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.phonepe.stockbroking",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.divum.MoneyControl",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.tmj.digigold_v7",
+      "category": "digital-gold"
+    },
+    {
+      "appId": "com.cnbc.client",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.finternet.plutus",
+      "category": "digital-gold"
+    },
+    {
+      "appId": "com.sbi.mf",
+      "category": "mutual-fund"
+    },
+    {
+      "appId": "com.tiim.goforexx24",
+      "category": "stocks"
+    },
+    {
+      "appId": "app.bachatt.customer",
+      "category": "mutual-fund"
+    },
+    {
+      "appId": "com.axismf.investorapp",
+      "category": "mutual-fund"
+    },
+    {
+      "appId": "in.crowdware.one",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.twelve.club",
+      "category": "digital-gold"
+    },
+    {
+      "appId": "in.stockedge.app",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.aaritya.sahi_trade_app",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.KCamsApp",
+      "category": "mutual-fund"
+    },
+    {
+      "appId": "com.msf.sbicap.securities",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.zerodha.coin",
+      "category": "mutual-fund"
+    },
+    {
+      "appId": "com.moi",
+      "category": "digital-gold"
+    },
+    {
+      "appId": "money.powerup.uni.invest.app",
+      "category": "mutual-fund"
+    },
+    {
+      "appId": "com.scripbox.takecharge",
+      "category": "mutual-fund"
+    },
+    {
+      "appId": "com.threeinvesteers.app",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.prorealtime.prtmobile",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.nextgenmf.investor",
+      "category": "mutual-fund"
+    },
+    {
+      "appId": "com.msf.emt.mobile",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.gooogle.android.kuvera.app",
+      "category": "mutual-fund"
+    },
+    {
+      "appId": "com.utimutualfunds.utimutualfund",
+      "category": "mutual-fund"
+    },
+    {
+      "appId": "com.tiim.tradinggame",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.finwizard.fisdom",
+      "category": "mutual-fund"
+    },
+    {
+      "appId": "com.hdfcfund.investor",
+      "category": "mutual-fund"
+    },
+    {
+      "appId": "com.seekingalpha.webwrapper",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.godbtech.reliancemf",
+      "category": "mutual-fund"
+    },
+    {
+      "appId": "com.etrade.mobilepro.activity",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.brightdigigold.customer",
+      "category": "digital-gold"
+    },
+    {
+      "appId": "com.jilaba.pothys_digigold",
+      "category": "digital-gold"
+    },
+    {
+      "appId": "ai.wizely.android",
+      "category": "digital-gold"
+    },
+    {
+      "appId": "com.iPruAMC",
+      "category": "mutual-fund"
+    }
+  ]
+}

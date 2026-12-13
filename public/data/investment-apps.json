@@ -1,0 +1,2240 @@
+[
+ {
+  "appId": "com.nextbillion.groww",
+  "name": "Groww Stocks, Mutual Fund, IPO",
+  "state": null,
+  "category": "mutual-fund",
+  "installs": "100,000,000+",
+  "minInstalls": 100000000,
+  "maxInstalls": null,
+  "score": 4.790324,
+  "ratingsCount": 2604610,
+  "developerEmail": "support@groww.in",
+  "icon": "https://play-lh.googleusercontent.com/dG1q2wx6Nk3aN6FIna144DYXI51P1cnbmBSRSvxKMZcZEDXcBv1-clSpc_PgjsE-UkGUCmX1kvRF-D443l3e",
+  "url": "https://play.google.com/store/apps/details?id=com.nextbillion.groww&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://groww.in/privacy-policy/",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.455,
+   "dist": {
+    "1": 190,
+    "2": 26,
+    "3": 42,
+    "4": 167,
+    "5": 1575
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 27
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 26
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 11
+    }
+   ],
+   "newest": "2026-12-12T12:33:43Z",
+   "oldest": "2026-11-25T10:58:28Z"
+  }
+ },
+ {
+  "appId": "com.msf.angelmobile",
+  "name": "Angel One: Stocks, Mutual Fund",
+  "state": null,
+  "category": "mutual-fund",
+  "installs": "100,000,000+",
+  "minInstalls": 100000000,
+  "maxInstalls": null,
+  "score": 4.4084005,
+  "ratingsCount": 1966040,
+  "developerEmail": "products@angelbroking.com",
+  "icon": "https://play-lh.googleusercontent.com/iWsUCDr0qRHrSQr90BTrbMeIP9Y5GNUEaIRNuxdufPXZmKruGScnvs9zcOM8vLhOemaMs7VjenS5T_5OrQ-A",
+  "url": "https://play.google.com/store/apps/details?id=com.msf.angelmobile&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.angelone.in/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.866,
+   "dist": {
+    "1": 398,
+    "2": 73,
+    "3": 120,
+    "4": 216,
+    "5": 1193
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 61
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 41
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 17
+    }
+   ],
+   "newest": "2026-12-12T12:31:54Z",
+   "oldest": "2026-10-31T17:50:21Z"
+  }
+ },
+ {
+  "appId": "com.tradingview.tradingviewapp",
+  "name": "TradingView: Bitcoin & crypto",
+  "state": null,
+  "category": "stocks",
+  "installs": "50,000,000+",
+  "minInstalls": 50000000,
+  "maxInstalls": null,
+  "score": 4.5196347,
+  "ratingsCount": 973434,
+  "developerEmail": "mobile-support@tradingview.com",
+  "icon": "https://play-lh.googleusercontent.com/bRMYA4FYUqYgSnAB3ukCsx_P80UYLmCYmjURoVodvWWg6fPnXTX17K1bSkTHWSafgWFVPr-Oa_0Vv1hIql9b53E",
+  "url": "https://play.google.com/store/apps/details?id=com.tradingview.tradingviewapp&hl=en&gl=in",
+  "updated": "2026-12-11T07:00:14Z",
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.tradingview.com/privacy-policy/",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.045,
+   "dist": {
+    "1": 1375,
+    "2": 84,
+    "3": 44,
+    "4": 71,
+    "5": 426
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 127
+    },
+    {
+     "label": "Uninstalled",
+     "count": 50
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 24
+    }
+   ],
+   "newest": "2026-12-12T11:56:16Z",
+   "oldest": "2026-11-24T13:36:48Z"
+  }
+ },
+ {
+  "appId": "com.fusionmedia.investing",
+  "name": "Investing.com: Stock Market",
+  "state": null,
+  "category": "stocks",
+  "installs": "50,000,000+",
+  "minInstalls": 50000000,
+  "maxInstalls": null,
+  "score": 4.5546246,
+  "ratingsCount": 1149819,
+  "developerEmail": "mobile@investing.com",
+  "icon": "https://play-lh.googleusercontent.com/qUbcxur83IASxGrR8goK6AF-BzbmkmqyicqAF-wJ04GFNMlTu5qK6Knld8MO55-whx_0P6ip1fGcRejSjdC2jA",
+  "url": "https://play.google.com/store/apps/details?id=com.fusionmedia.investing&hl=en&gl=in",
+  "updated": "2026-11-15T12:13:43Z",
+  "version": "6.53",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.investing.com/about-us/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.312,
+   "dist": {
+    "1": 174,
+    "2": 50,
+    "3": 125,
+    "4": 279,
+    "5": 1372
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 12
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 6
+    },
+    {
+     "label": "Uninstalled",
+     "count": 5
+    }
+   ],
+   "newest": "2026-12-12T12:10:31Z",
+   "oldest": "2026-06-02T08:40:59Z"
+  }
+ },
+ {
+  "appId": "in.upstox.app",
+  "name": "Upstox Stocks IPO Mutual Funds",
+  "state": null,
+  "category": "mutual-fund",
+  "installs": "50,000,000+",
+  "minInstalls": 50000000,
+  "maxInstalls": null,
+  "score": 4.3367214,
+  "ratingsCount": 500805,
+  "developerEmail": "support@upstox.com",
+  "icon": "https://play-lh.googleusercontent.com/MrawO4hBn_dsf62-9xtIqD8p-We5DmUfKQwZ_fMmVRRvL2sEDaO05wAmly9V5d2nAxos3ZtX47jijV_DaXRfnQ",
+  "url": "https://play.google.com/store/apps/details?id=in.upstox.app&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://upstox.com/terms-of-use-and-privacy-policy/",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.644,
+   "dist": {
+    "1": 540,
+    "2": 70,
+    "3": 89,
+    "4": 164,
+    "5": 1137
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 113
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 58
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 38
+    }
+   ],
+   "newest": "2026-12-12T08:37:21Z",
+   "oldest": "2026-08-19T04:39:47Z"
+  }
+ },
+ {
+  "appId": "com.dhan.live",
+  "name": "Dhan: Stock Market Trading App",
+  "state": null,
+  "category": "stocks",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.5366035,
+  "ratingsCount": 67801,
+  "developerEmail": "apps@raiseholding.co",
+  "icon": "https://play-lh.googleusercontent.com/yKCt-YUk--HvxY_15cYHxSLl1AtgQuAn9f0eZO0jJpmCZxq9m-EN3IASyXsgVsPQGJF1qLXMQQEO8KCY86G2tQ",
+  "url": "https://play.google.com/store/apps/details?id=com.dhan.live&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://dhan.co/privacy-policy/",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.76,
+   "dist": {
+    "1": 81,
+    "2": 22,
+    "3": 14,
+    "4": 62,
+    "5": 1821
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 15
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 7
+    },
+    {
+     "label": "Money stuck",
+     "count": 4
+    }
+   ],
+   "newest": "2026-12-12T12:36:40Z",
+   "oldest": "2026-11-20T01:36:45Z"
+  }
+ },
+ {
+  "appId": "in.indwealth",
+  "name": "INDmoney: US Stocks, F&O, IPO",
+  "state": null,
+  "category": "mutual-fund",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.5633764,
+  "ratingsCount": 467783,
+  "developerEmail": "support@indmoney.com",
+  "icon": "https://play-lh.googleusercontent.com/GbJSdICmN3ec1y7Y6D3s76lS5GhEjdL3472CKgQgjZ2UdQeM0CZoU2ne3SBfgxHLhLazZmbYeQj8AjcPSCKZEXE",
+  "url": "https://play.google.com/store/apps/details?id=in.indwealth&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.indmoney.com/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.954,
+   "dist": {
+    "1": 347,
+    "2": 78,
+    "3": 91,
+    "4": 287,
+    "5": 1197
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 52
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 49
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 24
+    }
+   ],
+   "newest": "2026-12-12T12:10:43Z",
+   "oldest": "2026-07-02T13:43:35Z"
+  }
+ },
+ {
+  "appId": "com.yahoo.mobile.client.android.finance",
+  "name": "Yahoo Finance: Stocks & News",
+  "state": null,
+  "category": "stocks",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.4984374,
+  "ratingsCount": 244311,
+  "developerEmail": "finance.support@yahooinc.com",
+  "icon": "https://play-lh.googleusercontent.com/QnsmipyjsPiwZu-3pUzsi2MVSS5hRY84ofS7IUhAJaezhetph7rWUho6sW9Zso_gGtxN94_YxdxI1O7kHIVI",
+  "url": "https://play.google.com/store/apps/details?id=com.yahoo.mobile.client.android.finance&hl=en&gl=in",
+  "updated": "2026-12-10T16:06:46Z",
+  "version": "26.24.1",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://policies.yahoo.com/us/en/yahoo/privacy/index.htm",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.359,
+   "dist": {
+    "1": 161,
+    "2": 73,
+    "3": 74,
+    "4": 272,
+    "5": 1420
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 40
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 7
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 6
+    }
+   ],
+   "newest": "2026-12-11T14:07:24Z",
+   "oldest": "2026-04-20T16:05:03Z"
+  }
+ },
+ {
+  "appId": "com.kotak.neo",
+  "name": "Kotak Neo: Stock Trading App",
+  "state": null,
+  "category": "stocks",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.5129375,
+  "ratingsCount": 223116,
+  "developerEmail": "support@kotakneo.com",
+  "icon": "https://play-lh.googleusercontent.com/GXHU5xUKj-jx5RTsEo2ZrXnOaVH-y78VfT3RszWMZ-h-n7HQXGfkQ4Pc8QCkqCk5r7aTklH3xlbV4pMLFLa7",
+  "url": "https://play.google.com/store/apps/details?id=com.kotak.neo&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.kotaksecurities.com/disclaimer/privacy-and-security/",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.513,
+   "dist": {
+    "1": 570,
+    "2": 89,
+    "3": 130,
+    "4": 168,
+    "5": 1043
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 115
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 53
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 36
+    }
+   ],
+   "newest": "2026-12-12T06:54:31Z",
+   "oldest": "2026-05-09T04:51:44Z"
+  }
+ },
+ {
+  "appId": "com.paytmmoney",
+  "name": "Paytm Money Stocks, MF, IPO",
+  "state": null,
+  "category": "stocks",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.459964,
+  "ratingsCount": 255315,
+  "developerEmail": "android.feedback@paytmmoney.com",
+  "icon": "https://play-lh.googleusercontent.com/PU-HJirvLDD4JkGRu17_1i2LmFS2GU1OYq-LqCPe9O7Lcx78vTCTqggyTufhRX4GUenIwutEU5DS6_rgzlDwnzI",
+  "url": "https://play.google.com/store/apps/details?id=com.paytmmoney&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.paytmmoney.com/policies/privacy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.66,
+   "dist": {
+    "1": 517,
+    "2": 74,
+    "3": 94,
+    "4": 202,
+    "5": 1113
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 100
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 95
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 52
+    }
+   ],
+   "newest": "2026-12-12T12:31:33Z",
+   "oldest": "2026-07-03T01:40:22Z"
+  }
+ },
+ {
+  "appId": "com.smartspends",
+  "name": "ET Money Mutual Fund, SIF, SIP",
+  "state": null,
+  "category": "mutual-fund",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.432948,
+  "ratingsCount": 234179,
+  "developerEmail": "help@etmoneycare.com",
+  "icon": "https://play-lh.googleusercontent.com/B5K5RzPMeaFT0ePrWITVFxV70OLyErglIDxQCYN-MTOEjA_ZBM95IwRxlWNIK7cMXCwpUxZOkzpCX4bFDyuT",
+  "url": "https://play.google.com/store/apps/details?id=com.smartspends&hl=en&gl=in",
+  "updated": "2026-12-11T11:44:37Z",
+  "version": "5.10.0.1",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.etmoney.com/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.178,
+   "dist": {
+    "1": 666,
+    "2": 128,
+    "3": 166,
+    "4": 265,
+    "5": 775
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 110
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 62
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 22
+    }
+   ],
+   "newest": "2026-12-12T12:18:09Z",
+   "oldest": "2025-05-02T10:17:00Z"
+  }
+ },
+ {
+  "appId": "com.zerodha.kite3",
+  "name": "Zerodha Kite - Trade & Invest",
+  "state": null,
+  "category": "stocks",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.427274,
+  "ratingsCount": 396489,
+  "developerEmail": "kite@zerodha.com",
+  "icon": "https://play-lh.googleusercontent.com/NOgiEaLywYeSsxQL4qZIwQhXxBN-3Gdx-6RUAzBxU6kCW6fzg4t7mY6pKgu3T5-dwaLmClxxG1TQl7wntzpr",
+  "url": "https://play.google.com/store/apps/details?id=com.zerodha.kite3&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://zerodha.com/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.754,
+   "dist": {
+    "1": 449,
+    "2": 95,
+    "3": 111,
+    "4": 189,
+    "5": 1156
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 65
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 48
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 40
+    }
+   ],
+   "newest": "2026-12-12T12:32:47Z",
+   "oldest": "2026-08-05T22:19:56Z"
+  }
+ },
+ {
+  "appId": "com.indiainfoline",
+  "name": "IIFL : Stocks, Demat & IPOs",
+  "state": null,
+  "category": "stocks",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.39734,
+  "ratingsCount": 322476,
+  "developerEmail": "cs@indiainfoline.com",
+  "icon": "https://play-lh.googleusercontent.com/9NMcJmKIQ44wE09aYYtoGKDyksM3YW7faWUVdRYZm5FtGhclyd_iCVJvNWpjlIqjYrZxXN6eXPThskzmlUJK0w",
+  "url": "https://play.google.com/store/apps/details?id=com.indiainfoline&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.iiflcapital.com/disclaimer/privacypolicy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.461,
+   "dist": {
+    "1": 614,
+    "2": 90,
+    "3": 90,
+    "4": 173,
+    "5": 1033
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 115
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 73
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 63
+    }
+   ],
+   "newest": "2026-12-12T10:28:52Z",
+   "oldest": "2025-06-03T07:04:03Z"
+  }
+ },
+ {
+  "appId": "com.fivepaisa.trade",
+  "name": "5 paisa old",
+  "state": null,
+  "category": "mutual-fund",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.3384833,
+  "ratingsCount": 663614,
+  "developerEmail": "support@5paisa.com",
+  "icon": "https://play-lh.googleusercontent.com/nnj6Xtc4Hz-Nes5cuNXCEwYDcBGro_BgnWKfGLLlVTxVsRweIZloDp2GPQMLwytazSusO6vz0WtU4tU4yqsnLw",
+  "url": "https://play.google.com/store/apps/details?id=com.fivepaisa.trade&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.5paisa.com/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.873,
+   "dist": {
+    "1": 50,
+    "2": 5,
+    "3": 2,
+    "4": 34,
+    "5": 1909
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 12
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 6
+    },
+    {
+     "label": "Uninstalled",
+     "count": 2
+    }
+   ],
+   "newest": "2026-12-12T03:49:12Z",
+   "oldest": "2026-09-16T00:32:58Z"
+  }
+ },
+ {
+  "appId": "com.bloomberg.android.plus",
+  "name": "Bloomberg: Finance Market News",
+  "state": null,
+  "category": "stocks",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.2105265,
+  "ratingsCount": 79823,
+  "developerEmail": "contactus@bloombergsupport.com",
+  "icon": "https://play-lh.googleusercontent.com/L3a-Th_oSHUy8Ykh29R4qNa3w-RhX1HoiSagOZACgmp0u6ArCn8mAgALI1wbNQzNjGJH4FhbGQbeB1CaYhA6",
+  "url": "https://play.google.com/store/apps/details?id=com.bloomberg.android.plus&hl=en&gl=in",
+  "updated": "2026-12-11T15:17:20Z",
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.bloomberg.com/notices/privacy/",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.358,
+   "dist": {
+    "1": 587,
+    "2": 160,
+    "3": 123,
+    "4": 209,
+    "5": 921
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 112
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 35
+    },
+    {
+     "label": "Uninstalled",
+     "count": 24
+    }
+   ],
+   "newest": "2026-12-11T13:26:58Z",
+   "oldest": "2021-02-25T00:30:12Z"
+  }
+ },
+ {
+  "appId": "com.phonepe.stockbroking",
+  "name": "PhonePe Invest (Share.Market)",
+  "state": null,
+  "category": "stocks",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 3.9897277,
+  "ratingsCount": 38793,
+  "developerEmail": "customerhelpdesk@phonepeinvest.com",
+  "icon": "https://play-lh.googleusercontent.com/vpBMIAovj6PLbSG1QbX3wb6s5ZX9ErNd6tERsUxTSmSO7YaogvqG0o1bc821SoPg1PsCmRdS4A1KLwbXfO8NRQ",
+  "url": "https://play.google.com/store/apps/details?id=com.phonepe.stockbroking&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.phonepe.com/privacy-policy/",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.836,
+   "dist": {
+    "1": 429,
+    "2": 70,
+    "3": 95,
+    "4": 213,
+    "5": 1193
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 58
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 38
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 33
+    }
+   ],
+   "newest": "2026-12-12T08:07:40Z",
+   "oldest": "2025-07-04T02:12:06Z"
+  }
+ },
+ {
+  "appId": "com.divum.MoneyControl",
+  "name": "Moneycontrol-Share Market News",
+  "state": null,
+  "category": "stocks",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 3.579365,
+  "ratingsCount": 440195,
+  "developerEmail": "feedback@moneycontrol.com",
+  "icon": "https://play-lh.googleusercontent.com/rNqPOjg0CWa4XuHiINnjQtmB8cR-drgU0HiMfaxWRUMzsCIUMEO9maeUeY7DDgwugnUzFN778giBiKLd1PNb",
+  "url": "https://play.google.com/store/apps/details?id=com.divum.MoneyControl&hl=en&gl=in",
+  "updated": "2026-10-23T17:20:38Z",
+  "version": "14.6.3.RC0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "http://www.moneycontrol.com/cdata/prystat.php",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.348,
+   "dist": {
+    "1": 626,
+    "2": 115,
+    "3": 136,
+    "4": 184,
+    "5": 939
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 93
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 75
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 26
+    }
+   ],
+   "newest": "2026-12-12T11:51:29Z",
+   "oldest": "2026-03-09T04:47:18Z"
+  }
+ },
+ {
+  "appId": "com.tmj.digigold_v7",
+  "name": "Thangamayil DigiGold Savings",
+  "state": null,
+  "category": "digital-gold",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.90059,
+  "ratingsCount": 296288,
+  "developerEmail": "digigoldsupport@thangamayil.com",
+  "icon": "https://play-lh.googleusercontent.com/LBjl53LD7JpWKpZwm16q_t6O9LMBaMlzp1GfSSHd3SrfzxG67ea6SX9Bh0h6QUVzt0Wmt76Dp4ib5cpe4oLZZA",
+  "url": "https://play.google.com/store/apps/details?id=com.tmj.digigold_v7&hl=en&gl=in",
+  "updated": "2026-11-28T10:24:15Z",
+  "version": "40.5.2",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.thangamayil.com/terms-conditions/#privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.887,
+   "dist": {
+    "1": 30,
+    "2": 4,
+    "3": 16,
+    "4": 62,
+    "5": 1888
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 11
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 2
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 1
+    }
+   ],
+   "newest": "2026-12-12T12:26:31Z",
+   "oldest": "2026-11-16T06:22:15Z"
+  }
+ },
+ {
+  "appId": "com.cnbc.client",
+  "name": "CNBC: Business & Stock News",
+  "state": null,
+  "category": "stocks",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.6290064,
+  "ratingsCount": 115398,
+  "developerEmail": "customercare@cnbc.com",
+  "icon": "https://play-lh.googleusercontent.com/rX9Jqii8LtFrM56bHzt_gIzb40iQRGnQ31PDnDfU2rruEQB0tl487mPizqgyKJoL8BrTE5SstF6gmH6tpKRG",
+  "url": "https://play.google.com/store/apps/details?id=com.cnbc.client&hl=en&gl=in",
+  "updated": "2026-10-30T18:34:44Z",
+  "version": "Varies with device",
+  "contentRating": "Rated for 12+",
+  "privacyPolicy": "https://www.versantprivacy.com/privacy?intake=CNBC",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.699,
+   "dist": {
+    "1": 383,
+    "2": 168,
+    "3": 179,
+    "4": 208,
+    "5": 1062
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 74
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 20
+    },
+    {
+     "label": "Uninstalled",
+     "count": 20
+    }
+   ],
+   "newest": "2026-12-11T15:28:16Z",
+   "oldest": "2024-04-18T04:29:55Z"
+  }
+ },
+ {
+  "appId": "com.finternet.plutus",
+  "name": "Gullak: Save in Digital Gold",
+  "state": null,
+  "category": "digital-gold",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.627438,
+  "ratingsCount": 59164,
+  "developerEmail": "support@gullak.money",
+  "icon": "https://play-lh.googleusercontent.com/F8-F1-NhR02GbwHWminJEPgNlpVG1jO7V3k8G-tvfPwaXjBWIhJY2r-PFB108nDKKfVpZHNn1DLjaNCBZvA7",
+  "url": "https://play.google.com/store/apps/details?id=com.finternet.plutus&hl=en&gl=in",
+  "updated": "2026-12-09T06:09:25Z",
+  "version": "2.8.8",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://gullak.money/privacy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.354,
+   "dist": {
+    "1": 183,
+    "2": 50,
+    "3": 86,
+    "4": 239,
+    "5": 1442
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 23
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 18
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 5
+    }
+   ],
+   "newest": "2026-12-12T09:49:09Z",
+   "oldest": "2026-05-13T14:00:20Z"
+  }
+ },
+ {
+  "appId": "com.sbi.mf",
+  "name": "SBI Mutual Fund - InvesTap Nxt",
+  "state": null,
+  "category": "mutual-fund",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.614489,
+  "ratingsCount": 220627,
+  "developerEmail": "apps@sbimf.com",
+  "icon": "https://play-lh.googleusercontent.com/xYVQEqK66EFPdc6pJZKw6_Iuqvd2jY1PCwo94hBUPq5PjBaKhDOpo_EFiuZrO-lArpIv2pW2XqQNWMTXOY7f",
+  "url": "https://play.google.com/store/apps/details?id=com.sbi.mf&hl=en&gl=in",
+  "updated": "2026-12-09T14:42:48Z",
+  "version": "12.87.22",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.sbimf.com/en-us/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.039,
+   "dist": {
+    "1": 308,
+    "2": 75,
+    "3": 108,
+    "4": 249,
+    "5": 1260
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 60
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 39
+    },
+    {
+     "label": "Uninstalled",
+     "count": 8
+    }
+   ],
+   "newest": "2026-12-12T10:24:11Z",
+   "oldest": "2026-03-03T16:00:13Z"
+  }
+ },
+ {
+  "appId": "com.tiim.goforexx24",
+  "name": "Forex Trading for Beginners",
+  "state": null,
+  "category": "stocks",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.5542064,
+  "ratingsCount": 86124,
+  "developerEmail": "dev@goforex.app",
+  "icon": "https://play-lh.googleusercontent.com/9mODeLrUVVGx8CTdH6CC0kfboAMvtGux5e7nKN1pPwpmBTXrMWPzDWK9GvLUfCkOtVd_So9EfkjFm8Stl5-oWg",
+  "url": "https://play.google.com/store/apps/details?id=com.tiim.goforexx24&hl=en&gl=in",
+  "updated": "2026-11-01T16:12:34Z",
+  "version": "8.16",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://goforex.app/privacy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.623,
+   "dist": {
+    "1": 57,
+    "2": 28,
+    "3": 66,
+    "4": 309,
+    "5": 1540
+   },
+   "themes": [
+    {
+     "label": "Uninstalled",
+     "count": 1
+    }
+   ],
+   "newest": "2026-12-12T10:43:54Z",
+   "oldest": "2026-06-09T19:27:52Z"
+  }
+ },
+ {
+  "appId": "app.bachatt.customer",
+  "name": "Bachatt: FD, Mutual Fund, Gold",
+  "state": null,
+  "category": "mutual-fund",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.534934,
+  "ratingsCount": 224241,
+  "developerEmail": "support@bachatt.app",
+  "icon": "https://play-lh.googleusercontent.com/DAhYQb-OZwabhjDERrbjZmyBvhevOTBrU7RH_SJwEvqlK5LYKj-l99wxs02VcW2mcOII7t8vqBCg4bI42z43Kg",
+  "url": "https://play.google.com/store/apps/details?id=app.bachatt.customer&hl=en&gl=in",
+  "updated": "2026-12-07T15:43:45Z",
+  "version": "6.2.7",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://bachatt.app/policies/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.362,
+   "dist": {
+    "1": 198,
+    "2": 35,
+    "3": 92,
+    "4": 195,
+    "5": 1480
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 10
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 5
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 4
+    }
+   ],
+   "newest": "2026-12-12T12:28:22Z",
+   "oldest": "2026-11-04T10:33:25Z"
+  }
+ },
+ {
+  "appId": "com.axismf.investorapp",
+  "name": "Axis Mutual Fund Invest Online",
+  "state": null,
+  "category": "mutual-fund",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.5224805,
+  "ratingsCount": 80653,
+  "developerEmail": "customerservice@axismf.com",
+  "icon": "https://play-lh.googleusercontent.com/mWs_TvEPiXMBbihMSnnbLdYAuJX8BevttC9GAIIwe-dO5IRx-rDKQ9oddH_CRPb-B7W3SpeVJPvgKna1H9cb",
+  "url": "https://play.google.com/store/apps/details?id=com.axismf.investorapp&hl=en&gl=in",
+  "updated": "2026-12-07T16:03:50Z",
+  "version": "10.4.8",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.axismf.com/term-of-use/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.122,
+   "dist": {
+    "1": 311,
+    "2": 48,
+    "3": 70,
+    "4": 229,
+    "5": 1342
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 48
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 43
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 8
+    }
+   ],
+   "newest": "2026-12-12T10:38:28Z",
+   "oldest": "2025-01-07T15:13:39Z"
+  }
+ },
+ {
+  "appId": "in.crowdware.one",
+  "name": "FrontPage: Paper Trading App",
+  "state": null,
+  "category": "stocks",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.5447245,
+  "ratingsCount": 36377,
+  "developerEmail": "dev@front.page",
+  "icon": "https://play-lh.googleusercontent.com/sSh1OA7_pw9V3xpl-7J5zRgE4vS82mzsTrA6p1TwWB-LnebUnYNsNNuwX0Wm9zAPLAEIbgFhMK4XlnufGvJDEQ",
+  "url": "https://play.google.com/store/apps/details?id=in.crowdware.one&hl=en&gl=in",
+  "updated": "2026-11-23T09:53:48Z",
+  "version": "18.1.2",
+  "contentRating": "Rated for 12+",
+  "privacyPolicy": "https://front.page/s/privacy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.418,
+   "dist": {
+    "1": 213,
+    "2": 19,
+    "3": 56,
+    "4": 143,
+    "5": 1569
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 33
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 16
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 9
+    }
+   ],
+   "newest": "2026-12-12T04:07:16Z",
+   "oldest": "2025-10-31T05:24:09Z"
+  }
+ },
+ {
+  "appId": "com.twelve.club",
+  "name": "Invest BharatPe: Gold & Silver",
+  "state": null,
+  "category": "digital-gold",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.5062137,
+  "ratingsCount": 51149,
+  "developerEmail": "playstore@bharatpe.com",
+  "icon": "https://play-lh.googleusercontent.com/RA57WoTKLTsbolcpyH_kHT9fOjlowG7s2XCGQ8NhslLirRDdLFnr9mg6cQu6wCqq7hPYsxQolu7BS_Z7SBMOZA",
+  "url": "https://play.google.com/store/apps/details?id=com.twelve.club&hl=en&gl=in",
+  "updated": "2026-12-09T16:19:36Z",
+  "version": "3.2.2",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://bharatpe.com/investbharatpe-privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.716,
+   "dist": {
+    "1": 1087,
+    "2": 18,
+    "3": 27,
+    "4": 111,
+    "5": 757
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 158
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 79
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 70
+    }
+   ],
+   "newest": "2026-12-11T08:50:28Z",
+   "oldest": "2025-12-23T09:21:06Z"
+  }
+ },
+ {
+  "appId": "in.stockedge.app",
+  "name": "StockEdge: Stock Market App",
+  "state": null,
+  "category": "stocks",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.536186,
+  "ratingsCount": 167058,
+  "developerEmail": "kptechapp@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/tUab9b2JBr5L0iatDBWQszoU_i2swfQNSVdLdNoTz4GZeMGJTJNBYomrwfMjXhLMqhkN8wW1twlJv2JAom1CBg",
+  "url": "https://play.google.com/store/apps/details?id=in.stockedge.app&hl=en&gl=in",
+  "updated": "2026-12-07T11:52:41Z",
+  "version": "15.1.6",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://stockedge.com/privacypolicy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.363,
+   "dist": {
+    "1": 175,
+    "2": 49,
+    "3": 85,
+    "4": 257,
+    "5": 1434
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 12
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 6
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 3
+    }
+   ],
+   "newest": "2026-12-12T11:19:39Z",
+   "oldest": "2025-05-22T03:50:33Z"
+  }
+ },
+ {
+  "appId": "com.aaritya.sahi_trade_app",
+  "name": "SAHI : Options & Stock Trading",
+  "state": null,
+  "category": "stocks",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.562112,
+  "ratingsCount": 41909,
+  "developerEmail": "customersupport@sahi.com",
+  "icon": "https://play-lh.googleusercontent.com/ux6tHf8tzgk_F3wdphNLuUJeJygoDuIvkqrv-CBV4BUp5UDHjMUzF-NOkE-g19FlWK_QWu7balsGUUwA81LdILE",
+  "url": "https://play.google.com/store/apps/details?id=com.aaritya.sahi_trade_app&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://sahi.com/privacy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.27,
+   "dist": {
+    "1": 238,
+    "2": 52,
+    "3": 90,
+    "4": 172,
+    "5": 1448
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 29
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 22
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 17
+    }
+   ],
+   "newest": "2026-12-12T12:09:56Z",
+   "oldest": "2026-10-05T06:39:53Z"
+  }
+ },
+ {
+  "appId": "com.KCamsApp",
+  "name": "myCAMS Mutual Fund App",
+  "state": null,
+  "category": "mutual-fund",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.4773707,
+  "ratingsCount": 109040,
+  "developerEmail": "mycams@camsonline.com",
+  "icon": "https://play-lh.googleusercontent.com/lLiPIA88kdZ_w85c6xryzmZcSNYerawJRKN_v6UxLYCvC7lBHZl4Dir_KM9V2NeYdVwm2uagE8YgsCprL8Xv6w",
+  "url": "https://play.google.com/store/apps/details?id=com.KCamsApp&hl=en&gl=in",
+  "updated": "2026-11-11T12:38:49Z",
+  "version": "5.2.3",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://mycams.camsonline.com/camsapp/terms.html",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.362,
+   "dist": {
+    "1": 178,
+    "2": 46,
+    "3": 69,
+    "4": 289,
+    "5": 1418
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 33
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 33
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 5
+    }
+   ],
+   "newest": "2026-12-12T07:48:24Z",
+   "oldest": "2026-04-20T08:11:29Z"
+  }
+ },
+ {
+  "appId": "com.msf.sbicap.securities",
+  "name": "SBI Securities: Stocks & SIP",
+  "state": null,
+  "category": "stocks",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.2673492,
+  "ratingsCount": 58460,
+  "developerEmail": "helpdesk@sbicapsec.com",
+  "icon": "https://play-lh.googleusercontent.com/l_O-F8l8h7RGpLxNJZyzVOQgAUS0b_ESnSxIq_mPuyd8iNxEsslaOwZFV-3_jLMv_LAcZ-tlvKC5XVzikIxqNFU",
+  "url": "https://play.google.com/store/apps/details?id=com.msf.sbicap.securities&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.sbisecurities.in/fileserver/regulation/privacypolicy.html",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.05,
+   "dist": {
+    "1": 335,
+    "2": 76,
+    "3": 79,
+    "4": 174,
+    "5": 1336
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 63
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 42
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 22
+    }
+   ],
+   "newest": "2026-12-12T06:34:43Z",
+   "oldest": "2026-03-23T06:43:42Z"
+  }
+ },
+ {
+  "appId": "com.zerodha.coin",
+  "name": "Coin by Zerodha - Mutual funds",
+  "state": null,
+  "category": "mutual-fund",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 3.9598093,
+  "ratingsCount": 29894,
+  "developerEmail": "support@zerodha.com",
+  "icon": "https://play-lh.googleusercontent.com/NFBRH0gRqogV58bXtJor5LwCmht3YDSLW_FZ0D3shGa8wWRan9GPEvetE7erue8NAWEKyd5lRW35u93sPiH95w",
+  "url": "https://play.google.com/store/apps/details?id=com.zerodha.coin&hl=en&gl=in",
+  "updated": "2026-11-02T05:29:14Z",
+  "version": "2.8.2",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://zerodha.com/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.941,
+   "dist": {
+    "1": 742,
+    "2": 173,
+    "3": 190,
+    "4": 252,
+    "5": 643
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 106
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 66
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 59
+    }
+   ],
+   "newest": "2026-12-12T05:00:19Z",
+   "oldest": "2023-05-18T19:26:54Z"
+  }
+ },
+ {
+  "appId": "com.moi",
+  "name": "Aura - India's Gold Saving App",
+  "state": null,
+  "category": "digital-gold",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.637995,
+  "ratingsCount": 35256,
+  "developerEmail": "support@auragold.in",
+  "icon": "https://play-lh.googleusercontent.com/QQN4yxDIl8l3bYZPYg5QbSrBDWe-BYWKWY9PEpP-jxCYFYJzSF3HgrJuCj4aYXaW0D-_Tk0Ac7xs89_kgHQJlQ",
+  "url": "https://play.google.com/store/apps/details?id=com.moi&hl=en&gl=in",
+  "updated": "2026-10-09T11:08:17Z",
+  "version": "5.1.2",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://moigold.app/privacy-policy/",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.828,
+   "dist": {
+    "1": 38,
+    "2": 12,
+    "3": 28,
+    "4": 100,
+    "5": 1822
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 10
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 6
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 1
+    }
+   ],
+   "newest": "2026-12-12T12:29:28Z",
+   "oldest": "2026-10-10T07:05:17Z"
+  }
+ },
+ {
+  "appId": "money.powerup.uni.invest.app",
+  "name": "PowerUp Money: Mutual Funds",
+  "state": null,
+  "category": "mutual-fund",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.533449,
+  "ratingsCount": 11483,
+  "developerEmail": "care@powerup.money",
+  "icon": "https://play-lh.googleusercontent.com/51p2fjzyD72WCA1UAnuUZ84aI23lmpTuFlien57U-fIgAGzVZAJbzFurY8c4REpkcWHMVAt_m_b7tlieNKmu",
+  "url": "https://play.google.com/store/apps/details?id=money.powerup.uni.invest.app&hl=en&gl=in",
+  "updated": "2026-12-04T16:41:55Z",
+  "version": "1.94.3",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.powerup.money/documents?docsType=POWER_UP",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.657,
+   "dist": {
+    "1": 129,
+    "2": 26,
+    "3": 27,
+    "4": 37,
+    "5": 1781
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 16
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 13
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 8
+    }
+   ],
+   "newest": "2026-12-12T11:35:40Z",
+   "oldest": "2026-08-05T02:52:57Z"
+  }
+ },
+ {
+  "appId": "com.scripbox.takecharge",
+  "name": "Scripbox Mutual Fund & SIP App",
+  "state": null,
+  "category": "mutual-fund",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.5834136,
+  "ratingsCount": 11073,
+  "developerEmail": "app@scripbox.com",
+  "icon": "https://play-lh.googleusercontent.com/7NOWRU9dUKmwjIsX_pFd8ZLayM2_i1H5k6aoLupqlVBYx4LFTwbiL9mbwe0kxkQhWvDKoa54bNYFJu1fbztPnQ",
+  "url": "https://play.google.com/store/apps/details?id=com.scripbox.takecharge&hl=en&gl=in",
+  "updated": "2026-12-11T09:17:27Z",
+  "version": "10.9.6",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://scripbox.com/pages/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.953,
+   "dist": {
+    "1": 352,
+    "2": 97,
+    "3": 114,
+    "4": 167,
+    "5": 1270
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 64
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 55
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 25
+    }
+   ],
+   "newest": "2026-11-30T05:51:57Z",
+   "oldest": "2020-12-28T08:02:40Z"
+  }
+ },
+ {
+  "appId": "com.threeinvesteers.app",
+  "name": "Stock Market Simulator Game",
+  "state": null,
+  "category": "stocks",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.52251,
+  "ratingsCount": 16999,
+  "developerEmail": "support@threeinvesteers.com",
+  "icon": "https://play-lh.googleusercontent.com/7RNHOkRBfQwtekYvjv0MrtdWJAD69jRAHxJ5lszlpIg5gl2Nqn3aNZdAPd7WGAL2KYT0_7y1HHRAhPmmdsao",
+  "url": "https://play.google.com/store/apps/details?id=com.threeinvesteers.app&hl=en&gl=in",
+  "updated": "2026-12-04T11:43:40Z",
+  "version": "3.8.5",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://threeinvesteers.com/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.521,
+   "dist": {
+    "1": 108,
+    "2": 27,
+    "3": 90,
+    "4": 266,
+    "5": 1509
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 9
+    },
+    {
+     "label": "Uninstalled",
+     "count": 3
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 2
+    }
+   ],
+   "newest": "2026-12-12T11:16:59Z",
+   "oldest": "2025-03-16T17:34:42Z"
+  }
+ },
+ {
+  "appId": "com.prorealtime.prtmobile",
+  "name": "ProRealTime: Stock Market Live",
+  "state": null,
+  "category": "stocks",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.56,
+  "ratingsCount": 6401,
+  "developerEmail": "support@prorealtime.com",
+  "icon": "https://play-lh.googleusercontent.com/9ZYGSTMVLnNumYRLri7AFyf9jk9Xk_s11vDDcZ5xNPmtuj5oSTbfCUR-zRTV1HjpG2CX0WXj0vpJisJjkjdcpA",
+  "url": "https://play.google.com/store/apps/details?id=com.prorealtime.prtmobile&hl=en&gl=in",
+  "updated": "2026-10-27T13:47:33Z",
+  "version": "1.4.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.prorealtime.com/en/privacy-policy",
+  "summary": {
+   "reviewCount": 246,
+   "avgScore": 4.646,
+   "dist": {
+    "1": 7,
+    "2": 3,
+    "3": 11,
+    "4": 28,
+    "5": 197
+   },
+   "themes": [
+    {
+     "label": "Money stuck",
+     "count": 1
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 1
+    }
+   ],
+   "newest": "2026-12-12T01:54:14Z",
+   "oldest": "2024-10-26T03:05:05Z"
+  }
+ },
+ {
+  "appId": "com.nextgenmf.investor",
+  "name": "Tata Mutual Fund - SIP & Track",
+  "state": null,
+  "category": "mutual-fund",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 3.8471615,
+  "ratingsCount": 2478,
+  "developerEmail": "service@tataamc.com",
+  "icon": "https://play-lh.googleusercontent.com/Zrynt6HMQFYEcFB3KBDL3CzRsSNTXU3ldxHwwcOLb301S237PCCP6JoZiNST1MKVKfNW14xgBDo4F_rJbYxqDQ",
+  "url": "https://play.google.com/store/apps/details?id=com.nextgenmf.investor&hl=en&gl=in",
+  "updated": "2026-11-19T20:09:42Z",
+  "version": "1.8.6",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.tatamutualfund.com/privacy-policy",
+  "summary": {
+   "reviewCount": 497,
+   "avgScore": 3.968,
+   "dist": {
+    "1": 96,
+    "2": 10,
+    "3": 35,
+    "4": 29,
+    "5": 327
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 16
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 8
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 3
+    }
+   ],
+   "newest": "2026-12-11T11:14:07Z",
+   "oldest": "2025-05-20T07:58:22Z"
+  }
+ },
+ {
+  "appId": "com.msf.emt.mobile",
+  "name": "Nuvama: Invest in Stock Market",
+  "state": null,
+  "category": "stocks",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.4311957,
+  "ratingsCount": 59308,
+  "developerEmail": "helpdesk@nuvama.com",
+  "icon": "https://play-lh.googleusercontent.com/87wfkQknFOqfOR8ExPBoTcu0p5Bpv7qpQFMghgYmovZmcemVyMVEbtKC7XCXfk1Ae0oQjL0aCvMI6Q_gG6mwbg",
+  "url": "https://play.google.com/store/apps/details?id=com.msf.emt.mobile&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.nuvamawealth.com/privacypolicy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.267,
+   "dist": {
+    "1": 252,
+    "2": 39,
+    "3": 60,
+    "4": 221,
+    "5": 1428
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 49
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 39
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 17
+    }
+   ],
+   "newest": "2026-12-09T18:29:58Z",
+   "oldest": "2024-10-12T04:44:16Z"
+  }
+ },
+ {
+  "appId": "com.gooogle.android.kuvera.app",
+  "name": "Kuvera by CRED: MF & US Stocks",
+  "state": null,
+  "category": "mutual-fund",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.444673,
+  "ratingsCount": 20405,
+  "developerEmail": "help@kuvera.in",
+  "icon": "https://play-lh.googleusercontent.com/ApJ4Qv86goaDayg53TXS9X9L2PjS1uR4JUkJg4LxVgOeK6is-qXOAzTCE7VNCIP-2RVMwGc_6ZI28uCTEC8eQw",
+  "url": "https://play.google.com/store/apps/details?id=com.gooogle.android.kuvera.app&hl=en&gl=in",
+  "updated": "2026-12-10T18:35:16Z",
+  "version": "3.0.8",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://kuvera.in/privacy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.026,
+   "dist": {
+    "1": 823,
+    "2": 118,
+    "3": 96,
+    "4": 110,
+    "5": 853
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 137
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 80
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 49
+    }
+   ],
+   "newest": "2026-12-11T20:52:53Z",
+   "oldest": "2025-01-31T05:51:36Z"
+  }
+ },
+ {
+  "appId": "com.utimutualfunds.utimutualfund",
+  "name": "UTI Mutual Fund Invest Online",
+  "state": null,
+  "category": "mutual-fund",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.3605127,
+  "ratingsCount": 18050,
+  "developerEmail": "digitalsupport@uti.co.in",
+  "icon": "https://play-lh.googleusercontent.com/yCtfL03UM0pab7mDOFBCEs1sNKDZF704ew-w8LitsURauVEwtLACuTTqOfBuZ_20eonEfH7tgjq2MV1EiH8v",
+  "url": "https://play.google.com/store/apps/details?id=com.utimutualfunds.utimutualfund&hl=en&gl=in",
+  "updated": "2026-12-04T18:00:47Z",
+  "version": "8.4.8",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.utimf.com/disclaimer/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.077,
+   "dist": {
+    "1": 332,
+    "2": 63,
+    "3": 77,
+    "4": 174,
+    "5": 1354
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 50
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 23
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 12
+    }
+   ],
+   "newest": "2026-12-10T17:36:59Z",
+   "oldest": "2023-06-26T09:20:21Z"
+  }
+ },
+ {
+  "appId": "com.tiim.tradinggame",
+  "name": "Trading Game - Stock Simulator",
+  "state": null,
+  "category": "stocks",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.23301,
+  "ratingsCount": 27394,
+  "developerEmail": "support@tradinggame.com",
+  "icon": "https://play-lh.googleusercontent.com/7zkxmx8TVdd0yJ17QAD2yIe0L8kXoK8NKkReTTYl6HCEkgofU0QB0G6pEIRhZNwF_5dwBz4G7-9AIKbadtam",
+  "url": "https://play.google.com/store/apps/details?id=com.tiim.tradinggame&hl=en&gl=in",
+  "updated": "2026-11-01T11:11:16Z",
+  "version": "4.84",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://tradinggame.com/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.426,
+   "dist": {
+    "1": 134,
+    "2": 63,
+    "3": 88,
+    "4": 246,
+    "5": 1469
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 14
+    },
+    {
+     "label": "Money stuck",
+     "count": 4
+    },
+    {
+     "label": "Uninstalled",
+     "count": 4
+    }
+   ],
+   "newest": "2026-12-12T09:59:47Z",
+   "oldest": "2022-08-24T16:53:56Z"
+  }
+ },
+ {
+  "appId": "com.finwizard.fisdom",
+  "name": "Fisdom: Mutual Funds & SIPs",
+  "state": null,
+  "category": "mutual-fund",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.252948,
+  "ratingsCount": 26619,
+  "developerEmail": "ask@fisdom.com",
+  "icon": "https://play-lh.googleusercontent.com/NcXbybobIlciauBBArNuU5ZnaGVn7eEcTnG2HPgGvJtJGAz5zoF4_nMs2C1kc3m-JLy9YBfRMKW3fgVJwq09",
+  "url": "https://play.google.com/store/apps/details?id=com.finwizard.fisdom&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.fisdom.com/privacy-policy/",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.874,
+   "dist": {
+    "1": 409,
+    "2": 56,
+    "3": 92,
+    "4": 263,
+    "5": 1180
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 74
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 72
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 21
+    }
+   ],
+   "newest": "2026-12-10T16:59:58Z",
+   "oldest": "2022-08-22T11:48:06Z"
+  }
+ },
+ {
+  "appId": "com.hdfcfund.investor",
+  "name": "HDFC Mutual Fund: Invest, SIP",
+  "state": null,
+  "category": "mutual-fund",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.604659,
+  "ratingsCount": 29374,
+  "developerEmail": "hello@hdfcfund.com",
+  "icon": "https://play-lh.googleusercontent.com/2OYugXZXG23P7yuCcHP23Z51mJNdBW4u7GCEdXXtVJh3hYApLrMA8o1yoSyrdPdXWIhBGD5xlsgUMYwClBcy",
+  "url": "https://play.google.com/store/apps/details?id=com.hdfcfund.investor&hl=en&gl=in",
+  "updated": "2026-12-04T18:22:56Z",
+  "version": "2.8.1",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "http://hdfcfund.com/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.377,
+   "dist": {
+    "1": 623,
+    "2": 103,
+    "3": 125,
+    "4": 196,
+    "5": 953
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 93
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 72
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 19
+    }
+   ],
+   "newest": "2026-12-12T07:05:24Z",
+   "oldest": "2024-04-20T05:23:57Z"
+  }
+ },
+ {
+  "appId": "com.seekingalpha.webwrapper",
+  "name": "Seeking Alpha: News & Analysis",
+  "state": null,
+  "category": "stocks",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.26,
+  "ratingsCount": 49476,
+  "developerEmail": "android@seekingalpha.com",
+  "icon": "https://play-lh.googleusercontent.com/pxQBsENJUWWtgzC_7rphqVnm52Z5EoRg3iGFpT78IlOycONRKwfj3txw-wok9y41QqrEIBDzEeORGwo-MFrRVjM",
+  "url": "https://play.google.com/store/apps/details?id=com.seekingalpha.webwrapper&hl=en&gl=in",
+  "updated": "2026-11-10T10:21:45Z",
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://seekingalpha.com/page/privacy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.845,
+   "dist": {
+    "1": 326,
+    "2": 159,
+    "3": 142,
+    "4": 244,
+    "5": 1129
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 123
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 29
+    },
+    {
+     "label": "Uninstalled",
+     "count": 29
+    }
+   ],
+   "newest": "2026-12-11T05:57:44Z",
+   "oldest": "2021-12-20T16:34:46Z"
+  }
+ },
+ {
+  "appId": "com.godbtech.reliancemf",
+  "name": "Nippon India Mutual Fund",
+  "state": null,
+  "category": "mutual-fund",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.1176586,
+  "ratingsCount": 54414,
+  "developerEmail": "customercare@nipponindiaim.in",
+  "icon": "https://play-lh.googleusercontent.com/eu1SsOvir6oYG_D0GYp0hHLJwOLKuwVcTh2Adc0pLc9L6PoJ_RAd4yJkHxBjxZa0y-Xi0JhEHHGhlk-xKdVqcd4",
+  "url": "https://play.google.com/store/apps/details?id=com.godbtech.reliancemf&hl=en&gl=in",
+  "updated": "2026-12-08T18:15:08Z",
+  "version": "12.4.72",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.termsfeed.com/live/74c05810-f00e-4d56-be38-18fcde9234ff",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.571,
+   "dist": {
+    "1": 570,
+    "2": 104,
+    "3": 83,
+    "4": 101,
+    "5": 1142
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 121
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 103
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 16
+    }
+   ],
+   "newest": "2026-12-12T12:03:50Z",
+   "oldest": "2026-03-07T19:08:26Z"
+  }
+ },
+ {
+  "appId": "com.etrade.mobilepro.activity",
+  "name": "E*TRADE: Invest. Trade. Save.",
+  "state": null,
+  "category": "stocks",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.118812,
+  "ratingsCount": 86331,
+  "developerEmail": "mobile@etrade.com",
+  "icon": "https://play-lh.googleusercontent.com/2YvJcF0POkjEkAobKzZxuH1jZQC3-3ZVpWc6D3F07LpirFu6CG80u7oAkAzOZa7ZISBoI0OgCrdKuSADZKPOc30",
+  "url": "https://play.google.com/store/apps/details?id=com.etrade.mobilepro.activity&hl=en&gl=in",
+  "updated": "2026-11-04T20:55:10Z",
+  "version": "13.6.1.11211",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://us.etrade.com/l/f/privacy-statement",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.224,
+   "dist": {
+    "1": 642,
+    "2": 155,
+    "3": 173,
+    "4": 174,
+    "5": 856
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 68
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 65
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 29
+    }
+   ],
+   "newest": "2026-12-11T11:37:46Z",
+   "oldest": "2024-07-22T23:57:43Z"
+  }
+ },
+ {
+  "appId": "com.brightdigigold.customer",
+  "name": "Bright DiGi Gold: Buy 24K Gold",
+  "state": null,
+  "category": "digital-gold",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.133965,
+  "ratingsCount": 7393,
+  "developerEmail": "support@brightdigigold.com",
+  "icon": "https://play-lh.googleusercontent.com/qBasdq5o18S7WAYDkn651fJ18duBumayUMaYzwlEqwH7OLolnEmIyBZdtRSNsUWZ9CHoe2DW1f-xyBCIAu2l",
+  "url": "https://play.google.com/store/apps/details?id=com.brightdigigold.customer&hl=en&gl=in",
+  "updated": "2026-10-24T14:13:43Z",
+  "version": "5.5.32",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.brightdigigold.com/privacy-policy",
+  "summary": {
+   "reviewCount": 1899,
+   "avgScore": 3.783,
+   "dist": {
+    "1": 493,
+    "2": 29,
+    "3": 58,
+    "4": 137,
+    "5": 1182
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 38
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 31
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 14
+    }
+   ],
+   "newest": "2026-12-12T05:53:51Z",
+   "oldest": "2022-10-15T05:44:57Z"
+  }
+ },
+ {
+  "appId": "com.jilaba.pothys_digigold",
+  "name": "DigiGold",
+  "state": null,
+  "category": "digital-gold",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 3.5833333,
+  "ratingsCount": 3110,
+  "developerEmail": "cs@pothysswarnamahal.com",
+  "icon": "https://play-lh.googleusercontent.com/HcXoW8kOnZFVak-iDKzKLnvtYN22TiMCroEtl0QVeuL2Xm3BG_z-iWRQU_S7k_3pWenT_91Kp5a_hhcauEkA",
+  "url": "https://play.google.com/store/apps/details?id=com.jilaba.pothys_digigold&hl=en&gl=in",
+  "updated": "2026-10-10T14:07:57Z",
+  "version": "6.4.2",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.pothysswarnamahal.com/privacy-policy.html",
+  "summary": {
+   "reviewCount": 1003,
+   "avgScore": 4.107,
+   "dist": {
+    "1": 161,
+    "2": 51,
+    "3": 28,
+    "4": 43,
+    "5": 720
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 45
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 30
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 16
+    }
+   ],
+   "newest": "2026-12-11T10:38:40Z",
+   "oldest": "2024-08-31T09:26:43Z"
+  }
+ },
+ {
+  "appId": "ai.wizely.android",
+  "name": "Wizely: Save in FDs & Gold",
+  "state": null,
+  "category": "digital-gold",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 3.9623775,
+  "ratingsCount": 58100,
+  "developerEmail": "contactus@wizely.in",
+  "icon": "https://play-lh.googleusercontent.com/hHyrB-b1bxpAej91tg2msE6QnOtKJNvBXh6rU9-LsASdLZZR78WPOCAQcf25dXLS6Q-gYMf1bPZ0IhBGWYSV",
+  "url": "https://play.google.com/store/apps/details?id=ai.wizely.android&hl=en&gl=in",
+  "updated": "2026-09-15T12:02:45Z",
+  "version": "5.67",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://wizely.in/legal/privacy/",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.524,
+   "dist": {
+    "1": 594,
+    "2": 80,
+    "3": 91,
+    "4": 154,
+    "5": 1081
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 40
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 29
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 21
+    }
+   ],
+   "newest": "2026-12-02T11:37:19Z",
+   "oldest": "2022-03-08T06:01:14Z"
+  }
+ },
+ {
+  "appId": "com.iPruAMC",
+  "name": "ICICI Pru Mutual Fund i-Invest",
+  "state": null,
+  "category": "mutual-fund",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 3.8571858,
+  "ratingsCount": 35698,
+  "developerEmail": "enquiry@icicipruamc.com",
+  "icon": "https://play-lh.googleusercontent.com/hYeV9OVOyIp2KsM5kJGd_J3Qf23qxzOYFcAm5U5_zxeC25VQlTkHDNkU--JUJChnkTujeXQwV3DzIwcT22jj",
+  "url": "https://play.google.com/store/apps/details?id=com.iPruAMC&hl=en&gl=in",
+  "updated": "2026-11-29T04:35:32Z",
+  "version": "9.0.24",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.icicipruamc.com/blob/about-us/privacy-policy/privacy-policy.html",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.42,
+   "dist": {
+    "1": 626,
+    "2": 105,
+    "3": 87,
+    "4": 168,
+    "5": 1014
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 87
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 78
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 21
+    }
+   ],
+   "newest": "2026-12-10T19:58:43Z",
+   "oldest": "2024-04-15T07:16:26Z"
+  }
+ }
+]

@@ -1,0 +1,2136 @@
+[
+ {
+  "appId": "com.naviapp",
+  "name": "Navi: UPI, Payments, Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "100,000,000+",
+  "minInstalls": 100000000,
+  "maxInstalls": null,
+  "score": 4.5256553,
+  "ratingsCount": 7711909,
+  "developerEmail": "help@navi.com",
+  "icon": "https://play-lh.googleusercontent.com/BOdOvn_BkJFkMewwZ9ONF5eMHkUjQdXMUHJDG1ID46jN8pvjVUehEGX4uHxEcT_JiiREQO7SETDWtR0AX7eEMg",
+  "url": "https://play.google.com/store/apps/details?id=com.naviapp&hl=en&gl=in",
+  "updated": "2026-12-11T05:59:52Z",
+  "version": "7.31.5",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://navi.com/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.574,
+   "dist": {
+    "1": 108,
+    "2": 31,
+    "3": 66,
+    "4": 195,
+    "5": 1600
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 2
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 1
+    },
+    {
+     "label": "Uninstalled",
+     "count": 1
+    }
+   ],
+   "newest": "2026-12-12T12:36:25Z",
+   "oldest": "2026-12-10T09:34:39Z"
+  }
+ },
+ {
+  "appId": "com.vehicle.rto.vahan.status.information.register",
+  "name": "Vehicleinfo - RTO Information",
+  "state": null,
+  "category": "insurance",
+  "installs": "100,000,000+",
+  "minInstalls": 100000000,
+  "maxInstalls": null,
+  "score": 4.51402,
+  "ratingsCount": 791434,
+  "developerEmail": "vehicleinfo.support@cars24.com",
+  "icon": "https://play-lh.googleusercontent.com/_Uz3TXbrMN_ZECw7MRqOcbMM-e2WjslW2fkcsLLug7p3k8lXo4jfabi0pzTkBolulCIgSNgXjpjJPHoArQG2YQ",
+  "url": "https://play.google.com/store/apps/details?id=com.vehicle.rto.vahan.status.information.register&hl=en&gl=in",
+  "updated": "2026-12-04T06:00:21Z",
+  "version": "17.05",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://vehicleinfo.app/privacy_policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.452,
+   "dist": {
+    "1": 175,
+    "2": 29,
+    "3": 79,
+    "4": 152,
+    "5": 1565
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 9
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 7
+    },
+    {
+     "label": "Uninstalled",
+     "count": 2
+    }
+   ],
+   "newest": "2026-12-12T12:34:52Z",
+   "oldest": "2026-11-27T16:05:34Z"
+  }
+ },
+ {
+  "appId": "com.acko.android",
+  "name": "ACKO Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.5677514,
+  "ratingsCount": 405441,
+  "developerEmail": "hello@acko.com",
+  "icon": "https://play-lh.googleusercontent.com/b_8asJgNAK0Rh50AvzcaxEsnWCPjR13_Jxyb9ReXMtSZp2b6GfXTIOIgx9jJKieUOwu8Y2Zom7V4kGkC7HA4mI8",
+  "url": "https://play.google.com/store/apps/details?id=com.acko.android&hl=en&gl=in",
+  "updated": "2026-11-26T08:46:09Z",
+  "version": "13.2.6",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.acko.com/terms-and-conditions/app/",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.823,
+   "dist": {
+    "1": 470,
+    "2": 39,
+    "3": 79,
+    "4": 199,
+    "5": 1213
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 103
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 58
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 14
+    }
+   ],
+   "newest": "2026-12-12T08:05:42Z",
+   "oldest": "2026-07-08T13:02:08Z"
+  }
+ },
+ {
+  "appId": "icici.lombard.ghi",
+  "name": "IL TakeCare Insurance App",
+  "state": null,
+  "category": "insurance",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.524789,
+  "ratingsCount": 95787,
+  "developerEmail": "mobilitysupport@icicilombard.com",
+  "icon": "https://play-lh.googleusercontent.com/LPII1NG2aUWdLoiZLVrntcGSTiJB1MsRKzzJHohb0Iv7KCthbdTavYfbuOsWo991pJiVPUZQWj-3EfC-ZwjL",
+  "url": "https://play.google.com/store/apps/details?id=icici.lombard.ghi&hl=en&gl=in",
+  "updated": "2026-11-23T11:45:28Z",
+  "version": "4.1.34-prod",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.icicilombard.com/legal/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.642,
+   "dist": {
+    "1": 568,
+    "2": 39,
+    "3": 76,
+    "4": 175,
+    "5": 1142
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 121
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 91
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 25
+    }
+   ],
+   "newest": "2026-12-12T12:10:36Z",
+   "oldest": "2026-08-03T13:35:41Z"
+  }
+ },
+ {
+  "appId": "com.fatakpay",
+  "name": "FatakPay: Loans & Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.4693036,
+  "ratingsCount": 363224,
+  "developerEmail": "support@fatakpay.com",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaO2YDnyRFUJibHHj4Oua54x6YJPDeMrk5pBYT-PSpvYyRWQ7aeXbw9JyOFjlO5EbAPwC1faJivhcRsy9F1C2iz_Dit8Yo-",
+  "url": "https://play.google.com/store/apps/details?id=com.fatakpay&hl=en&gl=in",
+  "updated": "2026-12-12T19:25:49Z",
+  "version": "6.26.1",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://fatakpay.com/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.571,
+   "dist": {
+    "1": 178,
+    "2": 12,
+    "3": 23,
+    "4": 65,
+    "5": 1722
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 32
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 23
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 16
+    }
+   ],
+   "newest": "2026-12-12T12:37:30Z",
+   "oldest": "2026-12-09T02:22:24Z"
+  }
+ },
+ {
+  "appId": "com.policybazaar",
+  "name": "Policybazaar - Buy Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.4005375,
+  "ratingsCount": 675093,
+  "developerEmail": "app@policybazaar.com",
+  "icon": "https://play-lh.googleusercontent.com/lucO5oQPtUikIDaxAcrWS3R_dbp-YGoBzSrw06TID4v8M1QlybH0oGWzbHTvXLB4RPg46l4a85MpB3Pr8wfUmg",
+  "url": "https://play.google.com/store/apps/details?id=com.policybazaar&hl=en&gl=in",
+  "updated": "2026-11-20T13:03:25Z",
+  "version": "5.26.1106",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.policybazaar.com/legal-and-admin-policies/",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.188,
+   "dist": {
+    "1": 837,
+    "2": 33,
+    "3": 45,
+    "4": 86,
+    "5": 999
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 172
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 166
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 16
+    }
+   ],
+   "newest": "2026-12-12T12:04:49Z",
+   "oldest": "2026-08-05T13:16:38Z"
+  }
+ },
+ {
+  "appId": "com.godigit.digit",
+  "name": "Digit Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.7926893,
+  "ratingsCount": 133259,
+  "developerEmail": "digit.licensing@godigit.com",
+  "icon": "https://play-lh.googleusercontent.com/PcfhtenUInqt8ccNqZyQM-DMyzIrBNBg0kv9WT4QrkQbxD29Ws0MmuGSo7srSUfa-S94pVyBFzefEdXh_DTigg",
+  "url": "https://play.google.com/store/apps/details?id=com.godigit.digit&hl=en&gl=in",
+  "updated": "2026-11-30T16:31:44Z",
+  "version": "3.41",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.godigit.com/privacy-policy/app",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.093,
+   "dist": {
+    "1": 398,
+    "2": 23,
+    "3": 25,
+    "4": 102,
+    "5": 1452
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 100
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 47
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 27
+    }
+   ],
+   "newest": "2026-12-12T08:40:57Z",
+   "oldest": "2026-07-01T06:03:53Z"
+  }
+ },
+ {
+  "appId": "info.vehicle.rto.car",
+  "name": "MyMotor: Challan, EV, RTO Info",
+  "state": null,
+  "category": "insurance",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.4948034,
+  "ratingsCount": 26606,
+  "developerEmail": "help@mymotor.in",
+  "icon": "https://play-lh.googleusercontent.com/olKCqACfzvTzHjwBQ_KywoUXzDCcD7fQB1q4wDteWBe8sGcfDuTwr2nQkdXhgkOanHWwxmGaAXcZdvq3OgBBoYY",
+  "url": "https://play.google.com/store/apps/details?id=info.vehicle.rto.car&hl=en&gl=in",
+  "updated": "2026-12-04T21:17:50Z",
+  "version": "5.8.1",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.mymotor.in/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.462,
+   "dist": {
+    "1": 171,
+    "2": 18,
+    "3": 40,
+    "4": 259,
+    "5": 1512
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 11
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 3
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 1
+    }
+   ],
+   "newest": "2026-12-12T09:37:08Z",
+   "oldest": "2026-05-26T12:41:06Z"
+  }
+ },
+ {
+  "appId": "in.mintpro",
+  "name": "TurtlemintPro - Sell Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.399621,
+  "ratingsCount": 36933,
+  "developerEmail": "support@mintpro.in",
+  "icon": "https://play-lh.googleusercontent.com/wlylJgzuvSbM-X-lIEV9CdEOt9VdKnu2zXBTNXaj5Q-X9j4MFW0DiBfb6KPnNO-3nJin5nAjwUmYMfQRtorL",
+  "url": "https://play.google.com/store/apps/details?id=in.mintpro&hl=en&gl=in",
+  "updated": "2026-11-26T11:47:40Z",
+  "version": "8.6.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.turtlemintpro.com/privacy-policy/",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.228,
+   "dist": {
+    "1": 299,
+    "2": 29,
+    "3": 41,
+    "4": 179,
+    "5": 1452
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 61
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 45
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 14
+    }
+   ],
+   "newest": "2026-12-12T05:09:03Z",
+   "oldest": "2025-03-01T05:43:20Z"
+  }
+ },
+ {
+  "appId": "com.hdfcclife.activities",
+  "name": "HDFC Life Insurance App",
+  "state": null,
+  "category": "insurance",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.435435,
+  "ratingsCount": 38056,
+  "developerEmail": "apps@hdfclife.com",
+  "icon": "https://play-lh.googleusercontent.com/W-CX-gdzlRCntmr_NBQDfTKl-MEU6xUEXIY3iXm1RZkC7OOAcov5v-O6Y9Vff93yjVovtOI015v6r3lyml4JEA",
+  "url": "https://play.google.com/store/apps/details?id=com.hdfcclife.activities&hl=en&gl=in",
+  "updated": "2026-12-07T11:33:58Z",
+  "version": "9.3",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "http://www.hdfclife.com/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.346,
+   "dist": {
+    "1": 700,
+    "2": 77,
+    "3": 64,
+    "4": 148,
+    "5": 1011
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 147
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 61
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 47
+    }
+   ],
+   "newest": "2026-12-12T11:23:14Z",
+   "oldest": "2024-11-14T15:44:11Z"
+  }
+ },
+ {
+  "appId": "com.moneytap.bnpl.app",
+  "name": "Freo - Loan, Credit, Gold, FD",
+  "state": null,
+  "category": "insurance",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.076447,
+  "ratingsCount": 143317,
+  "developerEmail": "hello@freo.money",
+  "icon": "https://play-lh.googleusercontent.com/fgbFJXBfkl93274oiGOuZumiZ4mUVG5eowpt6UbFa1ASpURD1bGToHZ6sT3N2E152ZiecXYPAn9o9C7H9N79RA",
+  "url": "https://play.google.com/store/apps/details?id=com.moneytap.bnpl.app&hl=en&gl=in",
+  "updated": "2026-12-07T04:04:54Z",
+  "version": "3.7.1",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://freopay.com/privacy-policy/",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.829,
+   "dist": {
+    "1": 982,
+    "2": 61,
+    "3": 62,
+    "4": 108,
+    "5": 787
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 183
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 148
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 76
+    }
+   ],
+   "newest": "2026-12-12T11:09:26Z",
+   "oldest": "2026-04-11T11:35:33Z"
+  }
+ },
+ {
+  "appId": "br.com.youse",
+  "name": "Youse: Seguros Auto, Casa e +",
+  "state": null,
+  "category": "insurance",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 3.3333333,
+  "ratingsCount": 71610,
+  "developerEmail": "meajuda@youse.com.br",
+  "icon": "https://play-lh.googleusercontent.com/s4WPx8clNfw163a4yxhMJkINCG4s_9oJm5oDMB4J7piv51zcNhOeYhCUCw-ybLx0gYTENFn7JlZIPTFQGD9GhA",
+  "url": "https://play.google.com/store/apps/details?id=br.com.youse&hl=en&gl=in",
+  "updated": "2026-12-07T19:15:23Z",
+  "version": "5.22.1",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://csh.my.site.com/portalprivacidade/s/",
+  "summary": {
+   "reviewCount": 157,
+   "avgScore": 2.904,
+   "dist": {
+    "1": 70,
+    "2": 10,
+    "3": 7,
+    "4": 5,
+    "5": 65
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 3
+    }
+   ],
+   "newest": "2026-12-07T21:59:50Z",
+   "oldest": "2016-06-20T19:07:42Z"
+  }
+ },
+ {
+  "appId": "com.tataaialife",
+  "name": "Tata AIA Life Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.6496696,
+  "ratingsCount": 119714,
+  "developerEmail": "mobileapp@tataaia.com",
+  "icon": "https://play-lh.googleusercontent.com/4puClB5wvLTyglJi0pXYs9DcE5cBATQnN8n7UDmJk2p3bjHUSQFornKuEMDLKGU37TSoCaWVywsRd8vK6wUU",
+  "url": "https://play.google.com/store/apps/details?id=com.tataaialife&hl=en&gl=in",
+  "updated": "2026-11-26T19:02:58Z",
+  "version": "3.2.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.tataaia.com/privacy-policy.html",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.248,
+   "dist": {
+    "1": 256,
+    "2": 40,
+    "3": 79,
+    "4": 202,
+    "5": 1423
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 48
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 34
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 7
+    }
+   ],
+   "newest": "2026-12-12T07:10:23Z",
+   "oldest": "2026-02-04T10:37:33Z"
+  }
+ },
+ {
+  "appId": "com.tataaig.android",
+  "name": "TATA AIG Insurance App",
+  "state": null,
+  "category": "insurance",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.6186004,
+  "ratingsCount": 54167,
+  "developerEmail": "app@tataaig.com",
+  "icon": "https://play-lh.googleusercontent.com/TIeh6lOa9fTSCfLB6a9MIjvy9gYahBv_VzGn5FKkHk4Y8oQKokhH0MC9RnqKvVLFg5vK5Ku4lewhtdclKdc4kg",
+  "url": "https://play.google.com/store/apps/details?id=com.tataaig.android&hl=en&gl=in",
+  "updated": "2026-12-10T14:28:08Z",
+  "version": "4.5.3",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.tataaig.com/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.208,
+   "dist": {
+    "1": 325,
+    "2": 21,
+    "3": 26,
+    "4": 169,
+    "5": 1459
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 91
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 63
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 17
+    }
+   ],
+   "newest": "2026-12-12T11:30:07Z",
+   "oldest": "2026-03-16T06:18:24Z"
+  }
+ },
+ {
+  "appId": "com.ipru.iciciprulife.customer.release",
+  "name": "ICICI Life Insurance App",
+  "state": null,
+  "category": "insurance",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.6210356,
+  "ratingsCount": 108293,
+  "developerEmail": "lifeline@iciciprulife.com",
+  "icon": "https://play-lh.googleusercontent.com/PMIoLEsTfFFbJLWBsAPBGSPulFANc4lW789rJqZfruUMqj5ncjJOYxkRcW9qt9l5wM6wu01EU8r4sGtno9tcHw",
+  "url": "https://play.google.com/store/apps/details?id=com.ipru.iciciprulife.customer.release&hl=en&gl=in",
+  "updated": "2026-12-10T09:26:15Z",
+  "version": "4.0.1",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.iciciprulife.com/privacy-policy.html",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.293,
+   "dist": {
+    "1": 248,
+    "2": 29,
+    "3": 71,
+    "4": 193,
+    "5": 1459
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 45
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 31
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 20
+    }
+   ],
+   "newest": "2026-12-12T06:19:17Z",
+   "oldest": "2026-03-06T03:00:54Z"
+  }
+ },
+ {
+  "appId": "com.sbig.insurance",
+  "name": "SBI General Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.6192384,
+  "ratingsCount": 9968,
+  "developerEmail": "customer.app@sbigeneral.in",
+  "icon": "https://play-lh.googleusercontent.com/_l0C2EhCKi7w7_Soc4srYdAfrQh_Sjo_r470OOfAAuDc4EwD64mTs6B_Q_KxgzeM6ekl-TZjCq0bSYv6T4q6",
+  "url": "https://play.google.com/store/apps/details?id=com.sbig.insurance&hl=en&gl=in",
+  "updated": "2026-11-25T15:44:31Z",
+  "version": "2.1.6",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://mobileapi.sbigeneral.in/webcore/arogya_plus_privacy_policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.312,
+   "dist": {
+    "1": 744,
+    "2": 62,
+    "3": 57,
+    "4": 101,
+    "5": 1036
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 160
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 84
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 81
+    }
+   ],
+   "newest": "2026-12-12T12:16:10Z",
+   "oldest": "2023-05-22T10:26:31Z"
+  }
+ },
+ {
+  "appId": "com.maxlifeinsurance.www.twa",
+  "name": "Axis Max life Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.7439613,
+  "ratingsCount": 12201,
+  "developerEmail": "Helpdesk.homeoffice@axismaxlife.com",
+  "icon": "https://play-lh.googleusercontent.com/tm25LA0zBE-B83fkH7qNx9wHvciyH9c2P4Oyjj6gcjBuAwpYNRYATs8tYPmN9D1z5xBb5Vzbw9COTi8NVW1BH5o",
+  "url": "https://play.google.com/store/apps/details?id=com.maxlifeinsurance.www.twa&hl=en&gl=in",
+  "updated": "2026-11-26T14:38:24Z",
+  "version": "2.8.6",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.maxlifeinsurance.com/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.171,
+   "dist": {
+    "1": 333,
+    "2": 23,
+    "3": 20,
+    "4": 216,
+    "5": 1408
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 74
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 54
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 9
+    }
+   ],
+   "newest": "2026-12-12T10:48:05Z",
+   "oldest": "2025-12-01T05:09:20Z"
+  }
+ },
+ {
+  "appId": "com.rgi.customerapp.live",
+  "name": "IndusInd Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.2227745,
+  "ratingsCount": 22372,
+  "developerEmail": "rgi.gomobile@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/Clb2YIDpNFd4iG2fBFtNADnd8Ktd2LcRpdX6uiQWwKpb9TMeVm44z4sZ4k_esN81RkNanaz_2TZgwoXfcIc65A",
+  "url": "https://play.google.com/store/apps/details?id=com.rgi.customerapp.live&hl=en&gl=in",
+  "updated": "2026-10-18T23:33:11Z",
+  "version": "1.2.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.indusindinsurance.com/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.622,
+   "dist": {
+    "1": 1085,
+    "2": 71,
+    "3": 46,
+    "4": 112,
+    "5": 686
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 245
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 103
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 51
+    }
+   ],
+   "newest": "2026-12-12T09:06:26Z",
+   "oldest": "2025-02-19T12:50:03Z"
+  }
+ },
+ {
+  "appId": "in.farmguide.farmerapp.central",
+  "name": "Crop Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 3.6099427,
+  "ratingsCount": 5235,
+  "developerEmail": "help.agri-insurance@gov.in",
+  "icon": "https://play-lh.googleusercontent.com/IJzkBsLk1KTTty_0TTYQe_8ivky6ovud_6A1NJeaRdeJh6Vn6G6Lc39dnnuGXC8w2t7rp8Oqc0TYL9btNBqX",
+  "url": "https://play.google.com/store/apps/details?id=in.farmguide.farmerapp.central&hl=en&gl=in",
+  "updated": "2026-12-02T10:34:13Z",
+  "version": "4.0.45",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://pmfby.gov.in/privacyPolicy",
+  "summary": {
+   "reviewCount": 1724,
+   "avgScore": 2.434,
+   "dist": {
+    "1": 993,
+    "2": 76,
+    "3": 63,
+    "4": 98,
+    "5": 494
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 103
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 51
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 31
+    }
+   ],
+   "newest": "2026-12-11T11:33:16Z",
+   "oldest": "2019-01-02T07:01:14Z"
+  }
+ },
+ {
+  "appId": "fr.maif.digital.maifetmoi",
+  "name": "MAIF - Assurances auto, maison",
+  "state": null,
+  "category": "insurance",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": null,
+  "ratingsCount": null,
+  "developerEmail": "assistance-applimobile@maif.fr",
+  "icon": "https://play-lh.googleusercontent.com/DrfiWhbngC8qx0fw0n9AO7wSlCtJhJUGHsrWnsr9xsR1MUqL7Iax6lTrDfAEijXDtInzYi43ygfWyyzebia_",
+  "url": "https://play.google.com/store/apps/details?id=fr.maif.digital.maifetmoi&hl=en&gl=in",
+  "updated": "2026-12-09T15:41:30Z",
+  "version": "11.45.2",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://content.maif.fr/sites/site-content/public/applicationmobile/application-maif-donnees-personnelles-contenufull-v4.html",
+  "summary": {
+   "reviewCount": 16,
+   "avgScore": 2.875,
+   "dist": {
+    "1": 6,
+    "2": 2,
+    "3": 1,
+    "4": 2,
+    "5": 5
+   },
+   "themes": [],
+   "newest": "2026-05-12T23:20:34Z",
+   "oldest": "2017-09-19T20:29:38Z"
+  }
+ },
+ {
+  "appId": "com.shtrafua.android.shtrafua",
+  "name": "Traffic Tickets UA - Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": null,
+  "ratingsCount": null,
+  "developerEmail": "shtrafua@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/snm1kQlQD2V1QAgztkv14lnQAhc-p0ZTbiIKOYH1pn9U9UeVkfkFqSDyZB4U0kaeWoMTDqOp8yKgbqHVbh2D",
+  "url": "https://play.google.com/store/apps/details?id=com.shtrafua.android.shtrafua&hl=en&gl=in",
+  "updated": "2026-11-30T11:52:08Z",
+  "version": "8.0.1",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://shtrafua.com/ugoda-koristuvacha#Privacy",
+  "summary": {
+   "reviewCount": 110,
+   "avgScore": 3.391,
+   "dist": {
+    "1": 29,
+    "2": 8,
+    "3": 14,
+    "4": 9,
+    "5": 50
+   },
+   "themes": [],
+   "newest": "2026-11-19T19:43:04Z",
+   "oldest": "2017-01-05T13:59:52Z"
+  }
+ },
+ {
+  "appId": "com.alanmobile",
+  "name": "Alan: Health Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "maxInstalls": null,
+  "score": 5,
+  "ratingsCount": 7395,
+  "developerEmail": "contact@alan.com",
+  "icon": "https://play-lh.googleusercontent.com/dKyXrKBBPF01ThAqiPiZ_qhAQcH_2BlwIhRh3bBietSKwb4lTnKmzU2QxXbGOesrxbZCmYclJfDr6oSLi_GZoQ",
+  "url": "https://play.google.com/store/apps/details?id=com.alanmobile&hl=en&gl=in",
+  "updated": "2026-12-11T14:34:24Z",
+  "version": "1.480.1",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://alan.com/fr-fr/privacy",
+  "summary": {
+   "reviewCount": 73,
+   "avgScore": 3.466,
+   "dist": {
+    "1": 23,
+    "2": 3,
+    "3": 2,
+    "4": 7,
+    "5": 38
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 7
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 2
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 1
+    }
+   ],
+   "newest": "2026-12-03T13:56:12Z",
+   "oldest": "2018-02-16T18:01:06Z"
+  }
+ },
+ {
+  "appId": "com.coversure",
+  "name": "CoverSure: Insurance made easy",
+  "state": null,
+  "category": "insurance",
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "maxInstalls": null,
+  "score": 4.8235292,
+  "ratingsCount": 1643,
+  "developerEmail": "digital@coversure.in",
+  "icon": "https://play-lh.googleusercontent.com/nKtddRj3Nl7tiSmdfUYkfjeVEsTDA2rZytMGLlNS1fKmd_E3w2iXYFXAFoxVxjHSaIg6eIu8zcqy4hwg6hNXcw",
+  "url": "https://play.google.com/store/apps/details?id=com.coversure&hl=en&gl=in",
+  "updated": "2026-12-04T10:01:33Z",
+  "version": "7.33",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.coversure.in/privacy-policy",
+  "summary": {
+   "reviewCount": 1325,
+   "avgScore": 4.331,
+   "dist": {
+    "1": 194,
+    "2": 20,
+    "3": 14,
+    "4": 22,
+    "5": 1075
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 18
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 9
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 7
+    }
+   ],
+   "newest": "2026-12-09T18:17:55Z",
+   "oldest": "2024-01-05T10:39:00Z"
+  }
+ },
+ {
+  "appId": "andriodcarinsurance.sanjitcarinsurance",
+  "name": "Motor Insurance Calculator",
+  "state": null,
+  "category": "insurance",
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "maxInstalls": null,
+  "score": 4.0325203,
+  "ratingsCount": 3992,
+  "developerEmail": "info@echomark.in",
+  "icon": "https://play-lh.googleusercontent.com/qMJKCwmCp8RN_2LoJk_Lem-BSZY-teMigbF6ixTFRdJt4Pmmp_8MJ80eGdk-EAtw8gMIEdfNDVDBL_31kdRMiPs",
+  "url": "https://play.google.com/store/apps/details?id=andriodcarinsurance.sanjitcarinsurance&hl=en&gl=in",
+  "updated": "2026-12-07T14:17:39Z",
+  "version": "66.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://echomark.in/privacypolicy.html",
+  "summary": {
+   "reviewCount": 1821,
+   "avgScore": 4.356,
+   "dist": {
+    "1": 145,
+    "2": 40,
+    "3": 101,
+    "4": 270,
+    "5": 1265
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 11
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 9
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 6
+    }
+   ],
+   "newest": "2026-11-06T07:56:01Z",
+   "oldest": "2015-12-07T05:26:03Z"
+  }
+ },
+ {
+  "appId": "com.bajaj.life",
+  "name": "Bajaj Life Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "maxInstalls": null,
+  "score": 4.6,
+  "ratingsCount": 2056,
+  "developerEmail": "bajajlife.tech@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/zF2ECBsS13gMIvKlZs2Rnnu0Jpxg7GksCf2r1O-Xa-jd6Nsw4Nea_hvPyDOq9t82NezATm0VlWvbVRGQRdQJh50",
+  "url": "https://play.google.com/store/apps/details?id=com.bajaj.life&hl=en&gl=in",
+  "updated": "2026-12-06T07:46:52Z",
+  "version": "1.0.36",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.bajajlifeinsurance.com/privacy-policy.html",
+  "summary": {
+   "reviewCount": 1139,
+   "avgScore": 3.235,
+   "dist": {
+    "1": 434,
+    "2": 42,
+    "3": 32,
+    "4": 84,
+    "5": 547
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 104
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 34
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 28
+    }
+   ],
+   "newest": "2026-12-11T17:49:26Z",
+   "oldest": "2025-08-28T11:45:09Z"
+  }
+ },
+ {
+  "appId": "com.wyh.chola",
+  "name": "Chola MS Insurance App",
+  "state": null,
+  "category": "insurance",
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "maxInstalls": null,
+  "score": 3.6825397,
+  "ratingsCount": 1912,
+  "developerEmail": "cholamsdigital65@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/bLK1M4oDbtrmards1_VkYmqu5PkSzZePRYwXI_EL4sTh5G0Fm1UtDkMl18BYzLCU_PDGuHFC_cBNkO-Q1J3WWQ",
+  "url": "https://play.google.com/store/apps/details?id=com.wyh.chola&hl=en&gl=in",
+  "updated": "2026-11-30T09:06:22Z",
+  "version": "4.0.5",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.cholainsurance.com/privacy-policy",
+  "summary": {
+   "reviewCount": 1066,
+   "avgScore": 3.114,
+   "dist": {
+    "1": 466,
+    "2": 27,
+    "3": 9,
+    "4": 47,
+    "5": 517
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 113
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 46
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 33
+    }
+   ],
+   "newest": "2026-12-07T06:12:10Z",
+   "oldest": "2022-07-06T17:16:01Z"
+  }
+ },
+ {
+  "appId": "pe.com.pacifico.miespacio",
+  "name": "Mi Espacio Pacífico",
+  "state": null,
+  "category": "insurance",
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "maxInstalls": null,
+  "score": null,
+  "ratingsCount": null,
+  "developerEmail": "miespacio@pacifico.com.pe",
+  "icon": "https://play-lh.googleusercontent.com/7iKD-tUNr43WATpABITasJTdBmwTN5auiCq8UvP_ip7c2luv5xJyzCILKMjgH3fW6A5xgngGfQwXga__KGRZVCo",
+  "url": "https://play.google.com/store/apps/details?id=pe.com.pacifico.miespacio&hl=en&gl=in",
+  "updated": "2026-12-01T23:05:23Z",
+  "version": "3.29.11",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "http://www.pacifico.com.pe/transparencia/politica-privacidad#privacidad",
+  "summary": {
+   "reviewCount": 42,
+   "avgScore": 1.381,
+   "dist": {
+    "1": 33,
+    "2": 6,
+    "3": 1,
+    "4": 0,
+    "5": 2
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 1
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 1
+    }
+   ],
+   "newest": "2026-09-26T02:43:24Z",
+   "oldest": "2019-11-29T22:18:29Z"
+  }
+ },
+ {
+  "appId": "com.icicilombard.ipartnerpro",
+  "name": "IL Nysa for Insurance Partners",
+  "state": null,
+  "category": "insurance",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": null,
+  "score": 4.548896,
+  "ratingsCount": 3170,
+  "developerEmail": "becomeapos@icicilombard.com",
+  "icon": "https://play-lh.googleusercontent.com/bMfoBUeTeHQ8gM7q6V4ODpgYrj8IklGbfsS03MZvsRVgWGH8zUj-MMnLJwZ1GDiEYgX8aZVcRJ6EQBclxcYbgQ",
+  "url": "https://play.google.com/store/apps/details?id=com.icicilombard.ipartnerpro&hl=en&gl=in",
+  "updated": "2026-12-03T04:58:49Z",
+  "version": "4.1.14",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.icicilombard.com/legal/privacy-policy",
+  "summary": {
+   "reviewCount": 422,
+   "avgScore": 3.374,
+   "dist": {
+    "1": 141,
+    "2": 18,
+    "3": 19,
+    "4": 30,
+    "5": 214
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 21
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 20
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 15
+    }
+   ],
+   "newest": "2026-10-29T05:01:29Z",
+   "oldest": "2022-08-16T08:52:46Z"
+  }
+ },
+ {
+  "appId": "in.probusinsurance.app",
+  "name": "Probus Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": null,
+  "score": 4.547486,
+  "ratingsCount": 3598,
+  "developerEmail": "head@probusinsurance.in",
+  "icon": "https://play-lh.googleusercontent.com/wx_ZY2GWBe5T-Ng-7AYBwx44Jk0krc7Cs5QtGDUNmths2uUljuQAfRLOy5uXbecbE3-Mj_u92bVZVoNJnwmJRQ",
+  "url": "https://play.google.com/store/apps/details?id=in.probusinsurance.app&hl=en&gl=in",
+  "updated": "2026-12-10T09:39:14Z",
+  "version": "15.08",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "http://buy.probusinsurance.com/Html/PrivacyPolicy/privacy_policy_probus.html",
+  "summary": {
+   "reviewCount": 785,
+   "avgScore": 4.098,
+   "dist": {
+    "1": 128,
+    "2": 16,
+    "3": 37,
+    "4": 74,
+    "5": 530
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 16
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 16
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 8
+    }
+   ],
+   "newest": "2026-11-09T07:08:07Z",
+   "oldest": "2018-03-24T12:32:19Z"
+  }
+ },
+ {
+  "appId": "com.movcar",
+  "name": "MOVCAR - Fleet Management",
+  "state": null,
+  "category": "insurance",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": null,
+  "score": 4.5,
+  "ratingsCount": 3104,
+  "developerEmail": "office@movcar.app",
+  "icon": "https://play-lh.googleusercontent.com/5BwvFY6q-Y8pVBxhO7zAxnLrogo9YXdT9eq9C5LkJhT0ezrvB8E_qMQYKxNUflp2u1Itvq6SkcvmMBjYOTbs",
+  "url": "https://play.google.com/store/apps/details?id=com.movcar&hl=en&gl=in",
+  "updated": "2026-11-23T12:07:51Z",
+  "version": "1.8.30",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://movcar.app/privacy_policy_en",
+  "summary": {
+   "reviewCount": 85,
+   "avgScore": 3.859,
+   "dist": {
+    "1": 12,
+    "2": 8,
+    "3": 8,
+    "4": 9,
+    "5": 48
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 1
+    }
+   ],
+   "newest": "2025-06-27T22:19:05Z",
+   "oldest": "2020-07-20T14:55:54Z"
+  }
+ },
+ {
+  "appId": "com.coverfox.app",
+  "name": "Coverfox: Bike & Car Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": null,
+  "score": 4.37,
+  "ratingsCount": 942,
+  "developerEmail": "app@coverfox.com",
+  "icon": "https://play-lh.googleusercontent.com/w0Jy74TnNFP83AdT3fsI94b5UNHC9wuE06rFUqjzdqhPDEWTCICR-7ubmcdqutEZCk40OlhF6GHXTUTgjvPt",
+  "url": "https://play.google.com/store/apps/details?id=com.coverfox.app&hl=en&gl=in",
+  "updated": "2023-10-10T09:53:24Z",
+  "version": "4.0.5",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.coverfox.com/privacy-policy/",
+  "summary": {
+   "reviewCount": 362,
+   "avgScore": 3.68,
+   "dist": {
+    "1": 101,
+    "2": 8,
+    "3": 10,
+    "4": 30,
+    "5": 213
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 30
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 21
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 4
+    }
+   ],
+   "newest": "2026-10-19T04:33:57Z",
+   "oldest": "2021-03-31T06:26:08Z"
+  }
+ },
+ {
+  "appId": "com.turtlemintconsumerapp",
+  "name": "Turtlemint Insurance & Claims",
+  "state": null,
+  "category": "insurance",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": null,
+  "score": 4.3,
+  "ratingsCount": 561,
+  "developerEmail": "product@turtlemint.com",
+  "icon": "https://play-lh.googleusercontent.com/dDTHMpc8DXB51dxyFyXgf49BNmmut8lR6tiFD-VDBWboj5kfkRIioleYrl-7gyFMZuAT-SflxS42xkP5dWykjA",
+  "url": "https://play.google.com/store/apps/details?id=com.turtlemintconsumerapp&hl=en&gl=in",
+  "updated": "2026-12-09T14:46:40Z",
+  "version": "0.5.21",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.turtlemint.com/turtlemint-privacy-policy/",
+  "summary": {
+   "reviewCount": 214,
+   "avgScore": 4.294,
+   "dist": {
+    "1": 28,
+    "2": 6,
+    "3": 4,
+    "4": 13,
+    "5": 163
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 4
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 4
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 3
+    }
+   ],
+   "newest": "2026-10-16T12:37:06Z",
+   "oldest": "2023-01-25T18:34:34Z"
+  }
+ },
+ {
+  "appId": "in.mycardatabase.motorinsurancecalculaterpro",
+  "name": "Motor Insurance Calculator Pro",
+  "state": null,
+  "category": "insurance",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": null,
+  "score": 4.0588236,
+  "ratingsCount": 1881,
+  "developerEmail": "info@echomark.in",
+  "icon": "https://play-lh.googleusercontent.com/zKEib7OSIY7xlYB8GjRjDfU3il8H2PTD-ZMwNQrP7gak4E-GYVKzt2yzOh0jrW-zSHE6gTTObu09BOMMGavS4w",
+  "url": "https://play.google.com/store/apps/details?id=in.mycardatabase.motorinsurancecalculaterpro&hl=en&gl=in",
+  "updated": "2026-09-20T20:27:00Z",
+  "version": "39.3.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://echomark.in/privacypolicy.html",
+  "summary": {
+   "reviewCount": 1015,
+   "avgScore": 4.359,
+   "dist": {
+    "1": 99,
+    "2": 20,
+    "3": 41,
+    "4": 113,
+    "5": 742
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 8
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 5
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 4
+    }
+   ],
+   "newest": "2026-11-20T03:42:47Z",
+   "oldest": "2018-12-15T12:07:08Z"
+  }
+ },
+ {
+  "appId": "gosoftware.sanjitcarinsurance",
+  "name": "Motor Insurance Calculator EZY",
+  "state": null,
+  "category": "insurance",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": null,
+  "score": 3.971698,
+  "ratingsCount": 759,
+  "developerEmail": "info@echomark.in",
+  "icon": "https://play-lh.googleusercontent.com/Nr6mhRV0JO5zRRcA3MTHmQWg6VCHKoN9aYhZRwqVRJ198cOSZDCdCp6xVmZ6eJZJyw3wt0qpQU8bFUIsYf_E8A",
+  "url": "https://play.google.com/store/apps/details?id=gosoftware.sanjitcarinsurance&hl=en&gl=in",
+  "updated": "2026-09-20T21:43:14Z",
+  "version": "8.6.8",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://echomark.in/privacypolicy.html",
+  "summary": {
+   "reviewCount": 300,
+   "avgScore": 3.977,
+   "dist": {
+    "1": 47,
+    "2": 10,
+    "3": 22,
+    "4": 45,
+    "5": 176
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 3
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 1
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 1
+    }
+   ],
+   "newest": "2026-12-06T16:09:10Z",
+   "oldest": "2019-06-15T06:50:13Z"
+  }
+ },
+ {
+  "appId": "com.insurancedekho.pos",
+  "name": "IDEdge by InsuranceDekho",
+  "state": null,
+  "category": "insurance",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": null,
+  "score": 3.4939024,
+  "ratingsCount": 4930,
+  "developerEmail": "apps@insurancedekho.com",
+  "icon": "https://play-lh.googleusercontent.com/kE3bNurDXQ3jRw39VJ07sntjmKxz9CeUXq_cA3wdemtR9mxP3kQ5YFVVjXPFT55P-QkGO-h3mxLmWwPt8quluQ",
+  "url": "https://play.google.com/store/apps/details?id=com.insurancedekho.pos&hl=en&gl=in",
+  "updated": "2026-12-11T05:51:18Z",
+  "version": "3.9.9",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.insurancedekho.com/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.974,
+   "dist": {
+    "1": 434,
+    "2": 43,
+    "3": 30,
+    "4": 126,
+    "5": 1367
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 94
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 86
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 28
+    }
+   ],
+   "newest": "2026-12-11T07:02:48Z",
+   "oldest": "2022-01-13T07:20:55Z"
+  }
+ },
+ {
+  "appId": "com.nlife.nationallife",
+  "name": "National Life Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": null,
+  "score": 3.6296296,
+  "ratingsCount": 323,
+  "developerEmail": "it@nationallife.com.np",
+  "icon": "https://play-lh.googleusercontent.com/j4tkHD5jzo4fasqR8HbK0XH5oOg_rZLQ4vi0zTNc7z7kg-2AWbytgOxHvMYwoyf3p8RffS1Pd88yKpB_hEyx5ZQ",
+  "url": "https://play.google.com/store/apps/details?id=com.nlife.nationallife&hl=en&gl=in",
+  "updated": "2026-12-09T06:36:05Z",
+  "version": "10.2.24",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.freeprivacypolicy.com/live/0c711b6c-5729-456a-a941-b7700c1e1acc",
+  "summary": {
+   "reviewCount": 96,
+   "avgScore": 3.292,
+   "dist": {
+    "1": 33,
+    "2": 4,
+    "3": 6,
+    "4": 8,
+    "5": 45
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 4
+    },
+    {
+     "label": "Money stuck",
+     "count": 1
+    }
+   ],
+   "newest": "2026-08-26T10:41:13Z",
+   "oldest": "2020-06-19T03:27:14Z"
+  }
+ },
+ {
+  "appId": "com.robinhood.oneinsure",
+  "name": "OneInsure: Your Insurance App",
+  "state": null,
+  "category": "insurance",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": null,
+  "score": 3.29,
+  "ratingsCount": 609,
+  "developerEmail": "app-support@oneinsure.com",
+  "icon": "https://play-lh.googleusercontent.com/UGmIxg0H3Bw2qTxlM4jTrgxzEWR6AyzZhsW4BKDV8CzUAbxtQUlJtJHXzdwwclv965nTf7xVDTltXVtMydzGDA",
+  "url": "https://play.google.com/store/apps/details?id=com.robinhood.oneinsure&hl=en&gl=in",
+  "updated": "2026-10-13T10:36:55Z",
+  "version": "3.3.29",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "http://www.oneinsure.com/privacy-policy",
+  "summary": {
+   "reviewCount": 317,
+   "avgScore": 4.076,
+   "dist": {
+    "1": 60,
+    "2": 9,
+    "3": 8,
+    "4": 10,
+    "5": 230
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 12
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 7
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 4
+    }
+   ],
+   "newest": "2026-10-10T19:34:27Z",
+   "oldest": "2017-04-25T04:10:34Z"
+  }
+ },
+ {
+  "appId": "com.policyx.policyx",
+  "name": "Compare & Buy Insurance Online",
+  "state": null,
+  "category": "insurance",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": null,
+  "score": 3.01,
+  "ratingsCount": 375,
+  "developerEmail": "it@policyx.org",
+  "icon": "https://play-lh.googleusercontent.com/_chOEev8RmYtD-KbKXKsJ3_Mb0GojXuJruuAi2tHVe6r4RGc1p_fOF6uRvZKwe-phXLRp8LW0e9q5ylHYLusAA",
+  "url": "https://play.google.com/store/apps/details?id=com.policyx.policyx&hl=en&gl=in",
+  "updated": "2026-11-04T09:29:56Z",
+  "version": "4.2.9",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.policyx.com/privacy_policy.php",
+  "summary": {
+   "reviewCount": 132,
+   "avgScore": 2.659,
+   "dist": {
+    "1": 73,
+    "2": 1,
+    "3": 3,
+    "4": 8,
+    "5": 47
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 8
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 6
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 2
+    }
+   ],
+   "newest": "2026-08-21T07:03:48Z",
+   "oldest": "2018-06-23T06:21:59Z"
+  }
+ },
+ {
+  "appId": "com.gooseinsurance.goose",
+  "name": "Goose Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": null,
+  "score": null,
+  "ratingsCount": null,
+  "developerEmail": "support@gooseinsurance.com",
+  "icon": "https://play-lh.googleusercontent.com/e7FMM64-uU7xdJgtR4Kc-xYzWP3plnYw3eVFLu7wBsjm80moYmCdKAVbb4FH8FlQ8Uajn34t95ABdcEnaIlJ",
+  "url": "https://play.google.com/store/apps/details?id=com.gooseinsurance.goose&hl=en&gl=in",
+  "updated": "2026-10-14T21:50:43Z",
+  "version": "7.1.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.gooseinsurance.com/en-ca/privacy-policy",
+  "summary": {
+   "reviewCount": 207,
+   "avgScore": 3.159,
+   "dist": {
+    "1": 82,
+    "2": 7,
+    "3": 7,
+    "4": 18,
+    "5": 93
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 9
+    },
+    {
+     "label": "Uninstalled",
+     "count": 4
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 3
+    }
+   ],
+   "newest": "2026-12-10T01:49:47Z",
+   "oldest": "2018-06-23T21:56:25Z"
+  }
+ },
+ {
+  "appId": "co.ocho.android",
+  "name": "OCHO Affordable Car Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "50,000+",
+  "minInstalls": 50000,
+  "maxInstalls": null,
+  "score": null,
+  "ratingsCount": null,
+  "developerEmail": "support@ocho.co",
+  "icon": "https://play-lh.googleusercontent.com/ZrGbtbnud-RV5R4pLkFqSz4IA9h0WTr9ccgmdV8ML0EuOKrCowzpk8xPpZRLgaP8rQZB8UQiuZbRLIi_9bHV5Q",
+  "url": "https://play.google.com/store/apps/details?id=co.ocho.android&hl=en&gl=in",
+  "updated": "2026-12-11T18:58:54Z",
+  "version": "0.230.0",
+  "contentRating": "Rated for 18+",
+  "privacyPolicy": "https://www.ocho.co/privacy",
+  "summary": {
+   "reviewCount": 130,
+   "avgScore": 2.723,
+   "dist": {
+    "1": 64,
+    "2": 8,
+    "3": 7,
+    "4": 2,
+    "5": 49
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 9
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 3
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 2
+    }
+   ],
+   "newest": "2026-11-29T22:08:38Z",
+   "oldest": "2023-10-27T15:44:03Z"
+  }
+ },
+ {
+  "appId": "com.cars24.insure24",
+  "name": "Insure24: Car & Bike Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": null,
+  "score": 4.895238,
+  "ratingsCount": 508,
+  "developerEmail": "care@cars24.com",
+  "icon": "https://play-lh.googleusercontent.com/lcdzlbcT2mA7ZB43uRRFiysAcUiL197lZsENdjKr4OqyM6jhCPOX6zyldJ6zLfqYYBuM8GcSVTQf8GEfPH5G",
+  "url": "https://play.google.com/store/apps/details?id=com.cars24.insure24&hl=en&gl=in",
+  "updated": "2026-04-08T12:17:43Z",
+  "version": "1.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.cars24.com/privacy-policy/",
+  "summary": {
+   "reviewCount": 397,
+   "avgScore": 4.919,
+   "dist": {
+    "1": 4,
+    "2": 1,
+    "3": 1,
+    "4": 11,
+    "5": 380
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 1
+    }
+   ],
+   "newest": "2026-12-10T10:41:06Z",
+   "oldest": "2026-07-17T11:40:53Z"
+  }
+ },
+ {
+  "appId": "com.pg.premiumcalculator",
+  "name": "Motor Insurance Premium Calcul",
+  "state": null,
+  "category": "insurance",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": null,
+  "score": 4.38,
+  "ratingsCount": 170,
+  "developerEmail": "pranaygarg003@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/cm0b4TQiIWXRn_5XqkvGX67jnl4Bvy6ibYXPnhhXfG2HMYNRpDGUzgHDdbC9EmSdeUUEFmxaqUDvCjcd4-JG",
+  "url": "https://play.google.com/store/apps/details?id=com.pg.premiumcalculator&hl=en&gl=in",
+  "updated": "2025-09-22T13:21:37Z",
+  "version": "13.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://docs.google.com/document/d/e/2PACX-1vQWuH1QnV3kisLCr3GV6zYykmc--FBk1LCJtsZVr32nOQ0qyDCbj3418su9pajmsRlnUgbFEYVIf8rg/pub",
+  "summary": {
+   "reviewCount": 96,
+   "avgScore": 4.198,
+   "dist": {
+    "1": 10,
+    "2": 3,
+    "3": 7,
+    "4": 14,
+    "5": 62
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 1
+    }
+   ],
+   "newest": "2026-11-21T15:25:22Z",
+   "oldest": "2020-02-19T07:13:09Z"
+  }
+ },
+ {
+  "appId": "com.insurance.terminsurancecalculator",
+  "name": "Term Insurance Calculator",
+  "state": null,
+  "category": "insurance",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": null,
+  "score": 4.2906976,
+  "ratingsCount": 91,
+  "developerEmail": "jig.86.12@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/G-V20aOLLXgVc33m7nORyYRjAolcm73gQ0uDdR9ZRvepjqhVgiySd4SWP5NUltqB0ikpBwNuSWMRaQaZr2EahA",
+  "url": "https://play.google.com/store/apps/details?id=com.insurance.terminsurancecalculator&hl=en&gl=in",
+  "updated": "2026-11-16T08:21:50Z",
+  "version": "2.6",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://nextmobitsolutions.com/term-insurance-calculator/",
+  "summary": {
+   "reviewCount": 12,
+   "avgScore": 3.917,
+   "dist": {
+    "1": 3,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 8
+   },
+   "themes": [],
+   "newest": "2026-12-09T12:06:56Z",
+   "oldest": "2023-09-16T11:44:47Z"
+  }
+ },
+ {
+  "appId": "com.sanimareliancelife.lima",
+  "name": "Sanima Reliance Life Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": null,
+  "score": 4.25,
+  "ratingsCount": 44,
+  "developerEmail": "mitra@sanimareliancelife.com",
+  "icon": "https://play-lh.googleusercontent.com/zan4tQOs4sp5bwvr9YJybYlyZZTVZNr2EHKZVLTDzi7AU6KfDlmnNCVadO30fXLRa7wBOLJTPz_e07E9lH4Cag",
+  "url": "https://play.google.com/store/apps/details?id=com.sanimareliancelife.lima&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.sanimareliancelife.com/privacy-policy",
+  "summary": {
+   "reviewCount": 14,
+   "avgScore": 4.143,
+   "dist": {
+    "1": 2,
+    "2": 0,
+    "3": 2,
+    "4": 0,
+    "5": 10
+   },
+   "themes": [
+    {
+     "label": "Money stuck",
+     "count": 1
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 1
+    }
+   ],
+   "newest": "2026-08-11T03:50:52Z",
+   "oldest": "2023-07-01T10:20:38Z"
+  }
+ },
+ {
+  "appId": "com.smallsystem.smartagent",
+  "name": "Insurance Agent App",
+  "state": null,
+  "category": "insurance",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": null,
+  "score": 4.206897,
+  "ratingsCount": 95,
+  "developerEmail": "support@smartagent.co.in",
+  "icon": "https://play-lh.googleusercontent.com/wtJriiMF2G_rD0v52g9XiJQSNpxR0PTlXP70QCX8Ci4RlYyUOMbRrdn8TKfjk_3qnMYqf9KfFMcFqRcZ3uLm",
+  "url": "https://play.google.com/store/apps/details?id=com.smallsystem.smartagent&hl=en&gl=in",
+  "updated": "2025-08-05T05:43:43Z",
+  "version": "1.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "http://smartagent.co.in/privacypolicy",
+  "summary": {
+   "reviewCount": 75,
+   "avgScore": 4.133,
+   "dist": {
+    "1": 14,
+    "2": 1,
+    "3": 0,
+    "4": 6,
+    "5": 54
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 2
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 1
+    }
+   ],
+   "newest": "2025-08-04T07:33:31Z",
+   "oldest": "2021-02-08T10:38:24Z"
+  }
+ },
+ {
+  "appId": "com.uvdevloper.uvtechsoft.insurancecalc",
+  "name": "Motor Insurance Calculator",
+  "state": null,
+  "category": "insurance",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": null,
+  "score": 4.015625,
+  "ratingsCount": 65,
+  "developerEmail": "contact@uv-techsoft.com",
+  "icon": "https://play-lh.googleusercontent.com/mAV4rM_Y8JiYrW9xtTtAVoZujHGvlecXNSi59m9EnQWvraCbj-aMqGk2zYNcPjo5b4QgbcHM55fE3Oon7WkjmQ",
+  "url": "https://play.google.com/store/apps/details?id=com.uvdevloper.uvtechsoft.insurancecalc&hl=en&gl=in",
+  "updated": "2026-10-14T13:26:38Z",
+  "version": "2.6",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.uv-techsoft.com/privacypolicy.htm",
+  "summary": {
+   "reviewCount": 38,
+   "avgScore": 3.947,
+   "dist": {
+    "1": 6,
+    "2": 1,
+    "3": 5,
+    "4": 3,
+    "5": 23
+   },
+   "themes": [],
+   "newest": "2026-09-19T14:41:15Z",
+   "oldest": "2022-10-08T16:57:37Z"
+  }
+ },
+ {
+  "appId": "com.ageasfederal.customer",
+  "name": "Ageas Federal Life Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": null,
+  "score": 3.6153846,
+  "ratingsCount": 105,
+  "developerEmail": "SelvaKumar.Nadar@ageasfederal.com",
+  "icon": "https://play-lh.googleusercontent.com/3dJR_nNF220hyP5Jv8_OsDTaF13KU7FRvROyVib7BlC2PtFKwldq5TYAp6GuH4PLTCDmUhpylhYyW3ECryfLxNk",
+  "url": "https://play.google.com/store/apps/details?id=com.ageasfederal.customer&hl=en&gl=in",
+  "updated": "2026-11-20T11:58:52Z",
+  "version": "1.4.6",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://mypolicy.ageasfederal.com/assets/links/privacy-policy.html",
+  "summary": {
+   "reviewCount": 58,
+   "avgScore": 3.052,
+   "dist": {
+    "1": 25,
+    "2": 3,
+    "3": 2,
+    "4": 0,
+    "5": 28
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 5
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 5
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 2
+    }
+   ],
+   "newest": "2026-11-08T08:45:30Z",
+   "oldest": "2025-12-12T16:36:35Z"
+  }
+ },
+ {
+  "appId": "com.ifl.customerapp",
+  "name": "IndiaFirst Life Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": null,
+  "score": 2.92,
+  "ratingsCount": 25,
+  "developerEmail": "sunita.mehta@indiafirstlife.com",
+  "icon": "https://play-lh.googleusercontent.com/f_Rc7Lc3zyxt6kl6mDmBr6HJHnJ2GtmREE-H-bRjU5IhBp85D5n8K93m8T44nP9pw3rwBbfpSmsCc9P2DYLw",
+  "url": "https://play.google.com/store/apps/details?id=com.ifl.customerapp&hl=en&gl=in",
+  "updated": "2026-09-18T11:54:35Z",
+  "version": "1.0.5",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.indiafirstlife.com/privacy-policy",
+  "summary": {
+   "reviewCount": 11,
+   "avgScore": 1.727,
+   "dist": {
+    "1": 8,
+    "2": 0,
+    "3": 2,
+    "4": 0,
+    "5": 1
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 1
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 1
+    }
+   ],
+   "newest": "2026-12-08T10:39:40Z",
+   "oldest": "2026-08-24T11:46:19Z"
+  }
+ },
+ {
+  "appId": "hobbiton.gari_client_app",
+  "name": "Gari Motor Insurance",
+  "state": null,
+  "category": "insurance",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": null,
+  "score": null,
+  "ratingsCount": null,
+  "developerEmail": "inshuwasupport@hobbiton.co.zm",
+  "icon": "https://play-lh.googleusercontent.com/h45A22eoa52MMxgaBk4YuSBNb81nxnz8kEuab0W_DOsV93KdDyPkn1PKjMMZlXBPA7p1X4fuO6Wbaj2kQbrXLsQ",
+  "url": "https://play.google.com/store/apps/details?id=hobbiton.gari_client_app&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://joingari.com/privacy-policy",
+  "summary": {
+   "reviewCount": 9,
+   "avgScore": 3.222,
+   "dist": {
+    "1": 2,
+    "2": 2,
+    "3": 0,
+    "4": 2,
+    "5": 3
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 1
+    }
+   ],
+   "newest": "2026-09-30T17:52:48Z",
+   "oldest": "2021-10-07T12:59:40Z"
+  }
+ },
+ {
+  "appId": "za.co.virseker.app",
+  "name": "Virseker",
+  "state": null,
+  "category": "insurance",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": null,
+  "score": null,
+  "ratingsCount": null,
+  "developerEmail": "aanlynbystand@virseker.co.za",
+  "icon": "https://play-lh.googleusercontent.com/e65fAyjaBTk9ZyLUgYi-gQc3RoJ_eQgyYnniWMjD9hl8ZbnqjcTxrXvZZBb83N0YTY7UzPuomZwS1rqo3TxNkA",
+  "url": "https://play.google.com/store/apps/details?id=za.co.virseker.app&hl=en&gl=in",
+  "updated": "2026-12-08T21:20:30Z",
+  "version": "1.4.40",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.virseker.co.za/privacy-policy/",
+  "summary": {
+   "reviewCount": 190,
+   "avgScore": 3.332,
+   "dist": {
+    "1": 59,
+    "2": 15,
+    "3": 16,
+    "4": 4,
+    "5": 96
+   },
+   "themes": [
+    {
+     "label": "Money stuck",
+     "count": 1
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 1
+    }
+   ],
+   "newest": "2026-12-07T15:30:48Z",
+   "oldest": "2024-06-10T15:44:16Z"
+  }
+ }
+]

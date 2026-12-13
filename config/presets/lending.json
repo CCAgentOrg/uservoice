@@ -1,0 +1,206 @@
+{
+  "_comment": "UserVoice preset: Lending Voice \u2014 Lending apps from the inventory (title contains loan or query=emi), ranked by installs, top 50. Source: banking-apps-india inventory (data/expansion/universe.json); installs from inventory or gplayapi metadata. Source=scraper so --all-reviews paginates past the deployed gplayapi 500/app ceiling.",
+  "source": "scraper",
+  "apps": [
+    {
+      "appId": "com.phonepe.app",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.myairtelapp",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.whizdm.moneyview.loans",
+      "category": "fintech"
+    },
+    {
+      "appId": "org.altruist.BajajExperia",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.kreditbee.android",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.mobikwik_new",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.phonepe.app.business",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.fastbanking",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.ideopay.user",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.balancehero.truebalance",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.branch_international.branch.branch_demo_android",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.mpokket.app",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.csam.icici.bank.imobile",
+      "category": "bank"
+    },
+    {
+      "appId": "app.oolka.com",
+      "category": "fintech"
+    },
+    {
+      "appId": "in.rebase.app",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.ltfs.d2c",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.flexsalary",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.finance.loan.emicalculator",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.lendingplate",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.hdbfs.myportal",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.citrus.citruspay",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.rupeeredee.app",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.earlysalary.android",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.pocketly",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.zype.mobile",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.portal.hcin",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.innofinsolutions.instamoney",
+      "category": "fintech"
+    },
+    {
+      "appId": "in.hanafintech",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.nirafinance.customer",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.fatakpay",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.muthootfinance.imuthoot",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.postpe.app",
+      "category": "fintech"
+    },
+    {
+      "appId": "in.bajajfinservmarkets.app",
+      "category": "fintech"
+    },
+    {
+      "appId": "io.attabot.app.paymeindia",
+      "category": "fintech"
+    },
+    {
+      "appId": "co.tslc.cashe.android",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.shriram.one",
+      "category": "fintech"
+    },
+    {
+      "appId": "in.zestmoney.android.zestlife",
+      "category": "fintech"
+    },
+    {
+      "appId": "in.loanfront.android",
+      "category": "fintech"
+    },
+    {
+      "appId": "in.dmifinance.app",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.indigo.hdfcloans",
+      "category": "bank"
+    },
+    {
+      "appId": "com.gopaysense.android.boost",
+      "category": "fintech"
+    },
+    {
+      "appId": "in.pocketmitra",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.iifl.mobile.hfc",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.tatacapital.moneyfy",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.incred.customer",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.mgc.ogl",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.finnable.customer",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.continuum.emi.calculator",
+      "category": "fintech"
+    },
+    {
+      "appId": "rapidrupee.app",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.chinmay.io",
+      "category": "fintech"
+    }
+  ]
+}

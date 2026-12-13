@@ -1,0 +1,206 @@
+{
+  "_comment": "UserVoice preset: UPI Voice \u2014 UPI apps from the inventory (title/query contains upi), ranked by installs, top 50. Source: banking-apps-india inventory (data/expansion/universe.json); installs from inventory or gplayapi metadata. Source=scraper so --all-reviews paginates past the deployed gplayapi 500/app ceiling.",
+  "source": "scraper",
+  "apps": [
+    {
+      "appId": "com.phonepe.app",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.google.android.apps.nbu.paisa.user",
+      "category": "fintech"
+    },
+    {
+      "appId": "net.one97.paytm",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.whizdm.moneyview.loans",
+      "category": "fintech"
+    },
+    {
+      "appId": "org.altruist.BajajExperia",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.kreditbee.android",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.naviapp",
+      "category": "fintech"
+    },
+    {
+      "appId": "in.org.npci.upiapp",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.mobikwik_new",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.phonepe.app.business",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.axis.mobile",
+      "category": "bank"
+    },
+    {
+      "appId": "com.dreamplug.androidapp",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.balancehero.truebalance",
+      "category": "fintech"
+    },
+    {
+      "appId": "money.super.payments",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.fampay.in",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.freecharge.android",
+      "category": "bank"
+    },
+    {
+      "appId": "com.google.android.apps.nbu.paisa.merchant",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.tatadigital.tcp",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.indiaBulls",
+      "category": "fintech"
+    },
+    {
+      "appId": "indwin.c3.shareapp",
+      "category": "bank"
+    },
+    {
+      "appId": "com.popclub.android",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.hdfcbank.payzapp",
+      "category": "bank"
+    },
+    {
+      "appId": "cards.uni.app.credit",
+      "category": "fintech"
+    },
+    {
+      "appId": "in.hanafintech",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.postpe.app",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.creditcard.onecard",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.shriram.one",
+      "category": "fintech"
+    },
+    {
+      "appId": "money.jupiter",
+      "category": "fintech"
+    },
+    {
+      "appId": "in.gokiwi.kiwitpap",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.alertbox.app",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.moneytap.bnpl.app",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.novio.customer",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.kiranaapps.app",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.eroute.omnicard",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.kreditpe.android.app",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.herofincorp.diyjourneys",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.trackmyphones.upipaymentannouncer",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.canarabhim.upiapp.mobility",
+      "category": "bank"
+    },
+    {
+      "appId": "xyz.multipl.multipl",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.salaryse.android",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.usfb.roarbank",
+      "category": "bank"
+    },
+    {
+      "appId": "com.lcode.smartz",
+      "category": "bank"
+    },
+    {
+      "appId": "com.euronet.iobupi",
+      "category": "bank"
+    },
+    {
+      "appId": "com.lcode.ucoupi",
+      "category": "bank"
+    },
+    {
+      "appId": "com.yesbank.yespaynext",
+      "category": "bank"
+    },
+    {
+      "appId": "omnicash.rio.app",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.canarabank.voucher",
+      "category": "bank"
+    },
+    {
+      "appId": "in.jodo.collect.collect",
+      "category": "fintech"
+    },
+    {
+      "appId": "com.sib.mpos",
+      "category": "bank"
+    },
+    {
+      "appId": "com.livquik.app",
+      "category": "fintech"
+    }
+  ]
+}

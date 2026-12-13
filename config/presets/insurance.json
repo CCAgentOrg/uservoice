@@ -1,0 +1,206 @@
+{
+  "_comment": "UserVoice preset: Insurance Voice \u2014 Insurance apps from the inventory (title/query insurance), ranked by installs, top 50. Source: banking-apps-india inventory (data/expansion/universe.json); installs from inventory or gplayapi metadata. Source=scraper so --all-reviews paginates past the deployed gplayapi 500/app ceiling.",
+  "source": "scraper",
+  "apps": [
+    {
+      "appId": "com.naviapp",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.vehicle.rto.vahan.status.information.register",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.acko.android",
+      "category": "insurance"
+    },
+    {
+      "appId": "icici.lombard.ghi",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.fatakpay",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.policybazaar",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.godigit.digit",
+      "category": "insurance"
+    },
+    {
+      "appId": "info.vehicle.rto.car",
+      "category": "insurance"
+    },
+    {
+      "appId": "in.mintpro",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.hdfcclife.activities",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.moneytap.bnpl.app",
+      "category": "insurance"
+    },
+    {
+      "appId": "br.com.youse",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.tataaialife",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.tataaig.android",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.ipru.iciciprulife.customer.release",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.sbig.insurance",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.maxlifeinsurance.www.twa",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.rgi.customerapp.live",
+      "category": "insurance"
+    },
+    {
+      "appId": "in.farmguide.farmerapp.central",
+      "category": "insurance"
+    },
+    {
+      "appId": "fr.maif.digital.maifetmoi",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.shtrafua.android.shtrafua",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.alanmobile",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.coversure",
+      "category": "insurance"
+    },
+    {
+      "appId": "andriodcarinsurance.sanjitcarinsurance",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.bajaj.life",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.wyh.chola",
+      "category": "insurance"
+    },
+    {
+      "appId": "pe.com.pacifico.miespacio",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.icicilombard.ipartnerpro",
+      "category": "insurance"
+    },
+    {
+      "appId": "in.probusinsurance.app",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.movcar",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.coverfox.app",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.turtlemintconsumerapp",
+      "category": "insurance"
+    },
+    {
+      "appId": "in.mycardatabase.motorinsurancecalculaterpro",
+      "category": "insurance"
+    },
+    {
+      "appId": "gosoftware.sanjitcarinsurance",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.insurancedekho.pos",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.nlife.nationallife",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.robinhood.oneinsure",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.policyx.policyx",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.gooseinsurance.goose",
+      "category": "insurance"
+    },
+    {
+      "appId": "co.ocho.android",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.cars24.insure24",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.pg.premiumcalculator",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.insurance.terminsurancecalculator",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.sanimareliancelife.lima",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.smallsystem.smartagent",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.uvdevloper.uvtechsoft.insurancecalc",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.ageasfederal.customer",
+      "category": "insurance"
+    },
+    {
+      "appId": "com.ifl.customerapp",
+      "category": "insurance"
+    },
+    {
+      "appId": "hobbiton.gari_client_app",
+      "category": "insurance"
+    },
+    {
+      "appId": "za.co.virseker.app",
+      "category": "insurance"
+    }
+  ]
+}

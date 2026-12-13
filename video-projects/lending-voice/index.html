@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Lending Voice — UserVoice video</title>
+    <script src="assets/gsap.min.js"></script>
+    <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #10100f; }
+#root { position: relative; width: 1920px; height: 1080px; overflow: hidden;
+        font-family: Inter, system-ui, -apple-system, sans-serif; color: #f5f1e8; }
+.clip { position: absolute; inset: 0; overflow: hidden; }
+.bg { position: absolute; inset: 0; background: #10100f; }
+.bg-glow { background: radial-gradient(ellipse at 50% 28%, rgba(216,166,87,0.16) 0%, rgba(16,16,15,0) 62%), #10100f; }
+.content { position: relative; height: 100%; padding: 84px 110px; display: flex; flex-direction: column; }
+.kicker { color: #d8a657; font-size: 28px; font-weight: 700; letter-spacing: 5px; text-transform: uppercase; }
+.foot { position: absolute; left: 110px; bottom: 44px; color: #aaa39a; font-size: 28px; letter-spacing: 2px; }
+.muted { color: #aaa39a; }
+h1.title { font-size: 118px; font-weight: 800; line-height: 1.04; margin-top: 28px; max-width: 1500px; }
+.subtitle { font-size: 40px; line-height: 1.3; color: #e8e2d4; margin-top: 30px; max-width: 1300px; font-weight: 300; }
+h2 { font-size: 62px; font-weight: 750; line-height: 1.12; max-width: 1500px; }
+.stats { display: flex; gap: 90px; margin-top: 76px; }
+.stat-num { font-size: 84px; font-weight: 800; color: #d8a657; font-variant-numeric: tabular-nums; }
+.stat-label { font-size: 28px; color: #aaa39a; margin-top: 10px; max-width: 390px; line-height: 1.35; }
+.rows { margin-top: 58px; display: flex; flex-direction: column; gap: 34px; }
+.row { display: flex; align-items: center; gap: 36px; }
+.row-label { width: 640px; font-size: 36px; font-weight: 600; line-height: 1.2; }
+.row-sub { display: block; font-size: 28px; color: #aaa39a; font-weight: 400; margin-top: 6px; }
+.bar-track { flex: 1; height: 28px; background: rgba(245,241,232,0.10); border-radius: 999px; }
+.bar-fill { display: block; height: 100%; border-radius: 999px; background: #d8a657; transform-origin: left center; }
+.row-val { width: 220px; font-size: 38px; font-weight: 750; font-variant-numeric: tabular-nums; text-align: right; }
+.quote-app { display: flex; align-items: center; gap: 20px; margin-top: 40px; }
+.quote-app-name { font-size: 34px; font-weight: 700; }
+.stars { font-size: 38px; letter-spacing: 4px; }
+.star-on { color: #d8a657; } .star-off { color: #8a8172; }
+.quote-text { font-size: 46px; font-weight: 350; line-height: 1.38; margin-top: 44px; max-width: 1450px; }
+.quote-by { margin-top: 40px; font-size: 28px; color: #aaa39a; }
+.outro-url { font-size: 44px; color: #d8a657; font-weight: 650; margin-top: 52px; }
+</style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-width="1920" data-height="1080" data-fps="30" data-duration="123.7">
+<audio id="music-bed" src="assets/bgm/music-bed.mp3" data-start="0" data-duration="123.7" data-track-index="10"></audio>
+
+      <section id="scene-intro" class="clip" data-start="0.0" data-duration="6" data-track-index="1" data-layout-allow-overflow="true">
+        <div class="bg bg-glow"></div>
+        <div class="content">
+          <div class="kicker" id="intro-kicker">UserVoice · Google Play reviews</div>
+          <h1 class="title" id="intro-title">Lending Voice</h1>
+          <p class="subtitle" id="intro-sub">What borrowers say about loan apps in India</p>
+          <div class="stats">
+            <div id="stat-1"><div class="stat-num">50</div><div class="stat-label">apps tracked</div></div>
+            <div id="stat-2"><div class="stat-num">100,000</div><div class="stat-label">reviews in this fetched snapshot</div></div>
+            <div id="stat-3"><div class="stat-num">262.5 Cr+</div><div class="stat-label">combined installs</div></div>
+          </div>
+        </div>
+        <div class="foot">Lending Voice · newest review 12 Dec 2026</div>
+      </section>
+      <section id="scene-lowest" class="clip" data-start="6.0" data-duration="8" data-track-index="1" data-layout-allow-overflow="true">
+        <div class="bg"></div>
+        <div class="content">
+          <h2 id="lowest-h">Lowest-rated apps</h2>
+          <p class="subtitle" id="lowest-sub" style="margin-top:16px;font-size:30px;">Store rating out of 5 · bar length is the score itself — short bars are the problem.</p>
+          <div class="rows"><div class="row" id="low-row-0">
+            <div class="row-label">PaySense: Personal Loan App<span class="row-sub">256,287 ratings · fintech</span></div>
+            <div class="bar-track"><span class="bar-fill" id="low-bar-0" style="width:61%"></span></div>
+            <div class="row-val">3.0★</div></div><div class="row" id="low-row-1">
+            <div class="row-label">Loan Assist - Quick Bank Loans<span class="row-sub">66,232 ratings · bank</span></div>
+            <div class="bar-track"><span class="bar-fill" id="low-bar-1" style="width:64%"></span></div>
+            <div class="row-val">3.2★</div></div><div class="row" id="low-row-2">
+            <div class="row-label">PhonePe Business UPI, Loan App<span class="row-sub">491,098 ratings · fintech</span></div>
+            <div class="bar-track"><span class="bar-fill" id="low-bar-2" style="width:79%"></span></div>
+            <div class="row-val">4.0★</div></div><div class="row" id="low-row-3">
+            <div class="row-label">Airtel: Recharge, Bank &amp; Loans<span class="row-sub">7,949,399 ratings · fintech</span></div>
+            <div class="bar-track"><span class="bar-fill" id="low-bar-3" style="width:81%"></span></div>
+            <div class="row-val">4.1★</div></div><div class="row" id="low-row-4">
+            <div class="row-label">Chinmay - Personal Loan App<span class="row-sub">23,788 ratings · fintech</span></div>
+            <div class="bar-track"><span class="bar-fill" id="low-bar-4" style="width:83%"></span></div>
+            <div class="row-val">4.2★</div></div></div>
+        </div>
+        <div class="foot">Lending Voice · 74,216,462 total ratings across apps</div>
+      </section>
+      <section id="scene-themes" class="clip" data-start="14.0" data-duration="8" data-track-index="1" data-layout-allow-overflow="true">
+        <div class="bg"></div>
+        <div class="content">
+          <h2 id="themes-h">What 1–2★ reviewers say, most often</h2>
+          <p class="subtitle" id="themes-sub" style="margin-top:16px;font-size:30px;">Reviews mentioning each theme, in the fetched snapshot.</p>
+          <div class="rows"><div class="row" id="theme-row-0">
+            <div class="row-label">Worst / terrible experience</div>
+            <div class="bar-track"><span class="bar-fill" id="theme-bar-0" style="width:100%"></span></div>
+            <div class="row-val">3195</div></div><div class="row" id="theme-row-1">
+            <div class="row-label">Support unresponsive</div>
+            <div class="bar-track"><span class="bar-fill" id="theme-bar-1" style="width:62%"></span></div>
+            <div class="row-val">1967</div></div><div class="row" id="theme-row-2">
+            <div class="row-label">Slow / glitchy</div>
+            <div class="bar-track"><span class="bar-fill" id="theme-bar-2" style="width:17%"></span></div>
+            <div class="row-val">553</div></div><div class="row" id="theme-row-3">
+            <div class="row-label">Debited, not credited</div>
+            <div class="bar-track"><span class="bar-fill" id="theme-bar-3" style="width:15%"></span></div>
+            <div class="row-val">481</div></div><div class="row" id="theme-row-4">
+            <div class="row-label">Blocked / locked wallet</div>
+            <div class="bar-track"><span class="bar-fill" id="theme-bar-4" style="width:8%"></span></div>
+            <div class="row-val">243</div></div><div class="row" id="theme-row-5">
+            <div class="row-label">Uninstalled / uninstalling</div>
+            <div class="bar-track"><span class="bar-fill" id="theme-bar-5" style="width:4%"></span></div>
+            <div class="row-val">126</div></div></div>
+        </div>
+        <div class="foot">Lending Voice · verbatim review themes, counted by keyword</div>
+      </section>
+      <section id="scene-quote-0" class="clip" data-start="22.0" data-duration="17.8" data-track-index="1" data-layout-allow-overflow="true">
+        <div class="bg bg-glow"></div>
+        <div class="content">
+          <div class="kicker" id="quote-0-kick">In their own words</div>
+          <div class="quote-app" id="quote-0-app">
+            <span class="quote-app-name">iMobile: Loan, Cards &amp; Banking</span>
+            <span class="stars"><span class="star-on">★★</span><span class="star-off">★★★</span></span>
+          </div>
+          <p class="quote-text" id="quote-0-text">“कई बार बैंक की होम ब्रांच में जाकर KYC करवा दी है, सारे कागज ID PROOF जमा कर दिए गए हैं, फिर भी यह ऐप कुछ महीने बाद बार बार e kyc की डिमांड करता रहता है , और कोई भी ट्रांजैक्शन नहीं हो पाता है, परेशान कर रखा है, सुधार कीजिए इस ऐप में PLZZ”</p>
+          <p class="quote-by" id="quote-0-by">— Naveen Mittal · 10 Dec 2026 · as posted on Google Play</p>
+        </div>
+        <div class="foot">Lending Voice · review 1 of 6</div>
+      </section>
+      <section id="scene-quote-1" class="clip" data-start="39.8" data-duration="16.6" data-track-index="1" data-layout-allow-overflow="true">
+        <div class="bg bg-glow"></div>
+        <div class="content">
+          <div class="kicker" id="quote-1-kick">In their own words</div>
+          <div class="quote-app" id="quote-1-app">
+            <span class="quote-app-name">KreditBee: Personal Loans, UPI</span>
+            <span class="stars"><span class="star-on">★★★★</span><span class="star-off">★</span></span>
+          </div>
+          <p class="quote-text" id="quote-1-text">“लोन ऐप तो बढ़िया है मैने अपना लोन 5 महीने पहले ही क्लियर कर दिया पर मेरा अकाउंट ब्लॉक कर दिया है क्योंकि मैने टाइम से पैसे दे दिए टाइम से पहले दे दिया इस लिए अकाउंट ब्लॉक कर दिया है ऐप अच्छा है पर इमर्जेंसी में इस पर विश्वास नहीं है”</p>
+          <p class="quote-by" id="quote-1-by">— ROHIT KUMAR Sharma · 11 Dec 2026 · as posted on Google Play</p>
+        </div>
+        <div class="foot">Lending Voice · review 2 of 6</div>
+      </section>
+      <section id="scene-quote-2" class="clip" data-start="56.4" data-duration="17.8" data-track-index="1" data-layout-allow-overflow="true">
+        <div class="bg bg-glow"></div>
+        <div class="content">
+          <div class="kicker" id="quote-2-kick">In their own words</div>
+          <div class="quote-app" id="quote-2-app">
+            <span class="quote-app-name">mPokket: Instant Loan App</span>
+            <span class="stars"><span class="star-on">★★★★</span><span class="star-off">★</span></span>
+          </div>
+          <p class="quote-text" id="quote-2-text">“अगर कोई भी आदमी का तत्काल पैसा का जरूरी हो 5 से 10 हजार तो ये mpokket ऐप से आसानी से मिल जाएगा कुछ ही चंद मिनटों में बाकी आप सभी लोग जानते ही है कोई भी लोन सही भी है और खराब भी है तो यही कहना था लेकिन टाइम के हिसाब से सही है”</p>
+          <p class="quote-by" id="quote-2-by">— Virju Kumar · 03 Dec 2026 · as posted on Google Play</p>
+        </div>
+        <div class="foot">Lending Voice · review 3 of 6</div>
+      </section>
+      <section id="scene-quote-3" class="clip" data-start="74.2" data-duration="12.7" data-track-index="1" data-layout-allow-overflow="true">
+        <div class="bg bg-glow"></div>
+        <div class="content">
+          <div class="kicker" id="quote-3-kick">In their own words</div>
+          <div class="quote-app" id="quote-3-app">
+            <span class="quote-app-name">ZestMoney - Shop on easy EMIs</span>
+            <span class="stars"><span class="star-on">★</span><span class="star-off">★★★★</span></span>
+          </div>
+          <p class="quote-text" id="quote-3-text">“నా మొబైల్ లో యాప్ ఓపెన్ కావడం లేదు ఎంత ట్రై చేసిన రావడం లేదు ఫెయిల్యూర్ వస్తుంది లాగిన్ కావడం లేదు..... లో నా ఆటో డెబిట్ అకౌంట్ లింక్ అయి వుంది దాని వల్ల నాకు బ్యాంకు వాళ్ళు 4000 మైనస్ బ్యాలెన్స్ వేశారు తొందరగా నా సమస్య ను పరిష్కరించండీ.”</p>
+          <p class="quote-by" id="quote-3-by">— Yunus Shaik · 14 Jun 2025 · as posted on Google Play</p>
+        </div>
+        <div class="foot">Lending Voice · review 4 of 6</div>
+      </section>
+      <section id="scene-quote-4" class="clip" data-start="86.9" data-duration="16.3" data-track-index="1" data-layout-allow-overflow="true">
+        <div class="bg bg-glow"></div>
+        <div class="content">
+          <div class="kicker" id="quote-4-kick">In their own words</div>
+          <div class="quote-app" id="quote-4-app">
+            <span class="quote-app-name">Chinmay - Personal Loan App</span>
+            <span class="stars"><span class="star-on">★</span><span class="star-off">★★★★</span></span>
+          </div>
+          <p class="quote-text" id="quote-4-text">“zero star for this app, यह कहता है कि मुझे स्टार दो एक लोन के सिर्फ 3 इंस्टॉल मेंट और आखिर इंस्टॉल मेंट को बोलता है पे करो आपको नया लोन मिलेगा आपके पेमेंट हिस्ट्री के अनुसार और फिर बोलता है कुल पीरियड इसलिए इस bakwas ऐप के लिए जीरो स्टार”</p>
+          <p class="quote-by" id="quote-4-by">— Kishor Dhale · 03 Aug 2026 · as posted on Google Play</p>
+        </div>
+        <div class="foot">Lending Voice · review 5 of 6</div>
+      </section>
+      <section id="scene-quote-5" class="clip" data-start="103.2" data-duration="14.5" data-track-index="1" data-layout-allow-overflow="true">
+        <div class="bg bg-glow"></div>
+        <div class="content">
+          <div class="kicker" id="quote-5-kick">In their own words</div>
+          <div class="quote-app" id="quote-5-app">
+            <span class="quote-app-name">CASHe: Quick Personal Loan App</span>
+            <span class="stars"><span class="star-on">★</span><span class="star-off">★★★★</span></span>
+          </div>
+          <p class="quote-text" id="quote-5-text">“Is app se koi loan nahin lena mein liya hai loan account mein aata hi nahin maine liya tha Flipkart mein kiya per Mera abhi tak account mein balance nahin aaya aur na hi Flipkart mein aaya fir bhi mujhe बार-बार pareshan Karen kaisi wale”</p>
+          <p class="quote-by" id="quote-5-by">— Jayraj “Maurya” · 14 Aug 2026 · as posted on Google Play</p>
+        </div>
+        <div class="foot">Lending Voice · review 6 of 6</div>
+      </section>
+      <section id="scene-outro" class="clip" data-start="117.7" data-duration="6" data-track-index="1" data-layout-allow-overflow="true">
+        <div class="bg bg-glow"></div>
+        <div class="content">
+          <div class="kicker" id="outro-kick">Hear the full customer voice</div>
+          <h1 class="title" id="outro-title" style="font-size:96px;">Lending Voice</h1>
+          <p class="subtitle" id="outro-sub">What borrowers say about loan apps in India</p>
+          <div class="outro-url" id="outro-url">ccagentorg.github.io/uservoice</div>
+        </div>
+        <div class="foot">Built with UserVoice · snapshot newest review 12 Dec 2026 · 100,000 reviews fetched</div>
+      </section>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#scene-intro .content", {scale: 1}, {scale: 1.02, duration: 5.7, ease: "none"}, 0.15);
+      tl.from("#intro-kicker", {y: 30, opacity: 0, duration: 0.6, ease: "power3.out"}, 0.15);
+      tl.from("#intro-title", {y: 50, opacity: 0, duration: 0.8, ease: "power3.out"}, 0.35);
+      tl.from("#intro-sub", {y: 36, opacity: 0, duration: 0.7, ease: "power3.out"}, 0.7);
+      tl.from("#stat-1", {y: 30, opacity: 0, duration: 0.6, ease: "power3.out"}, 1.1);
+      tl.from("#stat-2", {y: 30, opacity: 0, duration: 0.6, ease: "power3.out"}, 1.3);
+      tl.from("#stat-3", {y: 30, opacity: 0, duration: 0.6, ease: "power3.out"}, 1.5);
+      tl.from("#low-row-0", {y: 26, opacity: 0, duration: 0.55, ease: "power3.out"}, 6.5);
+      tl.from("#low-bar-0", {scaleX: 0, duration: 1.0, ease: "power3.out"}, 6.7);
+      tl.from("#low-row-1", {y: 26, opacity: 0, duration: 0.55, ease: "power3.out"}, 6.85);
+      tl.from("#low-bar-1", {scaleX: 0, duration: 1.0, ease: "power3.out"}, 7.05);
+      tl.from("#low-row-2", {y: 26, opacity: 0, duration: 0.55, ease: "power3.out"}, 7.2);
+      tl.from("#low-bar-2", {scaleX: 0, duration: 1.0, ease: "power3.out"}, 7.4);
+      tl.from("#low-row-3", {y: 26, opacity: 0, duration: 0.55, ease: "power3.out"}, 7.55);
+      tl.from("#low-bar-3", {scaleX: 0, duration: 1.0, ease: "power3.out"}, 7.75);
+      tl.from("#low-row-4", {y: 26, opacity: 0, duration: 0.55, ease: "power3.out"}, 7.9);
+      tl.from("#low-bar-4", {scaleX: 0, duration: 1.0, ease: "power3.out"}, 8.1);
+      tl.fromTo("#scene-lowest .content", {scale: 1}, {scale: 1.02, duration: 7.7, ease: "none"}, 6.15);
+      tl.from("#lowest-h", {y: 40, opacity: 0, duration: 0.7, ease: "power3.out"}, 6.15);
+      tl.from("#lowest-sub", {opacity: 0, duration: 0.6, ease: "power2.out"}, 6.45);
+      tl.from("#theme-row-0", {y: 26, opacity: 0, duration: 0.55, ease: "power3.out"}, 14.5);
+      tl.from("#theme-bar-0", {scaleX: 0, duration: 1.0, ease: "power3.out"}, 14.7);
+      tl.from("#theme-row-1", {y: 26, opacity: 0, duration: 0.55, ease: "power3.out"}, 14.85);
+      tl.from("#theme-bar-1", {scaleX: 0, duration: 1.0, ease: "power3.out"}, 15.049999999999999);
+      tl.from("#theme-row-2", {y: 26, opacity: 0, duration: 0.55, ease: "power3.out"}, 15.2);
+      tl.from("#theme-bar-2", {scaleX: 0, duration: 1.0, ease: "power3.out"}, 15.399999999999999);
+      tl.from("#theme-row-3", {y: 26, opacity: 0, duration: 0.55, ease: "power3.out"}, 15.55);
+      tl.from("#theme-bar-3", {scaleX: 0, duration: 1.0, ease: "power3.out"}, 15.75);
+      tl.from("#theme-row-4", {y: 26, opacity: 0, duration: 0.55, ease: "power3.out"}, 15.9);
+      tl.from("#theme-bar-4", {scaleX: 0, duration: 1.0, ease: "power3.out"}, 16.099999999999998);
+      tl.from("#theme-row-5", {y: 26, opacity: 0, duration: 0.55, ease: "power3.out"}, 16.25);
+      tl.from("#theme-bar-5", {scaleX: 0, duration: 1.0, ease: "power3.out"}, 16.45);
+      tl.fromTo("#scene-themes .content", {scale: 1}, {scale: 1.02, duration: 7.7, ease: "none"}, 14.15);
+      tl.from("#themes-h", {y: 40, opacity: 0, duration: 0.7, ease: "power3.out"}, 14.15);
+      tl.from("#themes-sub", {opacity: 0, duration: 0.6, ease: "power2.out"}, 14.45);
+      tl.fromTo("#scene-quote-0 .content", {scale: 1}, {scale: 1.02, duration: 17.5, ease: "none"}, 22.15);
+      tl.from("#quote-0-kick", {y: 24, opacity: 0, duration: 0.55, ease: "power3.out"}, 22.15);
+      tl.from("#quote-0-app", {y: 30, opacity: 0, duration: 0.6, ease: "power3.out"}, 22.3);
+      tl.from("#quote-0-text", {y: 40, opacity: 0, duration: 0.85, ease: "power3.out"}, 22.55);
+      tl.from("#quote-0-by", {opacity: 0, duration: 0.6, ease: "power2.out"}, 23.0);
+      tl.fromTo("#scene-quote-1 .content", {scale: 1}, {scale: 1.02, duration: 16.3, ease: "none"}, 39.949999999999996);
+      tl.from("#quote-1-kick", {y: 24, opacity: 0, duration: 0.55, ease: "power3.out"}, 39.949999999999996);
+      tl.from("#quote-1-app", {y: 30, opacity: 0, duration: 0.6, ease: "power3.out"}, 40.099999999999994);
+      tl.from("#quote-1-text", {y: 40, opacity: 0, duration: 0.85, ease: "power3.out"}, 40.349999999999994);
+      tl.from("#quote-1-by", {opacity: 0, duration: 0.6, ease: "power2.out"}, 40.8);
+      tl.fromTo("#scene-quote-2 .content", {scale: 1}, {scale: 1.02, duration: 17.5, ease: "none"}, 56.55);
+      tl.from("#quote-2-kick", {y: 24, opacity: 0, duration: 0.55, ease: "power3.out"}, 56.55);
+      tl.from("#quote-2-app", {y: 30, opacity: 0, duration: 0.6, ease: "power3.out"}, 56.699999999999996);
+      tl.from("#quote-2-text", {y: 40, opacity: 0, duration: 0.85, ease: "power3.out"}, 56.949999999999996);
+      tl.from("#quote-2-by", {opacity: 0, duration: 0.6, ease: "power2.out"}, 57.4);
+      tl.fromTo("#scene-quote-3 .content", {scale: 1}, {scale: 1.02, duration: 12.4, ease: "none"}, 74.35000000000001);
+      tl.from("#quote-3-kick", {y: 24, opacity: 0, duration: 0.55, ease: "power3.out"}, 74.35000000000001);
+      tl.from("#quote-3-app", {y: 30, opacity: 0, duration: 0.6, ease: "power3.out"}, 74.5);
+      tl.from("#quote-3-text", {y: 40, opacity: 0, duration: 0.85, ease: "power3.out"}, 74.75);
+      tl.from("#quote-3-by", {opacity: 0, duration: 0.6, ease: "power2.out"}, 75.2);
+      tl.fromTo("#scene-quote-4 .content", {scale: 1}, {scale: 1.02, duration: 16.0, ease: "none"}, 87.05000000000001);
+      tl.from("#quote-4-kick", {y: 24, opacity: 0, duration: 0.55, ease: "power3.out"}, 87.05000000000001);
+      tl.from("#quote-4-app", {y: 30, opacity: 0, duration: 0.6, ease: "power3.out"}, 87.2);
+      tl.from("#quote-4-text", {y: 40, opacity: 0, duration: 0.85, ease: "power3.out"}, 87.45);
+      tl.from("#quote-4-by", {opacity: 0, duration: 0.6, ease: "power2.out"}, 87.9);
+      tl.fromTo("#scene-quote-5 .content", {scale: 1}, {scale: 1.02, duration: 14.2, ease: "none"}, 103.35000000000001);
+      tl.from("#quote-5-kick", {y: 24, opacity: 0, duration: 0.55, ease: "power3.out"}, 103.35000000000001);
+      tl.from("#quote-5-app", {y: 30, opacity: 0, duration: 0.6, ease: "power3.out"}, 103.5);
+      tl.from("#quote-5-text", {y: 40, opacity: 0, duration: 0.85, ease: "power3.out"}, 103.75);
+      tl.from("#quote-5-by", {opacity: 0, duration: 0.6, ease: "power2.out"}, 104.2);
+      tl.fromTo("#scene-outro .content", {scale: 1}, {scale: 1.02, duration: 5.7, ease: "none"}, 117.85000000000001);
+      tl.from("#outro-kick", {y: 30, opacity: 0, duration: 0.6, ease: "power3.out"}, 117.85000000000001);
+      tl.from("#outro-title", {y: 46, opacity: 0, duration: 0.8, ease: "power3.out"}, 118.05);
+      tl.from("#outro-sub", {opacity: 0, duration: 0.6, ease: "power2.out"}, 118.5);
+      tl.from("#outro-url", {y: 26, opacity: 0, duration: 0.65, ease: "power3.out"}, 118.8);
+      tl.fromTo("#music-bed", {volume: 0}, {volume: 0.9, duration: 2.5, ease: "power2.out"}, 0);
+      tl.to("#music-bed", {volume: 0, duration: 4, ease: "power2.in"}, 119.7);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

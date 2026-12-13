@@ -1,13 +1,15 @@
-import { useState, useEffect, useMemo } from "react";
+import { useState, useEffect, useMemo, useRef } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import { Search, Star } from "lucide-react";
 import { APP_TITLE, theme } from "../config";
-import { fetchManifest, fetchReviewsData, pickDashboard } from "../data";
+import { fetchAppReviews, fetchApps, fetchManifest, pickDashboard } from "../data";
 import { prettyDate } from "../summary";
 
-// Reviews LIST view (vs. Watch = TV rotator): every fetched review in this
+// Reviews LIST view (vs. Watch = TV rotator): fetched reviews in this
 // list as rows, with text search, app + score filters, and sorting.
-// Data is strictly per-list: only the selected list's file is loaded.
+// Reviews load ON DEMAND per app (one Parquet row group at a time):
+// initially only the first app (or the ?app= filtered app), further apps
+// stream in via Show more / search. Data is strictly per-list.
 const PAGE = 100;
 
 function Stars({ score }) {
@@ -34,21 +36,87 @@ export default function ReviewsList() {
   const [scoreFilter, setScoreFilter] = useState("all");
   const [sort, setSort] = useState("newest");
   const [shown, setShown] = useState(PAGE);
+  const [loadedCount, setLoadedCount] = useState(0);
+  const [loadingMore, setLoadingMore] = useState(false);
+  const appsRef = useRef([]);
+  const entryRef = useRef(null);
+  const loadedRef = useRef(new Set());
+  const loadSeqRef = useRef(0);
+
+  const loadApp = async (i) => {
+    if (loadedRef.current.has(i) || !entryRef.current) return;
+    loadedRef.current.add(i);
+    try {
+      const revs = await fetchAppReviews(entryRef.current, appsRef.current, i);
+      appsRef.current[i].reviews = revs;
+    } catch (e) {
+      console.error(`reviews load failed for ${appsRef.current[i]?.appId}:`, e);
+      appsRef.current[i].reviews = [];
+    }
+    setApps([...appsRef.current]);
+    setLoadedCount(appsRef.current.reduce((s, a) => s + (a.reviews?.length || 0), 0));
+  };
+
+  const loadNextBatch = async (n = 5) => {
+    const targets = appsRef.current
+      .map((_, i) => i)
+      .filter((i) => !loadedRef.current.has(i))
+      .slice(0, n);
+    for (const i of targets) await loadApp(i);
+  };
+
+  const loadAll = async () => {
+    while (loadedRef.current.size < appsRef.current.length) {
+      await loadNextBatch(5);
+    }
+  };
+
+  // Reset per-list state during render when the list changes
+  // (React's adjust-state-on-prop-change pattern).
+  const [prevListId, setPrevListId] = useState(listId);
+  if (listId !== prevListId) {
+    setPrevListId(listId);
+    setApps([]);
+    setEntry(null);
+    setLoadedCount(0);
+    setLoading(true);
+    setShown(PAGE);
+  }
 
   useEffect(() => {
-    let alive = true;
+    const seq = ++loadSeqRef.current;
+    loadedRef.current = new Set();
+    appsRef.current = [];
+    entryRef.current = null;
     (async () => {
       try {
         const manifest = await fetchManifest();
         const e = pickDashboard(manifest, listId);
-        const data = await fetchReviewsData(e); // Parquet via WASM codecs when available
-        if (!alive) return;
+        if (seq !== loadSeqRef.current) return;
+        entryRef.current = e;
         setEntry(e);
-        setApps(data);
-      } catch { /* empty state below */ }
-      if (alive) setLoading(false);
+        const meta = await fetchApps(e); // metadata + summaries, no reviews
+        if (seq !== loadSeqRef.current) return;
+        appsRef.current = meta;
+        setApps([...meta]);
+        setLoading(false);
+        if (!e.parquet) { // legacy JSON: reviews are already in meta
+          meta.forEach((_, i) => loadedRef.current.add(i));
+          setLoadedCount(meta.reduce((s, a) => s + (a.reviews?.length || 0), 0));
+          return;
+        }
+        for (const a of meta) if (!a.reviews) a.reviews = [];
+        const wanted = appFilter !== "all"
+          ? meta.findIndex((a) => a.appId === appFilter)
+          : 0;
+        if (wanted >= 0) await loadApp(wanted);
+      } catch (e) {
+        console.error("reviews list load failed:", e);
+        if (seq === loadSeqRef.current) setLoading(false);
+      }
     })();
-    return () => { alive = false; };
+    // appFilter is read once at mount (later changes go via setAppFilter)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [listId]);
 
   const base = entry?.id && entry.id !== "default" ? `/${entry.id}` : "";
@@ -85,6 +153,24 @@ export default function ReviewsList() {
     if (v === "all") next.delete("app"); else next.set("app", v);
     setSearchParams(next);
     setShown(PAGE);
+    if (v !== "all") {
+      const idx = appsRef.current.findIndex((a) => a.appId === v);
+      if (idx >= 0) void loadApp(idx); // on demand: only that app's row group
+    }
+  };
+
+  const expectedTotal = entry?.reviewCount
+    ?? apps.reduce((s, a) => s + (a.summary?.reviewCount ?? a.reviews?.length ?? 0), 0);
+  const hasMoreToLoad = loadedCount < expectedTotal;
+
+  const onShowMore = async () => {
+    setLoadingMore(true);
+    try {
+      if (shown >= rows.length && hasMoreToLoad) await loadNextBatch(5);
+    } finally {
+      setShown((s) => s + PAGE);
+      setLoadingMore(false);
+    }
   };
 
   if (loading) {
@@ -113,15 +199,19 @@ export default function ReviewsList() {
           {entry?.title ? `${entry.title} — reviews` : "Reviews"}
         </h1>
         <p className="mt-1 text-xs" style={{ color: theme.muted }}>
-          {rows.length.toLocaleString()} of {apps.reduce((s, a) => s + (a.reviews?.length || 0), 0).toLocaleString()} fetched reviews in this list
+          {rows.length.toLocaleString()} matching · {loadedCount.toLocaleString()} of {expectedTotal.toLocaleString()} fetched reviews loaded (per-app on demand)
           {appFilter !== "all" && <> · filtered to one app</>}
+          {hasMoreToLoad && !query.trim() && <> · search or “load more” to fetch remaining apps</>}
         </p>
 
         <div className="mt-4 flex flex-wrap gap-3 items-center">
           <div className="relative flex-1 min-w-[220px] max-w-md">
             <Search size={16} className="absolute left-3 top-1/2 -translate-y-1/2" style={{ color: theme.muted }} />
             <input type="text" placeholder="Search review text, reviewer, app..." value={query}
-              onChange={(e) => { setQuery(e.target.value); setShown(PAGE); }}
+              onChange={(e) => {
+                setQuery(e.target.value); setShown(PAGE);
+                if (e.target.value.trim() && appFilter === "all") void loadAll();
+              }}
               className="w-full pl-9 pr-3 py-2 rounded-lg text-sm outline-none border"
               style={{ background: theme.card, borderColor: "rgba(255,255,255,0.08)", color: theme.fg }} />
           </div>
@@ -178,12 +268,14 @@ export default function ReviewsList() {
           )}
         </div>
 
-        {shown < rows.length && (
+        {(shown < rows.length || hasMoreToLoad) && (
           <div className="mt-5 text-center">
-            <button onClick={() => setShown((s) => s + PAGE)}
-              className="px-4 py-2 rounded-full text-sm font-medium hover:opacity-90"
+            <button onClick={onShowMore} disabled={loadingMore}
+              className="px-4 py-2 rounded-full text-sm font-medium hover:opacity-90 disabled:opacity-60"
               style={{ background: theme.accent, color: "#10100f" }}>
-              Show more ({Math.min(shown, rows.length).toLocaleString()} of {rows.length.toLocaleString()})
+              {loadingMore ? "Loading next apps…" : shown < rows.length
+                ? `Show more (${Math.min(shown, rows.length).toLocaleString()} of ${rows.length.toLocaleString()})`
+                : `Load more reviews (${loadedCount.toLocaleString()} of ${expectedTotal.toLocaleString()} loaded)`}
             </button>
           </div>
         )}

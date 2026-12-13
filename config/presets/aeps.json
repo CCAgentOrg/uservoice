@@ -1,14 +1,57 @@
 {
-  "_comment": "UserVoice demo preset: AePS Voice — bank-issued BHIM Aadhaar (AePS) merchant apps in India, per the banking-apps-india inventory (source=banking_apps_india, Aadhaar titles). Third-party AePS agent apps are out of scope for this list. Activate via config/instance.json (CashlessConsumer instance) or by copying to config/apps.json. category=merchant: these are merchant/agent acceptance apps.",
-  "source": "gplayapi",
-  "baseUrl": "https://gplayapi.cashlessconsumer.in",
+  "_comment": "UserVoice preset: AePS Voice \u2014 All AePS/Aadhaar apps in the banking-apps-india inventory (bank BHIM Aadhaar Pay + AePS agent apps), ranked by installs, capped at 50. Source: banking-apps-india inventory (data/expansion/universe.json); installs from inventory or gplayapi metadata. Source=scraper so --all-reviews paginates past the deployed gplayapi 500/app ceiling.",
+  "source": "scraper",
   "apps": [
+    {
+      "appId": "in.gov.uidai.pehchaan",
+      "category": "agent"
+    },
+    {
+      "appId": "com.bnb.paynearby",
+      "category": "agent"
+    },
+    {
+      "appId": "in.spicemudra",
+      "category": "agent"
+    },
+    {
+      "appId": "com.services.relipay",
+      "category": "agent"
+    },
+    {
+      "appId": "com.payworld.phoneapp",
+      "category": "agent"
+    },
+    {
+      "appId": "com.aebas.aebas_client",
+      "category": "agent"
+    },
+    {
+      "appId": "in.bankitagent",
+      "category": "agent"
+    },
+    {
+      "appId": "in.biznext.app",
+      "category": "agent"
+    },
+    {
+      "appId": "com.wts.redmilapp",
+      "category": "agent"
+    },
     {
       "appId": "com.bankofbaroda.merchant.tcs.bob",
       "category": "merchant"
     },
     {
-      "appId": "integra.canara.aadhaarpay",
+      "appId": "com.religare_digipay",
+      "category": "agent"
+    },
+    {
+      "appId": "com.dgs.digitalgraminseva",
+      "category": "agent"
+    },
+    {
+      "appId": "integra.indianbank.aadhaarpay",
       "category": "merchant"
     },
     {
@@ -16,16 +59,140 @@
       "category": "merchant"
     },
     {
-      "appId": "integra.indianbank.aadhaarpay",
+      "appId": "integra.canara.aadhaarpay",
       "category": "merchant"
+    },
+    {
+      "appId": "www.paymonk.com.paymonk",
+      "category": "agent"
+    },
+    {
+      "appId": "com.UsetoPay",
+      "category": "agent"
+    },
+    {
+      "appId": "com.virtualwalletsystems.imwallet",
+      "category": "agent"
+    },
+    {
+      "appId": "com.solution.rupenetpaymentbox",
+      "category": "agent"
+    },
+    {
+      "appId": "com.NitsPay",
+      "category": "agent"
+    },
+    {
+      "appId": "com.tcs.merchant.cags.iob",
+      "category": "merchant"
+    },
+    {
+      "appId": "com.finance.dmt",
+      "category": "agent"
+    },
+    {
+      "appId": "fpay.net.in",
+      "category": "agent"
+    },
+    {
+      "appId": "com.paymitro.app",
+      "category": "agent"
+    },
+    {
+      "appId": "in.ind.sinthaservices",
+      "category": "agent"
+    },
+    {
+      "appId": "com.starmoneyapp",
+      "category": "agent"
+    },
+    {
+      "appId": "com.netwin.mobilebanking.aadhaar",
+      "category": "agent"
+    },
+    {
+      "appId": "com.tharpay",
+      "category": "agent"
+    },
+    {
+      "appId": "com.Sammadhan",
+      "category": "agent"
+    },
+    {
+      "appId": "in.revopay",
+      "category": "agent"
+    },
+    {
+      "appId": "com.kitzone",
+      "category": "agent"
+    },
+    {
+      "appId": "com.payment.bankingmitra",
+      "category": "agent"
+    },
+    {
+      "appId": "com.bharatpayseva",
+      "category": "agent"
+    },
+    {
+      "appId": "com.PayOnClick",
+      "category": "agent"
+    },
+    {
+      "appId": "ichamati.ind",
+      "category": "agent"
+    },
+    {
+      "appId": "com.srtech.srimoney",
+      "category": "agent"
+    },
+    {
+      "appId": "in.payspeed.payspeedapps",
+      "category": "agent"
+    },
+    {
+      "appId": "com.dhanushop.client",
+      "category": "agent"
+    },
+    {
+      "appId": "com.nearpoint.app",
+      "category": "agent"
     },
     {
       "appId": "ganaseva.jkbmerchant.pay",
       "category": "merchant"
     },
     {
-      "appId": "com.tcs.merchant.cags.iob",
-      "category": "merchant"
+      "appId": "com.app.paywise",
+      "category": "agent"
+    },
+    {
+      "appId": "com.tipaymitra.tipaymitra",
+      "category": "agent"
+    },
+    {
+      "appId": "in.sancharpay.partner.app",
+      "category": "agent"
+    },
+    {
+      "appId": "in.pspdigital",
+      "category": "agent"
+    },
+    {
+      "appId": "com.partners.neomoney",
+      "category": "agent"
+    },
+    {
+      "appId": "com.aepsxproapp",
+      "category": "agent"
+    },
+    {
+      "appId": "com.fin.mpaid",
+      "category": "agent"
+    },
+    {
+      "appId": "com.inremit.rapayments",
+      "category": "agent"
     }
   ]
 }

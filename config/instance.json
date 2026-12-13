@@ -1,5 +1,5 @@
 {
-  "_comment": "UserVoice instance: one deployment (CashlessConsumer) hosting multiple dashboards. Each dashboard = a preset (config/presets/<id>.json) fetched by `fetch_reviews.py --instance config/instance.json` to public/<appsData> (app metadata + per-app summary, no reviews) and public/<parquet> (flattened reviews, snappy Parquet read client-side via WASM codecs). The site header is the instance title (VITE_APP_TITLE at deploy); each dashboard carries its own title/subtitle here. Single-preset deploys can ignore this file and keep using config/apps.json + public/apps.json.",
+  "_comment": "UserVoice instance: one deployment (CashlessConsumer) hosting multiple discrete fintech lists (dashboards). Each list = a preset (config/presets/<id>.json, top 50 apps by installs for its theme) fetched by `fetch_reviews.py --instance config/instance.json` to public/<appsData> (app metadata + per-app summary, no reviews) and public/<parquet> (flattened reviews, snappy Parquet, one row group per app, read client-side via WASM codecs). maxReviewsPerApp caps --all-reviews fetching per app (scraper continuation past the deployed gplayapi 500/app ceiling). The site header is the instance title (VITE_APP_TITLE at deploy); each list carries its own title/subtitle here. Single-preset deploys can ignore this file and keep using config/apps.json + public/apps.json.",
   "instance": "CashlessConsumer",
   "dashboards": [
     {
@@ -8,7 +8,8 @@
       "subtitle": "What India says about its CBDC apps",
       "preset": "config/presets/erupee.json",
       "appsData": "data/erupee-apps.json",
-      "parquet": "data/erupee.parquet"
+      "parquet": "data/erupee.parquet",
+      "maxReviewsPerApp": 2000
     },
     {
       "id": "aeps",
@@ -16,7 +17,44 @@
       "subtitle": "BHIM Aadhaar (AePS) apps from Indian banks, in users' own words",
       "preset": "config/presets/aeps.json",
       "appsData": "data/aeps-apps.json",
-      "parquet": "data/aeps.parquet"
+      "parquet": "data/aeps.parquet",
+      "maxReviewsPerApp": 2000
+    },
+    {
+      "id": "upi",
+      "title": "UPI Voice",
+      "subtitle": "What India says about its UPI apps",
+      "preset": "config/presets/upi.json",
+      "appsData": "data/upi-apps.json",
+      "parquet": "data/upi.parquet",
+      "maxReviewsPerApp": 2000
+    },
+    {
+      "id": "lending",
+      "title": "Lending Voice",
+      "subtitle": "What borrowers say about loan apps in India",
+      "preset": "config/presets/lending.json",
+      "appsData": "data/lending-apps.json",
+      "parquet": "data/lending.parquet",
+      "maxReviewsPerApp": 2000
+    },
+    {
+      "id": "investment",
+      "title": "Investment Voice",
+      "subtitle": "What investors say about mutual-fund, stock and digital-gold apps",
+      "preset": "config/presets/investment.json",
+      "appsData": "data/investment-apps.json",
+      "parquet": "data/investment.parquet",
+      "maxReviewsPerApp": 2000
+    },
+    {
+      "id": "insurance",
+      "title": "Insurance Voice",
+      "subtitle": "What policyholders say about insurance apps in India",
+      "preset": "config/presets/insurance.json",
+      "appsData": "data/insurance-apps.json",
+      "parquet": "data/insurance.parquet",
+      "maxReviewsPerApp": 2000
     }
   ]
 }

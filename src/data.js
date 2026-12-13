@@ -33,41 +33,53 @@ export async function fetchApps(entry) {
   return r.json();
 }
 
-// Reviews live in Parquet (snappy) per list; apps metadata (with per-app
-// summaries) stays small JSON. The Parquet reader + WASM snappy codec
-// (hyparquet + hyparquet-compressors, whose snappy decoder is a minimal
-// WASM module) load lazily — only review pages pay for them, the apps
-// dashboard never downloads reviews at all. Falls back to plain JSON
-// entries (legacy / no-pyarrow fetches) transparently.
+// Reviews live in Parquet (snappy, one row group per app in apps order)
+// per list; apps metadata (with per-app summaries) stays small JSON. The
+// Parquet reader + WASM snappy codec (hyparquet + hyparquet-compressors,
+// whose snappy decoder is a minimal WASM module) load lazily — only
+// review pages pay for them, the apps dashboard never downloads reviews.
+// Reviews load ON DEMAND per app: fetchAppReviews range-reads only that
+// app's row group (rowStart/rowEnd from summary counts); list/watch pages
+// stream in further apps as needed instead of blocking on the whole file.
+// Legacy JSON entries (no Parquet) load whole-file as before.
+function rowToReview(r) {
+  return {
+    id: r.id, userName: r.user_name, date: r.date,
+    // Parquet int64 decodes as BigInt in JS — normalise to Number.
+    score: r.score == null ? r.score : Number(r.score),
+    scoreText: r.score_text, url: r.url, title: r.title, text: r.text,
+  };
+}
+
+export async function fetchAppReviews(entry, appsMeta, appIndex) {
+  const app = appsMeta?.[appIndex];
+  if (!app) return [];
+  const expected = app.summary?.reviewCount;
+  if (!entry?.parquet || expected == null) {
+    const apps = await fetchApps(entry);
+    return apps[appIndex]?.reviews || [];
+  }
+  if (expected === 0) return [];
+  let start = 0;
+  for (let i = 0; i < appIndex; i++) start += appsMeta[i].summary?.reviewCount || 0;
+  const [{ parquetReadObjects, asyncBufferFromUrl }, { compressors }] =
+    await Promise.all([import("hyparquet"), import("hyparquet-compressors")]);
+  const file = await asyncBufferFromUrl({ url: `${BASE_URL}${entry.parquet}` });
+  const rows = await parquetReadObjects({
+    file, compressors, rowStart: start, rowEnd: start + expected,
+  });
+  return rows.map(rowToReview);
+}
+
 export async function fetchReviewsData(entry) {
   const apps = await fetchApps(entry);
   if (!entry?.parquet) return apps;
-  let rows;
-  try {
-    const [{ parquetReadObjects, asyncBufferFromBlob }, { compressors }] =
-      await Promise.all([import("hyparquet"), import("hyparquet-compressors")]);
-    // Single cached fetch: these pages read every column/row, so HTTP
-    // range slicing (asyncBufferFromUrl) only adds duplicate transfers.
-    const res = await fetch(`${BASE_URL}${entry.parquet}`);
-    if (!res.ok) throw new Error(`HTTP ${res.status} for ${entry.parquet}`);
-    const file = asyncBufferFromBlob(await res.blob());
-    rows = await parquetReadObjects({ file, compressors });
-  } catch (e) {
-    console.error("Parquet reviews load failed, showing apps without reviews:", e);
-    for (const a of apps) a.reviews = [];
-    return apps;
-  }
-  const byId = new Map(apps.map((a) => [a.appId, a]));
-  for (const a of apps) a.reviews = [];
-  for (const r of rows) {
-    const app = byId.get(r.app_id);
-    if (app) {
-      app.reviews.push({
-        id: r.id, userName: r.user_name, date: r.date,
-        // Parquet int64 decodes as BigInt in JS — normalise to Number.
-        score: r.score == null ? r.score : Number(r.score),
-        scoreText: r.score_text, url: r.url, title: r.title, text: r.text,
-      });
+  for (let i = 0; i < apps.length; i++) {
+    try {
+      apps[i].reviews = await fetchAppReviews(entry, apps, i);
+    } catch (e) {
+      console.error(`Parquet reviews load failed for ${apps[i].appId}:`, e);
+      apps[i].reviews = [];
     }
   }
   return apps;

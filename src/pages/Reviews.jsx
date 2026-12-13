@@ -2,7 +2,7 @@ import { useState, useEffect, useRef, useCallback } from "react";
 import { Play, Pause, SkipBack, SkipForward, Shuffle, Star, Quote } from "lucide-react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import { theme } from "../config";
-import { fetchManifest, fetchReviewsData, iconUrl, pickDashboard } from "../data";
+import { fetchAppReviews, fetchApps, fetchManifest, iconUrl, pickDashboard } from "../data";
 
 const MIN_REVIEW_LENGTH = 20;
 const ROTATE_INTERVAL_MS = 12000;
@@ -132,19 +132,51 @@ export default function Reviews() {
   // The pool is built only from that list's data file — never merged.
   const listId = routeListId || searchParams.get("list");
   const appFilter = searchParams.get("app") || null;
+  // On-demand streaming: app metadata first, then Parquet row groups per
+  // app are range-read and appended to the pool as they arrive — rotation
+  // starts on the first usable pool instead of blocking on the whole list.
   useEffect(() => {
     let alive = true;
     (async () => {
       try {
         const manifest = await fetchManifest();
         const entry = pickDashboard(manifest, listId);
-        const data = await fetchReviewsData(entry); // Parquet via WASM codecs when available
+        const meta = await fetchApps(entry);
         if (!alive) return;
-        const poolAll = buildCommentPool(data);
-        const p = appFilter ? poolAll.filter((x) => x.appId === appFilter) : poolAll;
-        setPool(p);
-        poolRef.current = p;
-      } catch { /* fall through to empty state */ }
+        const publish = (appsData) => {
+          const poolAll = buildCommentPool(appsData);
+          const p = appFilter ? poolAll.filter((x) => x.appId === appFilter) : poolAll;
+          setPool(p);
+          poolRef.current = p;
+          setLoading(false);
+        };
+        if (!entry.parquet) { // legacy JSON: reviews already in meta
+          publish(meta);
+          return;
+        }
+        for (const a of meta) if (!a.reviews) a.reviews = [];
+        const indexes = appFilter
+          ? [meta.findIndex((a) => a.appId === appFilter)].filter((i) => i >= 0)
+          : meta.map((_, i) => i);
+        let sincePublish = 0;
+        for (const i of indexes) {
+          if (!alive) return;
+          try {
+            meta[i].reviews = await fetchAppReviews(entry, meta, i);
+          } catch (e) {
+            console.error(`watch reviews load failed for ${meta[i].appId}:`, e);
+            meta[i].reviews = [];
+          }
+          sincePublish += 1;
+          if (poolRef.current.length === 0 || sincePublish >= 5) {
+            publish(meta);
+            sincePublish = 0;
+          }
+        }
+        if (alive) publish(meta);
+      } catch (e) {
+        console.error("watch load failed:", e);
+      }
       if (alive) setLoading(false);
     })();
     return () => { alive = false; };

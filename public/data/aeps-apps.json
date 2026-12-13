@@ -1,30 +1,435 @@
 [
  {
+  "appId": "in.gov.uidai.pehchaan",
+  "name": "Aadhaar",
+  "state": null,
+  "category": "agent",
+  "installs": "50,000,000+",
+  "minInstalls": 50000000,
+  "maxInstalls": null,
+  "score": 4.2088943,
+  "ratingsCount": 101111,
+  "developerEmail": "aadhaar-app.support@uidai.net.in",
+  "icon": "https://play-lh.googleusercontent.com/exHzb_IAERW025aVyAOysLGdKwC5cnB--O5P1y9sbXMx9v0Utcyd3jCjpkqMiLwxayd1a3EzyrXlBunD7x0oYw",
+  "url": "https://play.google.com/store/apps/details?id=in.gov.uidai.pehchaan&hl=en&gl=in",
+  "updated": "2026-11-29T13:09:25Z",
+  "version": "1.5.8",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://uidai.gov.in/en/website-policies#privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.513,
+   "dist": {
+    "1": 614,
+    "2": 81,
+    "3": 67,
+    "4": 141,
+    "5": 1097
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 69
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 30
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 25
+    }
+   ],
+   "newest": "2026-12-12T12:14:08Z",
+   "oldest": "2026-10-30T15:36:47Z"
+  }
+ },
+ {
+  "appId": "com.bnb.paynearby",
+  "name": "PayNearby - Aadhaar ATM, DMT",
+  "state": null,
+  "category": "agent",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.4602284,
+  "ratingsCount": 250205,
+  "developerEmail": "customercare@paynearby.in",
+  "icon": "https://play-lh.googleusercontent.com/_mvkG6kXhJC7i9x-_PfhOHjcd_hTbwOvdaRrxhHhfs8RrcrgaB5DmVGir6P1ZafBsO0RB7ICvNoy3scxMIKd",
+  "url": "https://play.google.com/store/apps/details?id=com.bnb.paynearby&hl=en&gl=in",
+  "updated": "2026-12-11T18:03:58Z",
+  "version": "7.8.1",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://cdn.paynearby.in/privacy-policy/retailer",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.205,
+   "dist": {
+    "1": 293,
+    "2": 46,
+    "3": 51,
+    "4": 178,
+    "5": 1432
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 44
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 26
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 9
+    }
+   ],
+   "newest": "2026-12-12T10:26:07Z",
+   "oldest": "2026-02-16T11:38:05Z"
+  }
+ },
+ {
+  "appId": "in.spicemudra",
+  "name": "Spice Money -Banking Agent App",
+  "state": null,
+  "category": "agent",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.490568,
+  "ratingsCount": 168212,
+  "developerEmail": "customercare@spicemoney.com",
+  "icon": "https://play-lh.googleusercontent.com/4eIfJJHFWr4ZwyjhTZ_HgCfHXr9AyOmW3StRphBcgXT4O604Ze5INpSF8ZxeTki0o-gOEgOYpdnC12m9u7dYTA",
+  "url": "https://play.google.com/store/apps/details?id=in.spicemudra&hl=en&gl=in",
+  "updated": "2026-12-11T17:05:36Z",
+  "version": "6.6.74",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://b2b.spicemoney.com/main/html/cr/prvPol.html",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.329,
+   "dist": {
+    "1": 238,
+    "2": 34,
+    "3": 62,
+    "4": 164,
+    "5": 1502
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 43
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 15
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 8
+    }
+   ],
+   "newest": "2026-12-12T12:02:55Z",
+   "oldest": "2026-03-18T12:31:27Z"
+  }
+ },
+ {
+  "appId": "com.services.relipay",
+  "name": "RELIPAY - AePS, MATM, etc",
+  "state": null,
+  "category": "agent",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.1739545,
+  "ratingsCount": 10545,
+  "developerEmail": "info@rnfiservices.com",
+  "icon": "https://play-lh.googleusercontent.com/XVtxAg8k0W1bDSim2Os0tv8Kguhlfwt_-059Yu9tgO5o3NHJH3sGVsiPIOSHQGM4N6GKGgYLhsIcReZkWkp3SQ",
+  "url": "https://play.google.com/store/apps/details?id=com.services.relipay&hl=en&gl=in",
+  "updated": "2026-12-10T06:13:51Z",
+  "version": "7.9.6",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://partner.rnfi.in/privacy.html",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.542,
+   "dist": {
+    "1": 618,
+    "2": 47,
+    "3": 76,
+    "4": 151,
+    "5": 1108
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 95
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 49
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 9
+    }
+   ],
+   "newest": "2026-12-12T06:27:25Z",
+   "oldest": "2023-08-09T09:54:49Z"
+  }
+ },
+ {
+  "appId": "com.payworld.phoneapp",
+  "name": "Payworld - AEPS, Air, Irctc",
+  "state": null,
+  "category": "agent",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 3.6782987,
+  "ratingsCount": 9184,
+  "developerEmail": "payworldapps@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/I5nl3yIUaaTeTJ596aVSEcbkULEh5esu0vWrekDGPQm9-t1qlHcWeoKvb9KJI-MgspeVynGbX88PW-RwLSLwcw",
+  "url": "https://play.google.com/store/apps/details?id=com.payworld.phoneapp&hl=en&gl=in",
+  "updated": "2026-11-25T10:13:34Z",
+  "version": "5.56.046",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.payworldindia.com/privacy-policy.html",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.909,
+   "dist": {
+    "1": 475,
+    "2": 33,
+    "3": 49,
+    "4": 84,
+    "5": 1359
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 58
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 56
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 14
+    }
+   ],
+   "newest": "2026-12-05T14:13:52Z",
+   "oldest": "2021-09-23T12:40:34Z"
+  }
+ },
+ {
+  "appId": "com.aebas.aebas_client",
+  "name": "AadhaarBAS",
+  "state": null,
+  "category": "agent",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 2.8452594,
+  "ratingsCount": 10570,
+  "developerEmail": "bas.admn@nic.in",
+  "icon": "https://play-lh.googleusercontent.com/kovldIpi-x-dslhZTfLsdwJP-ESxdXza3O_mDS7evJ0_kKlmtV752MY34NqnfYoNP0QD0C-RkEWTA8NHDpTo",
+  "url": "https://play.google.com/store/apps/details?id=com.aebas.aebas_client&hl=en&gl=in",
+  "updated": "2026-10-01T10:28:29Z",
+  "version": "10.0791",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://jeevanpramaan.gov.in/attendancepp/",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 1.928,
+   "dist": {
+    "1": 1427,
+    "2": 79,
+    "3": 70,
+    "4": 59,
+    "5": 365
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 222
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 119
+    },
+    {
+     "label": "Uninstalled",
+     "count": 62
+    }
+   ],
+   "newest": "2026-12-12T10:38:13Z",
+   "oldest": "2026-07-14T05:20:04Z"
+  }
+ },
+ {
+  "appId": "in.bankitagent",
+  "name": "FindiBANKIT Agent - AePS",
+  "state": null,
+  "category": "agent",
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "maxInstalls": null,
+  "score": 3.8289654,
+  "ratingsCount": 7257,
+  "developerEmail": "support@bankit.in",
+  "icon": "https://play-lh.googleusercontent.com/Z2Dv1S87TyWztPX3TKRGfgsE-evhKyJAaQ0SfpBrmk0C9_4zb9L2e2mQCUEX_y2dSI9g4BP5flD3QnVedgYO0A",
+  "url": "https://play.google.com/store/apps/details?id=in.bankitagent&hl=en&gl=in",
+  "updated": "2026-12-02T12:27:21Z",
+  "version": "8.09",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.bankit.in/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.874,
+   "dist": {
+    "1": 480,
+    "2": 33,
+    "3": 52,
+    "4": 129,
+    "5": 1306
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 93
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 50
+    },
+    {
+     "label": "Money stuck",
+     "count": 17
+    }
+   ],
+   "newest": "2026-12-11T13:30:57Z",
+   "oldest": "2022-01-03T05:48:47Z"
+  }
+ },
+ {
+  "appId": "in.biznext.app",
+  "name": "Biznext: AEPS | DMT | Recharge",
+  "state": null,
+  "category": "agent",
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "maxInstalls": null,
+  "score": 4.1032257,
+  "ratingsCount": 4594,
+  "developerEmail": "info@biznext.in",
+  "icon": "https://play-lh.googleusercontent.com/m6RB58IGFv6UzNYq4nUVulxKVOW6v6ZZGfJVwOTyNReG-TYyIjiruunIdZNSx9OrL5Y6vYjSirw7-m-2xIPJ1A",
+  "url": "https://play.google.com/store/apps/details?id=in.biznext.app&hl=en&gl=in",
+  "updated": "2026-11-19T06:37:02Z",
+  "version": "5.2.12",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://partner.biznext.in/privacypolicy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.199,
+   "dist": {
+    "1": 350,
+    "2": 21,
+    "3": 27,
+    "4": 84,
+    "5": 1518
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 72
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 34
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 16
+    }
+   ],
+   "newest": "2026-12-12T02:43:49Z",
+   "oldest": "2023-03-11T11:50:25Z"
+  }
+ },
+ {
+  "appId": "com.wts.redmilapp",
+  "name": "Redmil – AePS, DMT & Recharges",
+  "state": null,
+  "category": "agent",
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "maxInstalls": null,
+  "score": 3.925734,
+  "ratingsCount": 23013,
+  "developerEmail": "info@redmil.in",
+  "icon": "https://play-lh.googleusercontent.com/NOLrH88dDqnOqLFTgwHSaKGtXFkvpu58xPLUnxukYC7JlOMbLytMZGxN0ctPjwPMOotTvEoS0hY98w4sypRPBH4",
+  "url": "https://play.google.com/store/apps/details?id=com.wts.redmilapp&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://redmilbusinessmall.com/GooglePlayStorePrivacyPolicy.html",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.805,
+   "dist": {
+    "1": 535,
+    "2": 28,
+    "3": 33,
+    "4": 100,
+    "5": 1304
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 84
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 32
+    },
+    {
+     "label": "Money stuck",
+     "count": 26
+    }
+   ],
+   "newest": "2026-11-24T07:07:31Z",
+   "oldest": "2023-12-02T11:59:03Z"
+  }
+ },
+ {
   "appId": "com.bankofbaroda.merchant.tcs.bob",
   "name": "BHIM Aadhaar Baroda pay",
   "state": null,
   "category": "merchant",
   "installs": "500,000+",
   "minInstalls": 500000,
-  "maxInstalls": 622207,
+  "maxInstalls": null,
   "score": 3.5034013,
   "ratingsCount": 1481,
   "developerEmail": "aspire.digital@bankofbaroda.com",
   "icon": "https://play-lh.googleusercontent.com/Fga8Atv8X49R-aRrxcs9IfSm7DzJzB2pcg7GKu0sXhN5Y2s_cCbSUMvpO8W0CJi4D2Xgj6bfwUJTNh1THIIY2g",
-  "url": "https://play.google.com/store/apps/details?id=com.bankofbaroda.merchant.tcs.bob&hl=en&gl=IN",
+  "url": "https://play.google.com/store/apps/details?id=com.bankofbaroda.merchant.tcs.bob&hl=en&gl=in",
   "updated": "2026-09-30T11:12:12Z",
   "version": "5.2.2",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://bankofbaroda.bank.in/privacy-policy",
   "summary": {
-   "reviewCount": 500,
-   "avgScore": 3.142,
+   "reviewCount": 505,
+   "avgScore": 3.154,
    "dist": {
     "1": 198,
-    "2": 20,
+    "2": 21,
     "3": 27,
     "4": 23,
-    "5": 232
+    "5": 236
    },
    "themes": [
     {
@@ -40,53 +445,135 @@
      "count": 2
     }
    ],
-   "newest": "2026-10-08T00:00:00Z",
-   "oldest": "2018-02-16T00:00:00Z"
+   "newest": "2026-10-08T02:43:24Z",
+   "oldest": "2018-01-24T16:30:20Z"
   }
  },
  {
-  "appId": "integra.canara.aadhaarpay",
-  "name": "BHIM Aadhaar Pay-Canara Bank",
+  "appId": "com.religare_digipay",
+  "name": "Religare Digipay–AEPS,DMT,MATM",
+  "state": null,
+  "category": "agent",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": null,
+  "score": 4,
+  "ratingsCount": 952,
+  "developerEmail": "janhavi@webplat.in",
+  "icon": "https://play-lh.googleusercontent.com/-b8uWoBEVrr6v0Uxv04zveqY8NhDQzIvigtVkes36YkXwf_7sk2Ldkmvyh1IDr3QihkdI2ebC1B47nGtO96DFA",
+  "url": "https://play.google.com/store/apps/details?id=com.religare_digipay&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://digipay.religareonline.com/merchant/privacy-policy",
+  "summary": {
+   "reviewCount": 424,
+   "avgScore": 3.634,
+   "dist": {
+    "1": 113,
+    "2": 14,
+    "3": 23,
+    "4": 39,
+    "5": 235
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 23
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 8
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 6
+    }
+   ],
+   "newest": "2026-12-03T05:03:22Z",
+   "oldest": "2021-09-09T04:24:00Z"
+  }
+ },
+ {
+  "appId": "com.dgs.digitalgraminseva",
+  "name": "Digital Gramin Seva - Aeps | A",
+  "state": null,
+  "category": "agent",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": null,
+  "score": 3.9160838,
+  "ratingsCount": 4282,
+  "developerEmail": "digitalbharatseva.in@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/lyCm6PguIUD7Xe5Rms6jhRgbVhkokybqb71jo2GowCL1Xxm2j0hhemKIvdN8Aq05jwpG3BNNtYhZS0d6JqBo",
+  "url": "https://play.google.com/store/apps/details?id=com.dgs.digitalgraminseva&hl=en&gl=in",
+  "updated": "2026-11-29T12:41:51Z",
+  "version": "2.11",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://digitalgraminseva.in/home/privacy_policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.136,
+   "dist": {
+    "1": 383,
+    "2": 15,
+    "3": 31,
+    "4": 89,
+    "5": 1482
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 69
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 23
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 7
+    }
+   ],
+   "newest": "2026-12-08T16:24:06Z",
+   "oldest": "2022-11-10T09:18:27Z"
+  }
+ },
+ {
+  "appId": "integra.indianbank.aadhaarpay",
+  "name": "Bhim Aadhaar - Indian Bank",
   "state": null,
   "category": "merchant",
   "installs": "100,000+",
   "minInstalls": 100000,
-  "maxInstalls": 292584,
-  "score": 3.18,
-  "ratingsCount": 722,
-  "developerEmail": "bhimapos@canarabank.com",
-  "icon": "https://play-lh.googleusercontent.com/JQHQRlFf4ukPVBWSjXqzkpVYLf4hn-6U89ghRgTi8SQMaVJSVV5vQqLsC8Cz2sdM3g-CJha0BQcvQP8kFVM0cKg",
-  "url": "https://play.google.com/store/apps/details?id=integra.canara.aadhaarpay&hl=en&gl=IN",
-  "updated": "2025-02-17T12:42:04Z",
-  "version": "2.0.0.36",
+  "maxInstalls": null,
+  "score": 3.69,
+  "ratingsCount": 317,
+  "developerEmail": "integra.support@indianbank.co.in",
+  "icon": "https://play-lh.googleusercontent.com/XOgtfF8VoYPU3fWtccuyoCRbyE_Je6cuwlt7V3F5lrw7DBDgcjZUc-CWmRBzgYy7YS_WNBkJYObSt9RVydEocZY",
+  "url": "https://play.google.com/store/apps/details?id=integra.indianbank.aadhaarpay&hl=en&gl=in",
+  "updated": "2026-10-05T10:37:44Z",
+  "version": "Varies with device",
   "contentRating": "Rated for 3+",
-  "privacyPolicy": "https://canarabank.com/pages/terms-and-conditions-and-privacy-policy-for-bhim-aadhaar-pos-mobile-application",
+  "privacyPolicy": "https://indianbank.bank.in/departments/privacy-policy-bhim-aadhaar-indian-bank/",
   "summary": {
-   "reviewCount": 257,
-   "avgScore": 3.21,
+   "reviewCount": 88,
+   "avgScore": 3.034,
    "dist": {
-    "1": 95,
-    "2": 8,
-    "3": 22,
-    "4": 12,
-    "5": 120
+    "1": 38,
+    "2": 2,
+    "3": 5,
+    "4": 5,
+    "5": 38
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 13
-    },
-    {
-     "label": "Slow / glitchy",
-     "count": 4
-    },
-    {
-     "label": "Uninstalled",
-     "count": 2
+     "count": 8
     }
    ],
-   "newest": "2026-07-22T00:00:00Z",
-   "oldest": "2018-01-19T00:00:00Z"
+   "newest": "2026-11-21T17:12:43Z",
+   "oldest": "2021-06-30T23:39:40Z"
   }
  },
  {
@@ -96,12 +583,12 @@
   "category": "merchant",
   "installs": "100,000+",
   "minInstalls": 100000,
-  "maxInstalls": 341581,
+  "maxInstalls": null,
   "score": 3.33,
   "ratingsCount": 765,
   "developerEmail": "mbteam@unionbankofindia.com",
   "icon": "https://play-lh.googleusercontent.com/CrkPyyeSmg9HPWvzo1rWpOwheRylEX-3OMd-eKyGeZ1qY7fcQCjrmzzimlaHL1Lt26A7BKovfRBflEoBVxcWeA",
-  "url": "https://play.google.com/store/apps/details?id=integra.ubi.aadhaarpay&hl=en&gl=IN",
+  "url": "https://play.google.com/store/apps/details?id=integra.ubi.aadhaarpay&hl=en&gl=in",
   "updated": "2026-02-26T12:29:36Z",
   "version": "2.0.0.28",
   "contentRating": "Rated for 3+",
@@ -130,77 +617,258 @@
      "count": 3
     }
    ],
-   "newest": "2025-10-21T00:00:00Z",
-   "oldest": "2017-12-31T00:00:00Z"
+   "newest": "2025-10-21T05:08:47Z",
+   "oldest": "2017-12-31T14:37:07Z"
   }
  },
  {
-  "appId": "integra.indianbank.aadhaarpay",
-  "name": "Bhim Aadhaar - Indian Bank",
+  "appId": "integra.canara.aadhaarpay",
+  "name": "BHIM Aadhaar Pay-Canara Bank",
   "state": null,
   "category": "merchant",
   "installs": "100,000+",
   "minInstalls": 100000,
-  "maxInstalls": 128546,
-  "score": 3.69,
-  "ratingsCount": 317,
-  "developerEmail": "integra.support@indianbank.co.in",
-  "icon": "https://play-lh.googleusercontent.com/XOgtfF8VoYPU3fWtccuyoCRbyE_Je6cuwlt7V3F5lrw7DBDgcjZUc-CWmRBzgYy7YS_WNBkJYObSt9RVydEocZY",
-  "url": "https://play.google.com/store/apps/details?id=integra.indianbank.aadhaarpay&hl=en&gl=IN",
-  "updated": "2026-10-05T10:37:44Z",
-  "version": "VARY",
+  "maxInstalls": null,
+  "score": 3.18,
+  "ratingsCount": 722,
+  "developerEmail": "bhimapos@canarabank.com",
+  "icon": "https://play-lh.googleusercontent.com/JQHQRlFf4ukPVBWSjXqzkpVYLf4hn-6U89ghRgTi8SQMaVJSVV5vQqLsC8Cz2sdM3g-CJha0BQcvQP8kFVM0cKg",
+  "url": "https://play.google.com/store/apps/details?id=integra.canara.aadhaarpay&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
   "contentRating": "Rated for 3+",
-  "privacyPolicy": "https://indianbank.bank.in/departments/privacy-policy-bhim-aadhaar-indian-bank/",
+  "privacyPolicy": "https://canarabank.com/pages/terms-and-conditions-and-privacy-policy-for-bhim-aadhaar-pos-mobile-application",
   "summary": {
-   "reviewCount": 88,
-   "avgScore": 3.034,
+   "reviewCount": 257,
+   "avgScore": 3.21,
    "dist": {
-    "1": 38,
-    "2": 2,
-    "3": 5,
-    "4": 5,
-    "5": 38
+    "1": 95,
+    "2": 8,
+    "3": 22,
+    "4": 12,
+    "5": 120
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 8
+     "count": 13
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 4
+    },
+    {
+     "label": "Uninstalled",
+     "count": 2
     }
    ],
-   "newest": "2026-11-21T00:00:00Z",
-   "oldest": "2021-06-30T00:00:00Z"
+   "newest": "2026-07-22T12:52:38Z",
+   "oldest": "2018-01-19T02:44:12Z"
   }
  },
  {
-  "appId": "ganaseva.jkbmerchant.pay",
-  "name": "BHIM Aadhaar J&K Bank",
+  "appId": "www.paymonk.com.paymonk",
+  "name": "PayMonk microATM-AEPS,BBPS,DMT",
   "state": null,
-  "category": "merchant",
-  "installs": "1,000+",
-  "minInstalls": 1000,
-  "maxInstalls": 3179,
-  "score": 4.6666665,
-  "ratingsCount": 12,
-  "developerEmail": "kamlesh.rai@atyati.com",
-  "icon": "https://play-lh.googleusercontent.com/nIKWqdsmqpCGWaspeUJVlmMAvrw7vflVdrnSlpWuWO7Z6SnMtEFQm4bQMA4BkxJ9dhwSmVBtCxBpU3y4jiPEFI8",
-  "url": "https://play.google.com/store/apps/details?id=ganaseva.jkbmerchant.pay&hl=en&gl=IN",
-  "updated": "2026-01-16T05:14:02Z",
-  "version": "4.0.0.15.M",
+  "category": "agent",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": null,
+  "score": 2.809816,
+  "ratingsCount": 1641,
+  "developerEmail": "info@paymonk.com",
+  "icon": "https://play-lh.googleusercontent.com/uOm_v5RE7wwcJXqDYBbouvVW1TE2jAS4pRkH-z8VuFZMI8YoSSovv1K1gjxQWGqxMmTx2m_JEa-9qxsIAdx8jVw",
+  "url": "https://play.google.com/store/apps/details?id=www.paymonk.com.paymonk&hl=en&gl=in",
+  "updated": "2025-09-26T11:32:34Z",
+  "version": "2.9.4",
   "contentRating": "Rated for 3+",
-  "privacyPolicy": "https://www.jkbank.com/transactions/services/mpay_policy.html",
+  "privacyPolicy": "https://paymonk.com/privacy-policy/",
   "summary": {
-   "reviewCount": 6,
-   "avgScore": 4.333,
+   "reviewCount": 767,
+   "avgScore": 3.426,
    "dist": {
-    "1": 1,
+    "1": 263,
+    "2": 13,
+    "3": 33,
+    "4": 50,
+    "5": 408
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 42
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 22
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 6
+    }
+   ],
+   "newest": "2026-11-11T05:04:14Z",
+   "oldest": "2018-06-15T08:28:28Z"
+  }
+ },
+ {
+  "appId": "com.UsetoPay",
+  "name": "UsetoPay - AEPS, DMT UPI Cash",
+  "state": null,
+  "category": "agent",
+  "installs": "50,000+",
+  "minInstalls": 50000,
+  "maxInstalls": null,
+  "score": 4.470588,
+  "ratingsCount": 592,
+  "developerEmail": "info@usetopay.com",
+  "icon": "https://play-lh.googleusercontent.com/zkFeRz7nKmT84BzXIsuqU1teUw3r2wFbMQyOM5kyX1KfjsvThh_mRq-JsGAMv9venTOg2NrT2rek4CW4uudj2ms",
+  "url": "https://play.google.com/store/apps/details?id=com.UsetoPay&hl=en&gl=in",
+  "updated": "2026-10-30T05:43:07Z",
+  "version": "4.5",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://usetopay.com/privacy-policy",
+  "summary": {
+   "reviewCount": 371,
+   "avgScore": 4.474,
+   "dist": {
+    "1": 41,
+    "2": 3,
+    "3": 4,
+    "4": 14,
+    "5": 309
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 6
+    }
+   ],
+   "newest": "2026-12-07T09:57:28Z",
+   "oldest": "2023-05-27T16:23:21Z"
+  }
+ },
+ {
+  "appId": "com.virtualwalletsystems.imwallet",
+  "name": "AEPS | MATM | POS | PAN & More",
+  "state": null,
+  "category": "agent",
+  "installs": "50,000+",
+  "minInstalls": 50000,
+  "maxInstalls": null,
+  "score": 4.22,
+  "ratingsCount": 357,
+  "developerEmail": "care@imwallet.in",
+  "icon": "https://play-lh.googleusercontent.com/s7kFtkLPci1RMj5dGF3RUNbtBo25Y8sQYb-tCgexrI45uZaCZfgJs5EryhpbbiK8j7TTO-hcdzDCU3MDSyfBCQ",
+  "url": "https://play.google.com/store/apps/details?id=com.virtualwalletsystems.imwallet&hl=en&gl=in",
+  "updated": "2026-11-30T10:17:23Z",
+  "version": "3.3.3",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://imwallet.in/retailer/",
+  "summary": {
+   "reviewCount": 216,
+   "avgScore": 4.514,
+   "dist": {
+    "1": 21,
+    "2": 2,
+    "3": 5,
+    "4": 5,
+    "5": 183
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 2
+    }
+   ],
+   "newest": "2026-11-29T20:01:11Z",
+   "oldest": "2021-09-24T18:28:21Z"
+  }
+ },
+ {
+  "appId": "com.solution.rupenetpaymentbox",
+  "name": "PayRupe - AEPS,DMT,UPI etc",
+  "state": null,
+  "category": "agent",
+  "installs": "50,000+",
+  "minInstalls": 50000,
+  "maxInstalls": null,
+  "score": 4.18,
+  "ratingsCount": 119,
+  "developerEmail": "rupenettech@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/7IAf7udVMj2Z89q5CxB_Wwc-NLZELxMju_VZP6TcEfmfMl8FWpcdG8GswVefwIpT3vHYhvz2KD2vSth1hm0rAtc",
+  "url": "https://play.google.com/store/apps/details?id=com.solution.rupenetpaymentbox&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.rupenet.com/privacypolicy.html",
+  "summary": {
+   "reviewCount": 40,
+   "avgScore": 3.825,
+   "dist": {
+    "1": 11,
     "2": 0,
     "3": 0,
-    "4": 0,
-    "5": 5
+    "4": 3,
+    "5": 26
    },
-   "themes": [],
-   "newest": "2026-10-31T00:00:00Z",
-   "oldest": "2025-03-30T00:00:00Z"
+   "themes": [
+    {
+     "label": "Blocked / locked wallet",
+     "count": 1
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 1
+    }
+   ],
+   "newest": "2026-11-11T07:22:30Z",
+   "oldest": "2018-11-22T10:21:20Z"
+  }
+ },
+ {
+  "appId": "com.NitsPay",
+  "name": "NitsPay - Aadhaar ATM | DMT",
+  "state": null,
+  "category": "agent",
+  "installs": "50,000+",
+  "minInstalls": 50000,
+  "maxInstalls": null,
+  "score": 3.58,
+  "ratingsCount": 463,
+  "developerEmail": "customercare@nitspay.com",
+  "icon": "https://play-lh.googleusercontent.com/saQTsjz5uj4TLdPx4BrR1SioCa3FfRnoaLpvBIuPt7kqeu4R0W6v0-w7_ZsvolEG2qK2ZkJ5X3KZb73okgIw2A",
+  "url": "https://play.google.com/store/apps/details?id=com.NitsPay&hl=en&gl=in",
+  "updated": "2026-10-02T12:18:35Z",
+  "version": "5.9",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://nitspay.com/policy",
+  "summary": {
+   "reviewCount": 178,
+   "avgScore": 3.59,
+   "dist": {
+    "1": 58,
+    "2": 2,
+    "3": 4,
+    "4": 5,
+    "5": 109
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 7
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 2
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 1
+    }
+   ],
+   "newest": "2026-12-11T09:37:08Z",
+   "oldest": "2020-11-22T09:32:12Z"
   }
  },
  {
@@ -210,12 +878,12 @@
   "category": "merchant",
   "installs": "50,000+",
   "minInstalls": 50000,
-  "maxInstalls": 50890,
+  "maxInstalls": null,
   "score": 3.31,
   "ratingsCount": 152,
   "developerEmail": "mdd@iobnet.co.in",
   "icon": "https://play-lh.googleusercontent.com/U9ooHoI7jo78ZHzgv3glCc9Re_EZfgnOkxEQVdSeZQIxhGQ2bgMRbI0OAMFO4HwRUKOEuEY2KsFl13oyDpTGP7I",
-  "url": "https://play.google.com/store/apps/details?id=com.tcs.merchant.cags.iob&hl=en&gl=IN",
+  "url": "https://play.google.com/store/apps/details?id=com.tcs.merchant.cags.iob&hl=en&gl=in",
   "updated": "2025-11-27T20:40:28Z",
   "version": "5.2.3",
   "contentRating": "Rated for 3+",
@@ -244,8 +912,993 @@
      "count": 1
     }
    ],
-   "newest": "2026-02-09T00:00:00Z",
-   "oldest": "2018-06-04T00:00:00Z"
+   "newest": "2026-02-09T15:46:41Z",
+   "oldest": "2018-06-04T10:20:22Z"
+  }
+ },
+ {
+  "appId": "com.finance.dmt",
+  "name": "Agent-DMT, Aadhaar ATM,Utility",
+  "state": null,
+  "category": "agent",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": null,
+  "score": 4.627451,
+  "ratingsCount": 667,
+  "developerEmail": "bookingstc@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/fV6yddlO3zLen_cgVsM8eQy3yMFx4hPf63tyc5NGoTbb7pwq6j_vTt54LPgmH3ukS62ftRKn4PN5VnMHmlk08Tg",
+  "url": "https://play.google.com/store/apps/details?id=com.finance.dmt&hl=en&gl=in",
+  "updated": "2026-12-09T14:09:28Z",
+  "version": "3.20",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.dmtkendra.com/Privacy",
+  "summary": {
+   "reviewCount": 186,
+   "avgScore": 4.355,
+   "dist": {
+    "1": 22,
+    "2": 3,
+    "3": 4,
+    "4": 15,
+    "5": 142
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 3
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 2
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 1
+    }
+   ],
+   "newest": "2026-12-10T09:33:55Z",
+   "oldest": "2020-03-16T06:39:09Z"
+  }
+ },
+ {
+  "appId": "fpay.net.in",
+  "name": "F-Pay Business:Recharge & AEPS",
+  "state": null,
+  "category": "agent",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": null,
+  "score": 4.61,
+  "ratingsCount": 192,
+  "developerEmail": "support@fpay.net.in",
+  "icon": "https://play-lh.googleusercontent.com/GE1C8Lfu_lFxGlSfosw9BqxjXNlOVb1U5zuzFXifhG_1NrPceuYG9rEcOp17qITpBWECHbx7Ok5OaXo1mxBRAfc",
+  "url": "https://play.google.com/store/apps/details?id=fpay.net.in&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://f-pay.in/PrivacyPolicy",
+  "summary": {
+   "reviewCount": 42,
+   "avgScore": 3.238,
+   "dist": {
+    "1": 16,
+    "2": 2,
+    "3": 2,
+    "4": 0,
+    "5": 22
+   },
+   "themes": [
+    {
+     "label": "Debited, not credited",
+     "count": 1
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 1
+    }
+   ],
+   "newest": "2026-06-23T14:00:00Z",
+   "oldest": "2024-01-06T03:48:38Z"
+  }
+ },
+ {
+  "appId": "com.paymitro.app",
+  "name": "PayMitro - AEPS mATM Recharge",
+  "state": null,
+  "category": "agent",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": null,
+  "score": 4.72,
+  "ratingsCount": 246,
+  "developerEmail": "support@paymitro.com",
+  "icon": "https://play-lh.googleusercontent.com/xnKLaAhXsqT4lhKWGZIj7hAiCtf4vrhwtGfyRcWccDeFDImCYLRLIsK4CWtHVLYwZ1kfDOxup6_7YgRS8R_x",
+  "url": "https://play.google.com/store/apps/details?id=com.paymitro.app&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://paymitro.com/privacy-policy",
+  "summary": {
+   "reviewCount": 180,
+   "avgScore": 4.467,
+   "dist": {
+    "1": 23,
+    "2": 0,
+    "3": 1,
+    "4": 2,
+    "5": 154
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 1
+    }
+   ],
+   "newest": "2026-12-12T12:22:03Z",
+   "oldest": "2026-03-13T15:01:34Z"
+  }
+ },
+ {
+  "appId": "in.ind.sinthaservices",
+  "name": "SPay Recharge- AEPS, BBPS",
+  "state": null,
+  "category": "agent",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": null,
+  "score": 4.32,
+  "ratingsCount": 123,
+  "developerEmail": "sinthaservices@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/V01xHkOl-pXnR2TMR0jpfaNrbWNgd1zGq31U3srMXNF-y03R6QARDdaBg41MFYz-3HmQMwRqyWKPT2o6OtG3xiA",
+  "url": "https://play.google.com/store/apps/details?id=in.ind.sinthaservices&hl=en&gl=in",
+  "updated": "2025-04-02T10:24:42Z",
+  "version": "1.36",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://sinthaservices.co.in/home/privacy",
+  "summary": {
+   "reviewCount": 64,
+   "avgScore": 4.391,
+   "dist": {
+    "1": 9,
+    "2": 0,
+    "3": 1,
+    "4": 1,
+    "5": 53
+   },
+   "themes": [],
+   "newest": "2026-03-12T14:16:22Z",
+   "oldest": "2021-07-06T14:00:47Z"
+  }
+ },
+ {
+  "appId": "com.starmoneyapp",
+  "name": "Star Money - Aadhaar ATM, DMT",
+  "state": null,
+  "category": "agent",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": null,
+  "score": 4.17,
+  "ratingsCount": 160,
+  "developerEmail": "customercare@starmoney.in",
+  "icon": "https://play-lh.googleusercontent.com/8IGzO17ekSw4uB0Pp-OWOU7TeroFjPBgl9QdObJgf99NsgkQymLiFEcvpeIgw836y0UlMrFzWpyseFaDxvYPlw",
+  "url": "https://play.google.com/store/apps/details?id=com.starmoneyapp&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://starmoney.in/privacy-policy",
+  "summary": {
+   "reviewCount": 90,
+   "avgScore": 4.467,
+   "dist": {
+    "1": 12,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 78
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 2
+    },
+    {
+     "label": "Money stuck",
+     "count": 1
+    }
+   ],
+   "newest": "2026-10-15T10:24:15Z",
+   "oldest": "2023-09-03T16:28:42Z"
+  }
+ },
+ {
+  "appId": "com.netwin.mobilebanking.aadhaar",
+  "name": "Aadhaar Mobile Banking",
+  "state": null,
+  "category": "agent",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": null,
+  "score": 4.120879,
+  "ratingsCount": 91,
+  "developerEmail": "apps@netwinindia.net",
+  "icon": "https://play-lh.googleusercontent.com/lLq1WrIsk5HijdaszDTK_QEDrdAjCexVXInFmUeeR-02SHZI5x_OPJDX1DhaWOClSMtS4hVx-da4XrM-DGqhXw",
+  "url": "https://play.google.com/store/apps/details?id=com.netwin.mobilebanking.aadhaar&hl=en&gl=in",
+  "updated": "2026-01-07T14:50:00Z",
+  "version": "1.0.201",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://docs.google.com/document/d/1-AVMVB9xvOGjQ9XX3WvApYPa5dYFl-HVzPYitFB0oNI/edit?usp=sharing",
+  "summary": {
+   "reviewCount": 16,
+   "avgScore": 4.75,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 15
+   },
+   "themes": [],
+   "newest": "2026-11-30T05:22:49Z",
+   "oldest": "2017-09-12T15:26:48Z"
+  }
+ },
+ {
+  "appId": "com.tharpay",
+  "name": "TharPay - AEPS, BBPS & DMT",
+  "state": null,
+  "category": "agent",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": null,
+  "score": 4.19,
+  "ratingsCount": 177,
+  "developerEmail": "tharpayplaystore@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/-JOauFutfEsQ4y0A0DZR3SW23zpGvvlzMo_y-KukyByNLC46yOzJ2ko0tp5pGGctZGSLlc51x_HC41YgguCy4_k",
+  "url": "https://play.google.com/store/apps/details?id=com.tharpay&hl=en&gl=in",
+  "updated": "2026-08-24T11:52:51Z",
+  "version": "1.1.6",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://newtharpay.com/policy",
+  "summary": {
+   "reviewCount": 75,
+   "avgScore": 3.773,
+   "dist": {
+    "1": 21,
+    "2": 1,
+    "3": 1,
+    "4": 3,
+    "5": 49
+   },
+   "themes": [
+    {
+     "label": "Blocked / locked wallet",
+     "count": 2
+    },
+    {
+     "label": "Money stuck",
+     "count": 1
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 1
+    }
+   ],
+   "newest": "2026-11-01T06:16:24Z",
+   "oldest": "2024-02-12T12:12:29Z"
+  }
+ },
+ {
+  "appId": "com.Sammadhan",
+  "name": "Sammadhan - AEPS,BBPS,mATM,UPI",
+  "state": null,
+  "category": "agent",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": null,
+  "score": 4.044643,
+  "ratingsCount": 721,
+  "developerEmail": "help@samadhanweb.in",
+  "icon": "https://play-lh.googleusercontent.com/Oi37iQce7FUEKKW1BXJuX1OERA0TK0zUWQXMeh6Sg_nhTNLKSFP_UNZThHhcn1zlfDWF601LVCLp4dv8gpyF_ks",
+  "url": "https://play.google.com/store/apps/details?id=com.Sammadhan&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.samadhanweb.in/privacy",
+  "summary": {
+   "reviewCount": 562,
+   "avgScore": 3.947,
+   "dist": {
+    "1": 134,
+    "2": 6,
+    "3": 9,
+    "4": 20,
+    "5": 393
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 12
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 4
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 3
+    }
+   ],
+   "newest": "2026-12-06T10:34:15Z",
+   "oldest": "2023-03-26T08:17:39Z"
+  }
+ },
+ {
+  "appId": "in.revopay",
+  "name": "REVOPAY - AEPS, MATM, DMT, etc",
+  "state": null,
+  "category": "agent",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": null,
+  "score": 3.8507462,
+  "ratingsCount": 67,
+  "developerEmail": "support@revopay.co.in",
+  "icon": "https://play-lh.googleusercontent.com/BlII8wLh-7PjrmD-zk_bBwzK4wEZsxU6yr1ywbjygv8KCEK53dbW1hQVkqXRrZgIz8QBoKw09aBgPFZ3-hrD",
+  "url": "https://play.google.com/store/apps/details?id=in.revopay&hl=en&gl=in",
+  "updated": "2026-11-27T12:14:03Z",
+  "version": "1.0.88",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://revopay.co.in/privacypolicy.htm",
+  "summary": {
+   "reviewCount": 27,
+   "avgScore": 3.407,
+   "dist": {
+    "1": 9,
+    "2": 1,
+    "3": 0,
+    "4": 4,
+    "5": 13
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 3
+    }
+   ],
+   "newest": "2026-11-11T04:51:06Z",
+   "oldest": "2025-04-24T16:36:20Z"
+  }
+ },
+ {
+  "appId": "com.kitzone",
+  "name": "Kitzone Neo Bank MATM POS AEPS",
+  "state": null,
+  "category": "agent",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": null,
+  "score": 3.78,
+  "ratingsCount": 965,
+  "developerEmail": "info@kitzone.in",
+  "icon": "https://play-lh.googleusercontent.com/IDvxqwZJRet0OieH3pNO_byfFCukX8iQGYuESME-M9Xbv7FvJQNlwgOmFEp9s15tzr51CVpoB28ocusceKmjNw",
+  "url": "https://play.google.com/store/apps/details?id=com.kitzone&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://services.kitzone.in/cms/privacy-policy.html",
+  "summary": {
+   "reviewCount": 285,
+   "avgScore": 4.112,
+   "dist": {
+    "1": 56,
+    "2": 5,
+    "3": 3,
+    "4": 8,
+    "5": 213
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 8
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 2
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 1
+    }
+   ],
+   "newest": "2026-01-17T13:57:40Z",
+   "oldest": "2021-08-09T03:04:20Z"
+  }
+ },
+ {
+  "appId": "com.payment.bankingmitra",
+  "name": "Banking Mitra -AEPS, DMT, BBPS",
+  "state": null,
+  "category": "agent",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": null,
+  "score": 3.6666667,
+  "ratingsCount": 75,
+  "developerEmail": "support@bankingmitra.org",
+  "icon": "https://play-lh.googleusercontent.com/x7mgRb1NmykxZTCLzVV67Nw6tfmHAXPnI0zLVCf6TI7Hgev4QIcWXDzMZ7vgZMzTWrkU4n_BKOrxyFxLCHWh",
+  "url": "https://play.google.com/store/apps/details?id=com.payment.bankingmitra&hl=en&gl=in",
+  "updated": "2025-09-20T07:00:51Z",
+  "version": "32.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://bankingmitra.org/home/privacy_policy",
+  "summary": {
+   "reviewCount": 30,
+   "avgScore": 3.233,
+   "dist": {
+    "1": 11,
+    "2": 3,
+    "3": 0,
+    "4": 0,
+    "5": 16
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 2
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 2
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 1
+    }
+   ],
+   "newest": "2026-11-25T16:38:56Z",
+   "oldest": "2021-07-27T07:30:50Z"
+  }
+ },
+ {
+  "appId": "com.bharatpayseva",
+  "name": "BharatPay - Recharge DMT AEPS",
+  "state": null,
+  "category": "agent",
+  "installs": "5,000+",
+  "minInstalls": 5000,
+  "maxInstalls": null,
+  "score": 4.185185,
+  "ratingsCount": 27,
+  "developerEmail": "support@bharatpayseva.in",
+  "icon": "https://play-lh.googleusercontent.com/wwe43p_O0PiXUld_ivBBXgs35mOC-P0k0Z1XUXt1mP4yhphcdfI-UByn3khRmAOsOxdIUrlrGOE10vQF50LU3Q",
+  "url": "https://play.google.com/store/apps/details?id=com.bharatpayseva&hl=en&gl=in",
+  "updated": "2025-08-17T07:00:32Z",
+  "version": "3.1",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://github.com/Shrey113/TV-Control-Hub",
+  "summary": {
+   "reviewCount": 4,
+   "avgScore": 2.0,
+   "dist": {
+    "1": 3,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+   },
+   "themes": [],
+   "newest": "2024-01-28T20:59:39Z",
+   "oldest": "2022-12-18T05:44:22Z"
+  }
+ },
+ {
+  "appId": "com.PayOnClick",
+  "name": "Payonclick: AEPS, DMT & Bills",
+  "state": null,
+  "category": "agent",
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "maxInstalls": null,
+  "score": 4.853211,
+  "ratingsCount": 137,
+  "developerEmail": "vishalmehta38007@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/mzImhVJ7ljMkO-31V3guZTZtEUCkztCOeEghYwXqygsLWvwD-m7KLo4a0PR-hWCrtpfNT-z0tSKKAS-IJrzmn68",
+  "url": "https://play.google.com/store/apps/details?id=com.PayOnClick&hl=en&gl=in",
+  "updated": "2026-12-13T11:40:31Z",
+  "version": "4.18.7",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://payonclick.in/privacy",
+  "summary": {
+   "reviewCount": 111,
+   "avgScore": 4.928,
+   "dist": {
+    "1": 2,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 109
+   },
+   "themes": [],
+   "newest": "2026-11-12T09:53:58Z",
+   "oldest": "2023-01-09T15:25:34Z"
+  }
+ },
+ {
+  "appId": "ichamati.ind",
+  "name": "ICCHHAMATI-Aeps Micro-ATM,Bbps",
+  "state": null,
+  "category": "agent",
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "maxInstalls": null,
+  "score": 4.9148936,
+  "ratingsCount": 47,
+  "developerEmail": "ads@bharatpays.in",
+  "icon": "https://play-lh.googleusercontent.com/i3T03p7GkdEb7NUL6efQYfRNBjpR0BBCJqhXcuoRgbA20PHPz1GhMtgJtAfinUT3135llQkCV7gPgMlbTcEvGg",
+  "url": "https://play.google.com/store/apps/details?id=ichamati.ind&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://icchhamatidataservice.com/privacy-policy/",
+  "summary": {
+   "reviewCount": 32,
+   "avgScore": 5.0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 32
+   },
+   "themes": [],
+   "newest": "2026-05-26T14:17:56Z",
+   "oldest": "2025-08-29T03:19:03Z"
+  }
+ },
+ {
+  "appId": "com.srtech.srimoney",
+  "name": "SRIMONEY - AEPS, mATM, BBPS",
+  "state": null,
+  "category": "agent",
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "maxInstalls": null,
+  "score": 4.855263,
+  "ratingsCount": 76,
+  "developerEmail": "info@srimoney.com",
+  "icon": "https://play-lh.googleusercontent.com/SluXNZnzdBKPEMYkIheQEMz2zz0Xc92YjqvS8BUvO-F4XXE6aAjflDgq4VgOvhy2JPyY9Kqa202sTDYcYGyF",
+  "url": "https://play.google.com/store/apps/details?id=com.srtech.srimoney&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://srimoney.com/home/privacy",
+  "summary": {
+   "reviewCount": 58,
+   "avgScore": 4.897,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 55
+   },
+   "themes": [],
+   "newest": "2026-11-18T10:29:00Z",
+   "oldest": "2019-09-11T15:02:44Z"
+  }
+ },
+ {
+  "appId": "in.payspeed.payspeedapps",
+  "name": "PaySpeed Aadhaar ATM",
+  "state": null,
+  "category": "agent",
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "maxInstalls": null,
+  "score": 4.769231,
+  "ratingsCount": 26,
+  "developerEmail": "payspeed.in@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/VdaNzieGhGBcG9uNdk97HR3IMpnI-d0l70wNhYtWYAdbosBs7f5CLBhDzpGmJroy_m1te7ymAI14wC1740wn",
+  "url": "https://play.google.com/store/apps/details?id=in.payspeed.payspeedapps&hl=en&gl=in",
+  "updated": "2025-08-29T10:32:42Z",
+  "version": "3.8",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://payspeed.in/PrivacyPolicy.html",
+  "summary": {
+   "reviewCount": 17,
+   "avgScore": 4.706,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 15
+   },
+   "themes": [],
+   "newest": "2025-11-11T07:25:28Z",
+   "oldest": "2022-09-12T02:02:03Z"
+  }
+ },
+ {
+  "appId": "com.dhanushop.client",
+  "name": "Dhanupay: AEPS, DMT & Bills",
+  "state": null,
+  "category": "agent",
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "maxInstalls": null,
+  "score": 4.6,
+  "ratingsCount": 25,
+  "developerEmail": "info@dhanupay.co.in",
+  "icon": "https://play-lh.googleusercontent.com/cJqvwqjuLIc9M2J74qGt5PbvSnhUFWCPCbCZw6QlncgGzYzHNEpSZQHwbrTHhs31c4Tw0lmZcGCTLzwZExMp",
+  "url": "https://play.google.com/store/apps/details?id=com.dhanushop.client&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://dhanupay.com/landing/app-privacy-policy.html",
+  "summary": {
+   "reviewCount": 8,
+   "avgScore": 4.75,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 0,
+    "5": 7
+   },
+   "themes": [],
+   "newest": "2026-08-14T14:58:53Z",
+   "oldest": "2025-12-04T08:14:31Z"
+  }
+ },
+ {
+  "appId": "com.nearpoint.app",
+  "name": "NearPoint – Banking AEPS DMT",
+  "state": null,
+  "category": "agent",
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "maxInstalls": null,
+  "score": 4.5686274,
+  "ratingsCount": 51,
+  "developerEmail": "care@nearpoint.in",
+  "icon": "https://play-lh.googleusercontent.com/AGkRC3YDhJg81k9Av200NMNNegTYxfg-zi4bnlLCrpsFBlF9nLY8fqm5Dn3y9caU7FZxim1ZhqiuhbIV2ZKCJA",
+  "url": "https://play.google.com/store/apps/details?id=com.nearpoint.app&hl=en&gl=in",
+  "updated": "2026-11-03T10:06:12Z",
+  "version": "2.0-live",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://nearpoint.in/privacy-policy",
+  "summary": {
+   "reviewCount": 43,
+   "avgScore": 4.512,
+   "dist": {
+    "1": 4,
+    "2": 1,
+    "3": 0,
+    "4": 2,
+    "5": 36
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 1
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 1
+    }
+   ],
+   "newest": "2026-12-08T10:47:01Z",
+   "oldest": "2025-11-08T09:34:20Z"
+  }
+ },
+ {
+  "appId": "ganaseva.jkbmerchant.pay",
+  "name": "BHIM Aadhaar J&K Bank",
+  "state": null,
+  "category": "merchant",
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "maxInstalls": null,
+  "score": 4.6666665,
+  "ratingsCount": 12,
+  "developerEmail": "kamlesh.rai@atyati.com",
+  "icon": "https://play-lh.googleusercontent.com/nIKWqdsmqpCGWaspeUJVlmMAvrw7vflVdrnSlpWuWO7Z6SnMtEFQm4bQMA4BkxJ9dhwSmVBtCxBpU3y4jiPEFI8",
+  "url": "https://play.google.com/store/apps/details?id=ganaseva.jkbmerchant.pay&hl=en&gl=in",
+  "updated": "2026-01-16T05:14:02Z",
+  "version": "4.0.0.15.M",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.jkbank.com/transactions/services/mpay_policy.html",
+  "summary": {
+   "reviewCount": 6,
+   "avgScore": 4.333,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 5
+   },
+   "themes": [],
+   "newest": "2026-10-31T03:17:46Z",
+   "oldest": "2025-03-30T15:03:39Z"
+  }
+ },
+ {
+  "appId": "com.app.paywise",
+  "name": "Paywise – AEPS, DMT & Recharge",
+  "state": null,
+  "category": "agent",
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "maxInstalls": null,
+  "score": 4.25,
+  "ratingsCount": 16,
+  "developerEmail": "paywisefintech@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/vVHCrX-QeLEqb1owaBW-qUdExTZLd1qUO1VBcpb5aqxYvbsjVCbhngmvq8sj6PfkoHPvN09MxBb8qn3kpLIUzQ",
+  "url": "https://play.google.com/store/apps/details?id=com.app.paywise&hl=en&gl=in",
+  "updated": "2026-09-29T08:20:07Z",
+  "version": "8.0.5",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://paywisefintech.com/privacy",
+  "summary": {
+   "reviewCount": 8,
+   "avgScore": 4.0,
+   "dist": {
+    "1": 2,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 6
+   },
+   "themes": [],
+   "newest": "2026-10-21T08:55:12Z",
+   "oldest": "2026-04-06T07:57:45Z"
+  }
+ },
+ {
+  "appId": "com.tipaymitra.tipaymitra",
+  "name": "TiPay Mitra - AEPS, mATM, DMT",
+  "state": null,
+  "category": "agent",
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "maxInstalls": null,
+  "score": 4.2941175,
+  "ratingsCount": 34,
+  "developerEmail": "support@tipaymitra.com",
+  "icon": "https://play-lh.googleusercontent.com/DFpXYYiix9F6kp38o5WjpIo7d0zYAI1I1lV4flpCyA-aakVgIu4QZrqHeRINuGphypwSynT_d2ojoqGVSXmWCg",
+  "url": "https://play.google.com/store/apps/details?id=com.tipaymitra.tipaymitra&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://tipaymitra.com/privacy.aspx",
+  "summary": {
+   "reviewCount": 31,
+   "avgScore": 4.387,
+   "dist": {
+    "1": 4,
+    "2": 0,
+    "3": 1,
+    "4": 1,
+    "5": 25
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 1
+    }
+   ],
+   "newest": "2026-04-30T12:27:33Z",
+   "oldest": "2024-10-25T08:27:10Z"
+  }
+ },
+ {
+  "appId": "in.sancharpay.partner.app",
+  "name": "Sanchar Pay: AEPS | DMT | mATM",
+  "state": null,
+  "category": "agent",
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "maxInstalls": null,
+  "score": 4.111111,
+  "ratingsCount": 9,
+  "developerEmail": "support@sancharpay.in",
+  "icon": "https://play-lh.googleusercontent.com/bQ2aQRpjZ3aDS8mpdLpzEQW7GEngqDxqUl6-xe1EP1ATajqXZCnHTobA4K4F21gGQ0VmpZN8wW4BlsyA42IDW0g",
+  "url": "https://play.google.com/store/apps/details?id=in.sancharpay.partner.app&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://partner.sancharpay.in/privacypolicy",
+  "summary": {
+   "reviewCount": 7,
+   "avgScore": 4.429,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 6
+   },
+   "themes": [],
+   "newest": "2026-10-09T13:24:03Z",
+   "oldest": "2026-03-04T06:36:28Z"
+  }
+ },
+ {
+  "appId": "in.pspdigital",
+  "name": "PSP Digital - AEPS , DMT",
+  "state": null,
+  "category": "agent",
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "maxInstalls": null,
+  "score": 4,
+  "ratingsCount": 7,
+  "developerEmail": "info@pspdigital.in",
+  "icon": "https://play-lh.googleusercontent.com/kdzkfHik09sbNldrEvnovXDEXjG50SQ19FgYc8UqrLf3NzQDHstYvbEYg18bI3yH-MNzGN8om3M-3Vy7FftnT2U",
+  "url": "https://play.google.com/store/apps/details?id=in.pspdigital&hl=en&gl=in",
+  "updated": "2025-08-12T12:23:15Z",
+  "version": "2.0.6",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://pspdigital.in/privacy-policy.php",
+  "summary": {
+   "reviewCount": 4,
+   "avgScore": 4.0,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 3
+   },
+   "themes": [],
+   "newest": "2025-10-06T20:43:45Z",
+   "oldest": "2024-11-22T15:27:08Z"
+  }
+ },
+ {
+  "appId": "com.partners.neomoney",
+  "name": "Neomoney : AEPS | DMT | mATM",
+  "state": null,
+  "category": "agent",
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "maxInstalls": null,
+  "score": 3.892857,
+  "ratingsCount": 28,
+  "developerEmail": "neomoneyindia@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/trqJMQYHZVjTf14U4I6iMyL-z9UGDJ0LOEoy6rmydqPTDfhlELOcagnO7dnvvpuBhSmTLSEHg_iKExuiLwJcRQ",
+  "url": "https://play.google.com/store/apps/details?id=com.partners.neomoney&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://neomoneyindia.com/privacy-policy",
+  "summary": {
+   "reviewCount": 21,
+   "avgScore": 3.571,
+   "dist": {
+    "1": 7,
+    "2": 0,
+    "3": 1,
+    "4": 0,
+    "5": 13
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 2
+    }
+   ],
+   "newest": "2026-12-08T10:41:28Z",
+   "oldest": "2026-05-08T08:16:44Z"
+  }
+ },
+ {
+  "appId": "com.aepsxproapp",
+  "name": "AEPS X PRO - AEPS, DMT, MATM",
+  "state": null,
+  "category": "agent",
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "maxInstalls": null,
+  "score": 3.7826087,
+  "ratingsCount": 23,
+  "developerEmail": "aepsxpro@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/VdajsF_i55t9eMy56j9xcSg1QcCLVSEFwUT-m5S4aa6G-L4YuEhI_lEHQubyp2pVBJ1Os_qX5-rzuDjZaMY6VQ",
+  "url": "https://play.google.com/store/apps/details?id=com.aepsxproapp&hl=en&gl=in",
+  "updated": "2025-06-29T13:52:07Z",
+  "version": "1.0.45",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://aepsxpro.com/p/privacy-policy",
+  "summary": {
+   "reviewCount": 18,
+   "avgScore": 3.889,
+   "dist": {
+    "1": 5,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 13
+   },
+   "themes": [
+    {
+     "label": "Blocked / locked wallet",
+     "count": 1
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 1
+    }
+   ],
+   "newest": "2026-05-11T10:32:35Z",
+   "oldest": "2025-06-07T13:44:51Z"
+  }
+ },
+ {
+  "appId": "com.fin.mpaid",
+  "name": "MPaid - AEPS, DMT & Recharge",
+  "state": null,
+  "category": "agent",
+  "installs": "500+",
+  "minInstalls": 500,
+  "maxInstalls": null,
+  "score": 4.6666665,
+  "ratingsCount": 6,
+  "developerEmail": "mpaidservices@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/5myiZpOZ2CDqYTGjSgQcnNVirt1nqAjxwmgOKsywmNa1YTb1jKE3qlnQDb179ItNrBF_kiDOWfuLBq8x2t9Z-x8",
+  "url": "https://play.google.com/store/apps/details?id=com.fin.mpaid&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://mpaid.in/privacy-policy",
+  "summary": {
+   "reviewCount": 2,
+   "avgScore": 4.0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 0,
+    "5": 1
+   },
+   "themes": [],
+   "newest": "2026-01-27T00:24:57Z",
+   "oldest": "2025-04-20T13:45:32Z"
+  }
+ },
+ {
+  "appId": "com.inremit.rapayments",
+  "name": "Inremit BBPS Recharge AEPS",
+  "state": null,
+  "category": "agent",
+  "installs": "500+",
+  "minInstalls": 500,
+  "maxInstalls": null,
+  "score": 2.6,
+  "ratingsCount": 5,
+  "developerEmail": "support@inremit.in",
+  "icon": "https://play-lh.googleusercontent.com/gh_0CZKyqkBKfpngoSRv6Dr-ASDYlBtmsmyGWKHtl07PlPfyXcldgyXgaXxcqi8ltb-aqv7k1yBhm1u2yn9HpQ",
+  "url": "https://play.google.com/store/apps/details?id=com.inremit.rapayments&hl=en&gl=in",
+  "updated": "2026-10-16T06:53:11Z",
+  "version": "0.1.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://inremit.co.in/privacy-policy",
+  "summary": {
+   "reviewCount": 4,
+   "avgScore": 3.0,
+   "dist": {
+    "1": 2,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+   },
+   "themes": [],
+   "newest": "2026-11-19T17:54:09Z",
+   "oldest": "2026-07-03T13:36:33Z"
   }
  }
 ]

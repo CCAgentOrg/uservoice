@@ -334,23 +334,6 @@ def write_dashboard_outputs(apps, stem, public_dir):
               "Parquet (pip install pyarrow for the compact format)",
               file=sys.stderr)
         return str(full_path.relative_to(public_dir)), None
-    cols = {name: [] for name in (
-        "app_id", "app_name", "state", "category", "id", "user_name",
-        "date", "score", "score_text", "url", "title", "text")}
-    for a in apps:
-        for r in a.get("reviews") or []:
-            cols["app_id"].append(a["appId"])
-            cols["app_name"].append(a.get("name"))
-            cols["state"].append(a.get("state"))
-            cols["category"].append(a.get("category"))
-            cols["id"].append(r.get("id"))
-            cols["user_name"].append(r.get("userName"))
-            cols["date"].append(r.get("date"))
-            cols["score"].append(r.get("score"))
-            cols["score_text"].append(r.get("scoreText"))
-            cols["url"].append(r.get("url"))
-            cols["title"].append(r.get("title"))
-            cols["text"].append(r.get("text"))
     schema = pa.schema([
         ("app_id", pa.string()), ("app_name", pa.string()),
         ("state", pa.string()), ("category", pa.string()),
@@ -359,10 +342,28 @@ def write_dashboard_outputs(apps, stem, public_dir):
         ("score_text", pa.string()), ("url", pa.string()),
         ("title", pa.string()), ("text", pa.string()),
     ])
-    table = pa.table(cols, schema=schema)
+    columns = list(schema.names)
     parquet_path = stem.with_suffix(".parquet")
-    pq.write_table(table, parquet_path, compression="snappy",
-                   use_dictionary=True, write_statistics=True)
+    # One row group per app (in apps order): the client can range-read a
+    # single app's reviews on demand without downloading the whole file.
+    with pq.ParquetWriter(str(parquet_path), schema, compression="snappy",
+                          use_dictionary=True, write_statistics=True) as writer:
+        for a in apps:
+            cols = {name: [] for name in columns}
+            for r in a.get("reviews") or []:
+                cols["app_id"].append(a["appId"])
+                cols["app_name"].append(a.get("name"))
+                cols["state"].append(a.get("state"))
+                cols["category"].append(a.get("category"))
+                cols["id"].append(r.get("id"))
+                cols["user_name"].append(r.get("userName"))
+                cols["date"].append(r.get("date"))
+                cols["score"].append(r.get("score"))
+                cols["score_text"].append(r.get("scoreText"))
+                cols["url"].append(r.get("url"))
+                cols["title"].append(r.get("title"))
+                cols["text"].append(r.get("text"))
+            writer.write_table(pa.table(cols, schema=schema))
     return apps_rel, str(parquet_path.relative_to(public_dir))
 
 
@@ -425,6 +426,7 @@ def main(argv=None):
     p.add_argument("--config", default=str(ROOT / "config" / "apps.json"))
     p.add_argument("--out", default=str(ROOT / "public" / "apps.json"))
     p.add_argument("--instance", help="instance file (multi-dashboard mode; overrides --config/--out)")
+    p.add_argument("--dashboard", help="instance mode: fetch only this dashboard id")
     p.add_argument("--count", type=int, default=200, help="reviews per app (default 200)")
     p.add_argument("--all-reviews", action="store_true",
                    help="paginate to exhaustion instead of --count (see docstring for backend caps)")
@@ -452,6 +454,12 @@ def main(argv=None):
         except Exception as e:
             print(f"error: cannot read instance {instance_path}: {e}", file=sys.stderr)
             return 2
+        dashboards_all = dashboards
+        if args.dashboard:
+            dashboards = [d for d in dashboards if d.get("id") == args.dashboard]
+            if not dashboards:
+                print(f"error: dashboard {args.dashboard!r} not in instance file", file=sys.stderr)
+                return 2
         manifest = []
         public_dir = ROOT / "public"
         for d in dashboards:
@@ -461,7 +469,10 @@ def main(argv=None):
                 cfg_doc = json.loads(preset_path.read_text())
                 entries = cfg_doc["apps"] if isinstance(cfg_doc, dict) else cfg_doc
                 cfg = cfg_doc if isinstance(cfg_doc, dict) else {}
-                apps, failures, source, _base = fetch_entries(entries, cfg, **fetch_kw)
+                dash_kw = dict(fetch_kw)
+                if args.all_reviews and d.get("maxReviewsPerApp"):
+                    dash_kw["wanted"] = int(d["maxReviewsPerApp"])
+                apps, failures, source, _base = fetch_entries(entries, cfg, **dash_kw)
             except FetchConfigError as e:
                 print(f"skip dashboard {d.get('id')}: {e}", file=sys.stderr)
                 continue
@@ -503,6 +514,14 @@ def main(argv=None):
             print("error: no dashboards fetched; leaving output untouched", file=sys.stderr)
             return 1
         manifest_path = ROOT / "public/dashboards.json"
+        if args.dashboard and manifest_path.exists():
+            # Merge the refreshed dashboard into the existing manifest
+            # instead of replacing the whole instance with one entry.
+            existing = {e["id"]: e for e in json.loads(manifest_path.read_text())}
+            fetched = {e["id"]: e for e in manifest}
+            manifest = [fetched.get(d["id"]) or existing.get(d["id"])
+                        for d in dashboards_all]
+            manifest = [e for e in manifest if e]
         manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n")
         print(f"\nwrote manifest -> {manifest_path} ({len(manifest)} dashboards)")
         return 0

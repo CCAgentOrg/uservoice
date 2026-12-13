@@ -7,47 +7,47 @@
   "appsData": "data/erupee-apps.json",
   "parquet": "data/erupee.parquet",
   "preset": "config/presets/erupee.json",
-  "source": "gplayapi",
+  "source": "scraper",
   "appCount": 24,
-  "reviewCount": 8055,
+  "reviewCount": 23347,
   "failures": 0,
-  "newestReviewDate": "2026-12-12T00:00:00Z",
+  "newestReviewDate": "2026-12-12T12:32:45Z",
   "summary": {
    "appCount": 24,
-   "reviewCount": 8055,
+   "reviewCount": 23347,
    "totalRatings": 114653,
    "weightedScore": 4.218,
    "dist": {
-    "1": 2822,
-    "2": 265,
-    "3": 224,
-    "4": 318,
-    "5": 4426
+    "1": 8658,
+    "2": 809,
+    "3": 760,
+    "4": 1037,
+    "5": 12083
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 429
+     "count": 1227
     },
     {
      "label": "Slow / glitchy",
-     "count": 222
+     "count": 930
     },
     {
      "label": "Money stuck",
-     "count": 200
+     "count": 637
     },
     {
      "label": "Support unresponsive",
-     "count": 189
+     "count": 636
     },
     {
      "label": "Blocked / locked wallet",
-     "count": 77
+     "count": 254
     }
    ],
-   "newest": "2026-12-12T00:00:00Z",
-   "oldest": "2023-06-25T00:00:00Z"
+   "newest": "2026-12-12T12:32:45Z",
+   "oldest": "2022-12-05T10:02:12Z"
   }
  },
  {
@@ -58,47 +58,251 @@
   "appsData": "data/aeps-apps.json",
   "parquet": "data/aeps.parquet",
   "preset": "config/presets/aeps.json",
-  "source": "gplayapi",
-  "appCount": 6,
-  "reviewCount": 1208,
+  "source": "scraper",
+  "appCount": 48,
+  "reviewCount": 25134,
   "failures": 0,
-  "newestReviewDate": "2026-11-21T00:00:00Z",
+  "newestReviewDate": "2026-12-12T12:22:03Z",
   "summary": {
-   "appCount": 6,
-   "reviewCount": 1208,
-   "totalRatings": 3449,
-   "weightedScore": 3.41,
+   "appCount": 48,
+   "reviewCount": 25134,
+   "totalRatings": 600547,
+   "weightedScore": 4.333,
    "dist": {
-    "1": 484,
-    "2": 50,
-    "3": 79,
-    "4": 62,
-    "5": 533
+    "1": 6751,
+    "2": 524,
+    "3": 691,
+    "4": 1416,
+    "5": 15752
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 739
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 655
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 239
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 117
+    },
+    {
+     "label": "Uninstalled",
+     "count": 80
+    }
+   ],
+   "newest": "2026-12-12T12:22:03Z",
+   "oldest": "2017-09-12T15:26:48Z"
+  }
+ },
+ {
+  "id": "upi",
+  "title": "UPI Voice",
+  "subtitle": "What India says about its UPI apps",
+  "data": "data/upi-apps.json",
+  "appsData": "data/upi-apps.json",
+  "parquet": "data/upi.parquet",
+  "preset": "config/presets/upi.json",
+  "source": "scraper",
+  "appCount": 50,
+  "reviewCount": 91868,
+  "failures": 0,
+  "newestReviewDate": "2026-12-12T12:34:49Z",
+  "summary": {
+   "appCount": 50,
+   "reviewCount": 91868,
+   "totalRatings": 108405392,
+   "weightedScore": 4.57,
+   "dist": {
+    "1": 22520,
+    "2": 2100,
+    "3": 2753,
+    "4": 5895,
+    "5": 58600
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 36
+     "count": 3487
     },
     {
      "label": "Support unresponsive",
-     "count": 12
+     "count": 2699
     },
     {
      "label": "Slow / glitchy",
-     "count": 11
+     "count": 1284
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 532
     },
     {
      "label": "Debited, not credited",
-     "count": 3
+     "count": 430
+    }
+   ],
+   "newest": "2026-12-12T12:34:49Z",
+   "oldest": "2016-08-29T16:43:06Z"
+  }
+ },
+ {
+  "id": "lending",
+  "title": "Lending Voice",
+  "subtitle": "What borrowers say about loan apps in India",
+  "data": "data/lending-apps.json",
+  "appsData": "data/lending-apps.json",
+  "parquet": "data/lending.parquet",
+  "preset": "config/presets/lending.json",
+  "source": "scraper",
+  "appCount": 50,
+  "reviewCount": 100000,
+  "failures": 0,
+  "newestReviewDate": "2026-12-12T12:36:06Z",
+  "summary": {
+   "appCount": 50,
+   "reviewCount": 100000,
+   "totalRatings": 74216462,
+   "weightedScore": 4.509,
+   "dist": {
+    "1": 20804,
+    "2": 1619,
+    "3": 2286,
+    "4": 5977,
+    "5": 69314
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 3195
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 1967
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 553
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 481
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 243
+    }
+   ],
+   "newest": "2026-12-12T12:36:06Z",
+   "oldest": "2024-02-18T06:56:49Z"
+  }
+ },
+ {
+  "id": "investment",
+  "title": "Investment Voice",
+  "subtitle": "What investors say about mutual-fund, stock and digital-gold apps",
+  "data": "data/investment-apps.json",
+  "appsData": "data/investment-apps.json",
+  "parquet": "data/investment.parquet",
+  "preset": "config/presets/investment.json",
+  "source": "scraper",
+  "appCount": 50,
+  "reviewCount": 95645,
+  "failures": 0,
+  "newestReviewDate": "2026-12-12T12:36:40Z",
+  "summary": {
+   "appCount": 50,
+   "reviewCount": 95645,
+   "totalRatings": 12764347,
+   "weightedScore": 4.499,
+   "dist": {
+    "1": 18927,
+    "2": 3443,
+    "3": 4264,
+    "4": 8902,
+    "5": 60109
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 2580
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 1775
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 1270
     },
     {
      "label": "Uninstalled",
-     "count": 3
+     "count": 374
+    },
+    {
+     "label": "Money stuck",
+     "count": 278
     }
    ],
-   "newest": "2026-11-21T00:00:00Z",
-   "oldest": "2017-12-31T00:00:00Z"
+   "newest": "2026-12-12T12:36:40Z",
+   "oldest": "2020-12-28T08:02:40Z"
+  }
+ },
+ {
+  "id": "insurance",
+  "title": "Insurance Voice",
+  "subtitle": "What policyholders say about insurance apps in India",
+  "data": "data/insurance-apps.json",
+  "appsData": "data/insurance-apps.json",
+  "parquet": "data/insurance.parquet",
+  "preset": "config/presets/insurance.json",
+  "source": "scraper",
+  "appCount": 50,
+  "reviewCount": 48438,
+  "failures": 0,
+  "newestReviewDate": "2026-12-12T12:37:30Z",
+  "summary": {
+   "appCount": 50,
+   "reviewCount": 48438,
+   "totalRatings": 10862972,
+   "weightedScore": 4.507,
+   "dist": {
+    "1": 11705,
+    "2": 1055,
+    "3": 1380,
+    "4": 3732,
+    "5": 30566
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 2119
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 1333
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 606
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 200
+    },
+    {
+     "label": "Money stuck",
+     "count": 100
+    }
+   ],
+   "newest": "2026-12-12T12:37:30Z",
+   "oldest": "2015-12-07T05:26:03Z"
   }
  }
 ]

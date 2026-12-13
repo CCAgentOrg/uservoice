@@ -13,13 +13,16 @@ and roadmap.
 > in `src/`. Shipped demos:
 >
 > - **CashlessConsumer instance** (`config/instance.json`, deployed on
->   GitHub Pages) — one site, multiple dashboards with an in-page selector:
+>   GitHub Pages) — one site, multiple discrete fintech lists (top 50 apps
+>   per theme by installs, from the banking-apps-india inventory):
 >   - **eRupee Voice** (`config/presets/erupee.json`) — 24 CBDC apps in
->     India (retail / merchant / loan), data via gplayapi.
->   - **AePS Voice** (`config/presets/aeps.json`) — the 6 bank-issued
->     BHIM Aadhaar (AePS) merchant apps, data via gplayapi.
-> - **AgriStack Farmers' Voice** (`config/presets/agristack.json`) — the
->   original 26-app sample this engine was split out of (single-preset demo).
+>     India (retail / merchant / loan).
+>   - **AePS Voice** (`config/presets/aeps.json`) — BHIM Aadhaar (AePS)
+>     apps (bank merchant + agent apps), top 48 by installs.
+>   - **UPI Voice** (`config/presets/upi.json`), **Lending Voice**
+>     (`config/presets/lending.json`), **Investment Voice**
+>     (`config/presets/investment.json`), **Insurance Voice**
+>     (`config/presets/insurance.json`) — top 50 per theme.
 >
 > Or skip the manual steps: the dashboard's **Demo instances** panel has a
 > 1-click **Copy prompt** button per demo — paste it into your agent and it

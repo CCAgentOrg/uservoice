@@ -1,7 +1,6 @@
 {
-  "_comment": "UserVoice demo preset: eRupee Voice (CashlessConsumer advocacy dashboard over CBDC apps in India). Activate by copying this file to config/apps.json. category = retail | merchant | loan.",
-  "source": "gplayapi",
-  "baseUrl": "https://gplayapi.cashlessconsumer.in",
+  "_comment": "UserVoice demo preset: eRupee Voice (CashlessConsumer advocacy dashboard over CBDC apps in India). Activate by copying this file to config/apps.json. category = retail | merchant | loan. Source=scraper so --all-reviews paginates past the deployed gplayapi 500/app ceiling.",
+  "source": "scraper",
   "apps": [
     {
       "appId": "org.npci.erupeeSBI",

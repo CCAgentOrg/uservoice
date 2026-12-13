@@ -9,11 +9,12 @@
 > app set + a copyable agent prompt (`config/demo-prompts.json`) + a title
 > supplied by env (`VITE_APP_TITLE`). No demo name (app set, sector, sponsor)
 > may appear in `src/` code. Current demos:
-> - **eRupee Voice** — CashlessConsumer advocacy dashboard exposing real
->   feedback for CBDC (e₹) apps in India (`config/presets/erupee.json`,
->   24 apps: retail / merchant / loan; data via gplayapi).
-> - **AgriStack Farmers' Voice** — the original sample preset this engine was
->   split out of (`config/presets/agristack.json`, 26 apps; data via scraper).
+> - **CashlessConsumer instance** — discrete Indian-fintech lists, top 50
+>   apps per theme by installs (banking-apps-india inventory):
+>   eRupee Voice (24 CBDC apps), AePS Voice (BHIM Aadhaar), UPI Voice,
+>   Lending Voice, Investment Voice, Insurance Voice. (AgriStack, the
+>   original sample sector, is not a CashlessConsumer category and is not
+>   shipped in this org's instance.)
 >
 > This engine was split out of `agristack-farmers-voice` (2026-12-13) so the
 > dashboard is reusable for **any** Google Play app(s), a sector suite, or a
@@ -102,9 +103,9 @@ the exported data (G7 demos, Roadmap), not by a backend inside this repo.
   it does not collect them.
 
 ### G6. Honest demo data & provenance
-- Ships with real demo presets (AgriStack sample; eRupee Voice) so it runs
-  out of the box and proves the engine. The active preset is whichever is
-  copied to `config/apps.json`; swapping demos is one copy + one fetch.
+- Ships with real demo presets (the CashlessConsumer fintech lists) so it
+  runs out of the box and proves the engine. Swapping demos is one preset
+  copy (single mode) or one instance entry (multi-dashboard) + one fetch.
 - Demo data is labelled as such everywhere it appears (README, config
   comments) and is fully replaceable by G4.
 - Advocacy-facing instances (e.g. eRupee Voice) must not mislead: review text
@@ -161,10 +162,12 @@ Done for a demo instance (e.g. eRupee Voice) when **all** of these hold:
 ## Roadmap
 
 - **Now (v1):** split done, generic UI, fetcher script with swappable
-  scraper/gplayapi backends and `--all-reviews` pagination, AgriStack +
-  eRupee Voice + AePS Voice presets, multi-dashboard instances
-  (CashlessConsumer: eRupee + AePS lists in one deployment), 1-click demo
-  prompts on the dashboard, HyperFrames video generation from `apps.json`
+  scraper/gplayapi backends and `--all-reviews` pagination (past the
+  deployed gplayapi 500/app ceiling via scraper continuation, capped per
+  list), Parquet per-list reviews with on-demand client loading,
+  multi-dashboard instances (CashlessConsumer: eRupee, AePS, UPI, Lending,
+  Investment, Insurance lists in one deployment), 1-click demo prompts on
+  the dashboard, HyperFrames video generation per list
   (`scripts/make_video.py` + `skills/uservoice-video/`).
 - **Next:** scheduled data refresh (GitHub Actions cron committing
   `public/apps.json`); review filters in the UI (rating, date, language,

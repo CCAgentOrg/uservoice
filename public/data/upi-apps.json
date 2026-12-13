@@ -1,0 +1,2244 @@
+[
+ {
+  "appId": "com.phonepe.app",
+  "name": "PhonePe UPI, Personal Loan App",
+  "state": null,
+  "category": "fintech",
+  "installs": "1,000,000,000+",
+  "minInstalls": 1000000000,
+  "maxInstalls": null,
+  "score": 4.4265323,
+  "ratingsCount": 14434830,
+  "developerEmail": "support@phonepe.com",
+  "icon": "https://play-lh.googleusercontent.com/ARGoCZk-5QCKPpyTsGhn1WahhPbVMa95T1U7clwnI8gjtW-YNY96rAANqFkuENbU35IbYF2Gjg2UjZXA495x0A",
+  "url": "https://play.google.com/store/apps/details?id=com.phonepe.app&hl=en&gl=in",
+  "updated": "2026-12-07T10:56:19Z",
+  "version": "26.11.13.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "http://www.phonepe.com/en/policy.html",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.346,
+   "dist": {
+    "1": 219,
+    "2": 34,
+    "3": 62,
+    "4": 206,
+    "5": 1479
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 23
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 15
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 14
+    }
+   ],
+   "newest": "2026-12-12T12:33:18Z",
+   "oldest": "2026-12-06T01:31:28Z"
+  }
+ },
+ {
+  "appId": "com.google.android.apps.nbu.paisa.user",
+  "name": "Google Pay: Secure UPI payment",
+  "state": null,
+  "category": "fintech",
+  "installs": "1,000,000,000+",
+  "minInstalls": 1000000000,
+  "maxInstalls": null,
+  "score": 4.626194,
+  "ratingsCount": 13290148,
+  "developerEmail": "apps-help@google.com",
+  "icon": "https://play-lh.googleusercontent.com/Wbik2RoUSGgWEg8ybAhFaMJO2fE7x9gqCXfwbmW0YPjh6TKcjKzecth8GaYkbUBYtLZXhyfVMpqkIuJgTM8p",
+  "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.paisa.user&hl=en&gl=in",
+  "updated": "2026-12-07T14:30:20Z",
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "http://www.google.com/policies/privacy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.445,
+   "dist": {
+    "1": 150,
+    "2": 40,
+    "3": 87,
+    "4": 216,
+    "5": 1507
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 11
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 10
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 9
+    }
+   ],
+   "newest": "2026-12-12T12:34:08Z",
+   "oldest": "2026-12-10T15:19:54Z"
+  }
+ },
+ {
+  "appId": "net.one97.paytm",
+  "name": "Paytm: Secure UPI Payments",
+  "state": null,
+  "category": "fintech",
+  "installs": "500,000,000+",
+  "minInstalls": 500000000,
+  "maxInstalls": null,
+  "score": 4.707584,
+  "ratingsCount": 24812517,
+  "developerEmail": "app.feedback@paytm.com",
+  "icon": "https://play-lh.googleusercontent.com/WDGsMRuVENnZPEpV4DEaXw12qtMY3em85xpmZqcXzeh0iT_eXFtAU9VUj-Z7xNQQd5DMqrkKSs9D0qbI1rlt",
+  "url": "https://play.google.com/store/apps/details?id=net.one97.paytm&hl=en&gl=in",
+  "updated": "2026-11-22T07:19:46Z",
+  "version": "10.86.13",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://paytm.com/company/terms-and-conditions?company=one97&tab=privacy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.644,
+   "dist": {
+    "1": 134,
+    "2": 15,
+    "3": 24,
+    "4": 82,
+    "5": 1745
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 14
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 11
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 7
+    }
+   ],
+   "newest": "2026-12-12T12:33:39Z",
+   "oldest": "2026-12-07T17:20:15Z"
+  }
+ },
+ {
+  "appId": "com.whizdm.moneyview.loans",
+  "name": "Moneyview: UPI, Personal Loans",
+  "state": null,
+  "category": "fintech",
+  "installs": "100,000,000+",
+  "minInstalls": 100000000,
+  "maxInstalls": null,
+  "score": 4.7784886,
+  "ratingsCount": 4394456,
+  "developerEmail": "care@moneyview.in",
+  "icon": "https://play-lh.googleusercontent.com/ZrvmGQIVuFwS986HmHTCZPWpPY8DUQv0W0MMNg81MG45ja1l9EotFGRTUGUzxa9SEkYM1ggKwc4-4jEMDMYABg",
+  "url": "https://play.google.com/store/apps/details?id=com.whizdm.moneyview.loans&hl=en&gl=in",
+  "updated": "2026-12-11T15:55:11Z",
+  "version": "KOI-7711.750",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://moneyview.in/privacy-policy-loans",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.465,
+   "dist": {
+    "1": 191,
+    "2": 24,
+    "3": 33,
+    "4": 168,
+    "5": 1584
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 26
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 17
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 8
+    }
+   ],
+   "newest": "2026-12-12T12:33:20Z",
+   "oldest": "2026-12-06T21:25:37Z"
+  }
+ },
+ {
+  "appId": "org.altruist.BajajExperia",
+  "name": "Bajaj Finance: EMI, Loan & UPI",
+  "state": null,
+  "category": "fintech",
+  "installs": "100,000,000+",
+  "minInstalls": 100000000,
+  "maxInstalls": null,
+  "score": 4.7249527,
+  "ratingsCount": 7863868,
+  "developerEmail": "mobility@bajajfinserv.in",
+  "icon": "https://play-lh.googleusercontent.com/yfo76ZSCEwPH1C_h8-EzFLgrdoKPRN8O3ooRKB05H1Sm5e5WRF3b022dLL0bxfh_ZjfIQdAvE3mU0H2zfmsg9Ys",
+  "url": "https://play.google.com/store/apps/details?id=org.altruist.BajajExperia&hl=en&gl=in",
+  "updated": "2026-12-09T04:07:37Z",
+  "version": "P.26.1.6",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.bajajfinserv.in/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.555,
+   "dist": {
+    "1": 161,
+    "2": 20,
+    "3": 40,
+    "4": 106,
+    "5": 1673
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 24
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 17
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 9
+    }
+   ],
+   "newest": "2026-12-12T12:32:48Z",
+   "oldest": "2026-12-05T04:30:24Z"
+  }
+ },
+ {
+  "appId": "com.kreditbee.android",
+  "name": "KreditBee: Personal Loans, UPI",
+  "state": null,
+  "category": "fintech",
+  "installs": "100,000,000+",
+  "minInstalls": 100000000,
+  "maxInstalls": null,
+  "score": 4.604513,
+  "ratingsCount": 1929333,
+  "developerEmail": "help@kreditbee.in",
+  "icon": "https://play-lh.googleusercontent.com/yTQEiD4niS2Ls-cuA8CsU8ijX8KY-Sn1hyfCtbxt57qt1xLMZMZO6t6l-jHyQyhKnJGy0Z1teMQxc2Q54z2y_s0",
+  "url": "https://play.google.com/store/apps/details?id=com.kreditbee.android&hl=en&gl=in",
+  "updated": "2026-12-10T14:48:06Z",
+  "version": "2.3.8",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.kreditbee.in/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.633,
+   "dist": {
+    "1": 164,
+    "2": 10,
+    "3": 12,
+    "4": 24,
+    "5": 1790
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 28
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 10
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 6
+    }
+   ],
+   "newest": "2026-12-12T12:31:32Z",
+   "oldest": "2026-12-04T07:09:56Z"
+  }
+ },
+ {
+  "appId": "com.naviapp",
+  "name": "Navi: UPI, Payments, Insurance",
+  "state": null,
+  "category": "fintech",
+  "installs": "100,000,000+",
+  "minInstalls": 100000000,
+  "maxInstalls": null,
+  "score": 4.5256553,
+  "ratingsCount": 7711893,
+  "developerEmail": "help@navi.com",
+  "icon": "https://play-lh.googleusercontent.com/BOdOvn_BkJFkMewwZ9ONF5eMHkUjQdXMUHJDG1ID46jN8pvjVUehEGX4uHxEcT_JiiREQO7SETDWtR0AX7eEMg",
+  "url": "https://play.google.com/store/apps/details?id=com.naviapp&hl=en&gl=in",
+  "updated": "2026-12-11T05:59:52Z",
+  "version": "7.31.5",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://navi.com/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.574,
+   "dist": {
+    "1": 108,
+    "2": 31,
+    "3": 66,
+    "4": 194,
+    "5": 1601
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 2
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 1
+    },
+    {
+     "label": "Uninstalled",
+     "count": 1
+    }
+   ],
+   "newest": "2026-12-12T12:34:22Z",
+   "oldest": "2026-12-10T09:28:28Z"
+  }
+ },
+ {
+  "appId": "in.org.npci.upiapp",
+  "name": "BHIM Bharat's Own Payments App",
+  "state": null,
+  "category": "fintech",
+  "installs": "100,000,000+",
+  "minInstalls": 100000000,
+  "maxInstalls": null,
+  "score": 4.4251842,
+  "ratingsCount": 1931425,
+  "developerEmail": "bhim.support@npci.org.in",
+  "icon": "https://play-lh.googleusercontent.com/rPJLwugORRZudZYpG6HrP2ejHgdinQzqkKgdPvsoCM5jc_7d507xaYCVUWELWOTu2OEEdwtZNJ7ySq5Mpj2S7DQ",
+  "url": "https://play.google.com/store/apps/details?id=in.org.npci.upiapp&hl=en&gl=in",
+  "updated": "2026-12-11T17:11:13Z",
+  "version": "4.0.33",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.bhimupi.org.in/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.847,
+   "dist": {
+    "1": 854,
+    "2": 137,
+    "3": 162,
+    "4": 155,
+    "5": 692
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 156
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 112
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 68
+    }
+   ],
+   "newest": "2026-12-12T11:43:38Z",
+   "oldest": "2026-10-28T13:01:07Z"
+  }
+ },
+ {
+  "appId": "com.mobikwik_new",
+  "name": "MobiKwik: Loans, UPI & Wallet",
+  "state": null,
+  "category": "fintech",
+  "installs": "100,000,000+",
+  "minInstalls": 100000000,
+  "maxInstalls": null,
+  "score": 4.4179926,
+  "ratingsCount": 3630392,
+  "developerEmail": "feedback@mobikwik.com",
+  "icon": "https://play-lh.googleusercontent.com/Uvs56Ws0HOjsm7iOkl7nWaPHutFkZBwr6JoMu4bGCSGyQUyGD8FwzPF-LdrkTZC9M2vVDIF9ocznlv2y334Z",
+  "url": "https://play.google.com/store/apps/details?id=com.mobikwik_new&hl=en&gl=in",
+  "updated": "2026-12-01T20:50:17Z",
+  "version": "23.78.1",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.mobikwik.com/privacypolicy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.896,
+   "dist": {
+    "1": 447,
+    "2": 33,
+    "3": 85,
+    "4": 151,
+    "5": 1284
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 60
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 29
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 15
+    }
+   ],
+   "newest": "2026-12-12T12:33:04Z",
+   "oldest": "2026-11-23T18:27:55Z"
+  }
+ },
+ {
+  "appId": "com.phonepe.app.business",
+  "name": "PhonePe Business UPI, Loan App",
+  "state": null,
+  "category": "fintech",
+  "installs": "100,000,000+",
+  "minInstalls": 100000000,
+  "maxInstalls": null,
+  "score": 3.9607267,
+  "ratingsCount": 491098,
+  "developerEmail": "merchant-desk@phonepe.com",
+  "icon": "https://play-lh.googleusercontent.com/oHYfGapMDGZ5VPxzMTegkFXfA7re_a-4Gqm8DETZuiKhiumj8CxzPguMV5gbom_-sm_P6M1feGh58wY4EWsDT-Y",
+  "url": "https://play.google.com/store/apps/details?id=com.phonepe.app.business&hl=en&gl=in",
+  "updated": "2026-11-30T10:07:51Z",
+  "version": "26.10.28.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.phonepe.com/en/policy.html",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.451,
+   "dist": {
+    "1": 1170,
+    "2": 71,
+    "3": 60,
+    "4": 84,
+    "5": 615
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 239
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 209
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 23
+    }
+   ],
+   "newest": "2026-12-11T09:34:24Z",
+   "oldest": "2026-05-31T08:52:45Z"
+  }
+ },
+ {
+  "appId": "com.axis.mobile",
+  "name": "Axis Mobile: Pay, Invest & UPI",
+  "state": null,
+  "category": "bank",
+  "installs": "50,000,000+",
+  "minInstalls": 50000000,
+  "maxInstalls": null,
+  "score": 4.795252,
+  "ratingsCount": 3579007,
+  "developerEmail": "internet.banking@axisbank.com",
+  "icon": "https://play-lh.googleusercontent.com/OQSiBrgEsPz11-K5CFO2p4QzDOhKGkUgzso5NCMKlvlgux6Pvt_sFd3OBoIdhMnEXb6IErxGS6DQtz_nS35nVp4",
+  "url": "https://play.google.com/store/apps/details?id=com.axis.mobile&hl=en&gl=in",
+  "updated": "2026-12-01T13:57:01Z",
+  "version": "11.61",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.axisbank.com/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.174,
+   "dist": {
+    "1": 348,
+    "2": 46,
+    "3": 27,
+    "4": 68,
+    "5": 1511
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 58
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 35
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 28
+    }
+   ],
+   "newest": "2026-12-12T12:23:08Z",
+   "oldest": "2026-11-16T07:20:50Z"
+  }
+ },
+ {
+  "appId": "com.dreamplug.androidapp",
+  "name": "CRED: Credit Cards, Bills, UPI",
+  "state": null,
+  "category": "fintech",
+  "installs": "50,000,000+",
+  "minInstalls": 50000000,
+  "maxInstalls": null,
+  "score": 4.753256,
+  "ratingsCount": 3008506,
+  "developerEmail": "feedback@cred.club",
+  "icon": "https://play-lh.googleusercontent.com/PJvM1900ufKia-hc7l7eaU0quGrOm_sx1x_szS_-lA7kRm9sb7gr1cgI8uQMH7tq3n-vnx0SkIUZa19fwz2G",
+  "url": "https://play.google.com/store/apps/details?id=com.dreamplug.androidapp&hl=en&gl=in",
+  "updated": "2026-12-09T15:40:32Z",
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.cred.club/privacy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.468,
+   "dist": {
+    "1": 644,
+    "2": 61,
+    "3": 69,
+    "4": 167,
+    "5": 1059
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 137
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 121
+    },
+    {
+     "label": "Uninstalled",
+     "count": 30
+    }
+   ],
+   "newest": "2026-12-12T12:13:04Z",
+   "oldest": "2026-09-26T13:33:27Z"
+  }
+ },
+ {
+  "appId": "com.balancehero.truebalance",
+  "name": "True Balance - Loan App & UPI",
+  "state": null,
+  "category": "fintech",
+  "installs": "50,000,000+",
+  "minInstalls": 50000000,
+  "maxInstalls": null,
+  "score": 4.6529255,
+  "ratingsCount": 2889569,
+  "developerEmail": "cs@balancehero.com",
+  "icon": "https://play-lh.googleusercontent.com/8yEh8oF4g8UefFVLRxqiX1Z8yzOedT7u1dGys-N34xfUUfygvq7hjhvdqqI5wgldm3nGrUAIm4zfYzd22S5EZRY",
+  "url": "https://play.google.com/store/apps/details?id=com.balancehero.truebalance&hl=en&gl=in",
+  "updated": "2026-12-09T08:56:17Z",
+  "version": "7.37.00",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.truebalance.io/terms-and-conditions/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.487,
+   "dist": {
+    "1": 157,
+    "2": 28,
+    "3": 73,
+    "4": 168,
+    "5": 1574
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 16
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 7
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 3
+    }
+   ],
+   "newest": "2026-12-12T12:27:41Z",
+   "oldest": "2026-12-03T13:54:14Z"
+  }
+ },
+ {
+  "appId": "money.super.payments",
+  "name": "super.money - UPI by Flipkart",
+  "state": null,
+  "category": "fintech",
+  "installs": "50,000,000+",
+  "minInstalls": 50000000,
+  "maxInstalls": null,
+  "score": 4.5090637,
+  "ratingsCount": 2839209,
+  "developerEmail": "help@super.money",
+  "icon": "https://play-lh.googleusercontent.com/v5gYO_GPtymX0TPiRz-oxfytGcxcay58MUrzNcAlVjCwnJashBpfmefmjYOUSMMXgkr6r3-ZzSsD-e-wtcgvJ3I",
+  "url": "https://play.google.com/store/apps/details?id=money.super.payments&hl=en&gl=in",
+  "updated": "2026-12-05T10:15:22Z",
+  "version": "4.1.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://super.money/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.444,
+   "dist": {
+    "1": 158,
+    "2": 31,
+    "3": 84,
+    "4": 220,
+    "5": 1507
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 17
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 11
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 10
+    }
+   ],
+   "newest": "2026-12-12T12:33:55Z",
+   "oldest": "2026-12-04T17:36:37Z"
+  }
+ },
+ {
+  "appId": "com.fampay.in",
+  "name": "FamApp by Trio: UPI & Card",
+  "state": null,
+  "category": "fintech",
+  "installs": "50,000,000+",
+  "minInstalls": 50000000,
+  "maxInstalls": null,
+  "score": 4.5238094,
+  "ratingsCount": 3522081,
+  "developerEmail": "support@triotech.co.in",
+  "icon": "https://play-lh.googleusercontent.com/yHTP3WYAPWUydt6zFfhpEUmKWBVJ5PLF7QHlwYy95WclJZwVm2TPKekK1OruO-T5IeuvnMcF6x-MU7F8iR8hkw",
+  "url": "https://play.google.com/store/apps/details?id=com.fampay.in&hl=en&gl=in",
+  "updated": "2026-12-08T13:28:43Z",
+  "version": "26.9.5",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://famapp.in/tt/privacy.html",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.395,
+   "dist": {
+    "1": 190,
+    "2": 39,
+    "3": 77,
+    "4": 179,
+    "5": 1515
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 19
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 17
+    },
+    {
+     "label": "Money stuck",
+     "count": 10
+    }
+   ],
+   "newest": "2026-12-12T12:33:57Z",
+   "oldest": "2026-12-07T17:33:27Z"
+  }
+ },
+ {
+  "appId": "com.freecharge.android",
+  "name": "Freecharge UPI & Bill Payments",
+  "state": null,
+  "category": "bank",
+  "installs": "50,000,000+",
+  "minInstalls": 50000000,
+  "maxInstalls": null,
+  "score": 4.2573533,
+  "ratingsCount": 1442219,
+  "developerEmail": "android-engg@freechargebiz.com",
+  "icon": "https://play-lh.googleusercontent.com/e5Y4ftiOjuk-WWQiDfof8HEk3UvqmqYUuKpJqszr6vEgyIg0H4Z-r47GV6fTSC339hgzPuz9Waa0Ir5Lxuqa_A",
+  "url": "https://play.google.com/store/apps/details?id=com.freecharge.android&hl=en&gl=in",
+  "updated": "2026-12-08T11:31:04Z",
+  "version": "22.7.2",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.freechargebiz.in/termsandconditions",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.252,
+   "dist": {
+    "1": 765,
+    "2": 58,
+    "3": 67,
+    "4": 127,
+    "5": 983
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 72
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 64
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 36
+    }
+   ],
+   "newest": "2026-12-12T10:22:04Z",
+   "oldest": "2026-03-20T11:01:21Z"
+  }
+ },
+ {
+  "appId": "com.google.android.apps.nbu.paisa.merchant",
+  "name": "Google Pay for Business",
+  "state": null,
+  "category": "fintech",
+  "installs": "50,000,000+",
+  "minInstalls": 50000000,
+  "maxInstalls": null,
+  "score": 4.238355,
+  "ratingsCount": 295348,
+  "developerEmail": "apps-help@google.com",
+  "icon": "https://play-lh.googleusercontent.com/nfuHUdx-wetaVKSznlU-sJ3meplbasMi9nsbjrNDFdpNYEaixxv5s3Ya7xREGEncfEYYAm-gQBxKEXqkdhjY",
+  "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.nbu.paisa.merchant&hl=en&gl=in",
+  "updated": "2026-12-08T05:45:26Z",
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "http://www.google.com/policies/privacy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.594,
+   "dist": {
+    "1": 582,
+    "2": 54,
+    "3": 78,
+    "4": 166,
+    "5": 1120
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 121
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 76
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 15
+    }
+   ],
+   "newest": "2026-12-12T09:31:12Z",
+   "oldest": "2026-04-02T16:47:20Z"
+  }
+ },
+ {
+  "appId": "com.tatadigital.tcp",
+  "name": "Tata Neu: UPI, Cards, Rewards",
+  "state": null,
+  "category": "fintech",
+  "installs": "50,000,000+",
+  "minInstalls": 50000000,
+  "maxInstalls": null,
+  "score": 4.1065264,
+  "ratingsCount": 333721,
+  "developerEmail": "customercare@tataneu.com",
+  "icon": "https://play-lh.googleusercontent.com/kTa8k1W70pv5O5IUt5PyjUa7GNp3B30mlBqDAwmhEDYbM3N0n1zDGF27EbNdXq2gt22VYX0SmtRp-SttEU_s3Q",
+  "url": "https://play.google.com/store/apps/details?id=com.tatadigital.tcp&hl=en&gl=in",
+  "updated": "2026-12-11T04:17:50Z",
+  "version": "7.5.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.tatadigital.com/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.558,
+   "dist": {
+    "1": 1064,
+    "2": 119,
+    "3": 85,
+    "4": 100,
+    "5": 632
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 224
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 177
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 154
+    }
+   ],
+   "newest": "2026-12-12T11:35:25Z",
+   "oldest": "2026-04-17T08:58:05Z"
+  }
+ },
+ {
+  "appId": "com.indiaBulls",
+  "name": "Dhani: UPI, Cards & Bills",
+  "state": null,
+  "category": "fintech",
+  "installs": "50,000,000+",
+  "minInstalls": 50000000,
+  "maxInstalls": null,
+  "score": 3.276235,
+  "ratingsCount": 2022583,
+  "developerEmail": "support@dhani.com",
+  "icon": "https://play-lh.googleusercontent.com/qZkFgOq_zzJ4d1K7scXD-xVXKjbbgFfruK1HHzHGU78Wxakesj9VJFaaaCay6bBcmdJ8X7PPoAJt5PjgUqio",
+  "url": "https://play.google.com/store/apps/details?id=com.indiaBulls&hl=en&gl=in",
+  "updated": "2026-07-31T12:46:36Z",
+  "version": "2026.07.31",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.dhani.com/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 1.738,
+   "dist": {
+    "1": 1570,
+    "2": 44,
+    "3": 39,
+    "4": 35,
+    "5": 312
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 196
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 124
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 26
+    }
+   ],
+   "newest": "2026-12-12T07:53:42Z",
+   "oldest": "2024-07-31T08:32:03Z"
+  }
+ },
+ {
+  "appId": "indwin.c3.shareapp",
+  "name": "slice: UPI credit card & bank",
+  "state": null,
+  "category": "bank",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.593297,
+  "ratingsCount": 965182,
+  "developerEmail": "help@sliceit.com",
+  "icon": "https://play-lh.googleusercontent.com/WfVXB0bKHlMXCdaed1pcALPt8spjVgMs13EEvlus6ZJHH4xeiUaqHiHYopc5jZXqy8DLdjU0TU3S7loqisQjVw",
+  "url": "https://play.google.com/store/apps/details?id=indwin.c3.shareapp&hl=en&gl=in",
+  "updated": "2026-12-11T15:03:05Z",
+  "version": "19.14.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.sliceit.com/privacy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.321,
+   "dist": {
+    "1": 247,
+    "2": 35,
+    "3": 57,
+    "4": 152,
+    "5": 1509
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 25
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 23
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 10
+    }
+   ],
+   "newest": "2026-12-12T12:30:07Z",
+   "oldest": "2026-11-27T17:49:13Z"
+  }
+ },
+ {
+  "appId": "com.popclub.android",
+  "name": "POP: Pay, Earn, & Shop Smarter",
+  "state": null,
+  "category": "fintech",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.5258155,
+  "ratingsCount": 275454,
+  "developerEmail": "hello@popclub.co",
+  "icon": "https://play-lh.googleusercontent.com/WGx17E-mADc03Tcx0hoBxgTMWceb3zNtFjzguh8mbdPa7MtL3V2-f10zbG0U7kL9THf4c7f-d774U4ZPzvNNeQ",
+  "url": "https://play.google.com/store/apps/details?id=com.popclub.android&hl=en&gl=in",
+  "updated": "2026-12-12T17:15:56Z",
+  "version": "3.0.30",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://popclub.co/privacy-policy?ref=app&v=2",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.76,
+   "dist": {
+    "1": 493,
+    "2": 53,
+    "3": 93,
+    "4": 164,
+    "5": 1197
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 88
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 86
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 20
+    }
+   ],
+   "newest": "2026-12-12T12:27:34Z",
+   "oldest": "2026-09-27T05:52:10Z"
+  }
+ },
+ {
+  "appId": "com.hdfcbank.payzapp",
+  "name": "PayZapp UPI Wallet, Pixel Card",
+  "state": null,
+  "category": "bank",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.535259,
+  "ratingsCount": 1359360,
+  "developerEmail": "hdfc.plutus@hdfcbank.com",
+  "icon": "https://play-lh.googleusercontent.com/qWEBpiz-BWq2_KecSbw9kX9tg53Whpc9wLRbVf63EU3L16uZFstxGdUVj6goibO-08-3dU32HzK2Qz9Mf4o8ig",
+  "url": "https://play.google.com/store/apps/details?id=com.hdfcbank.payzapp&hl=en&gl=in",
+  "updated": "2026-12-04T05:08:53Z",
+  "version": "2.63.13",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.hdfcbank.com/personal/useful-links/privacy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.776,
+   "dist": {
+    "1": 459,
+    "2": 79,
+    "3": 99,
+    "4": 176,
+    "5": 1187
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 88
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 71
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 36
+    }
+   ],
+   "newest": "2026-12-12T11:26:54Z",
+   "oldest": "2026-11-12T06:03:15Z"
+  }
+ },
+ {
+  "appId": "cards.uni.app.credit",
+  "name": "Uni: GoldX & UPI Credit Card",
+  "state": null,
+  "category": "fintech",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.4681187,
+  "ratingsCount": 194710,
+  "developerEmail": "care@uni.club",
+  "icon": "https://play-lh.googleusercontent.com/T-KqTLyZBLWZR_xkrLF608dLCfSB_sJd6eNLKfdQoDN1nWX3JlyAQl3mCBryuyfKyX8lPhMJtfPt149zj61SkA",
+  "url": "https://play.google.com/store/apps/details?id=cards.uni.app.credit&hl=en&gl=in",
+  "updated": "2026-12-08T09:43:54Z",
+  "version": "2.30.4",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.uni.cards/privacy-policy-main/?tab=privacyPolicy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.967,
+   "dist": {
+    "1": 466,
+    "2": 34,
+    "3": 27,
+    "4": 46,
+    "5": 1427
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 72
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 62
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 28
+    }
+   ],
+   "newest": "2026-12-12T09:54:47Z",
+   "oldest": "2026-08-12T12:12:08Z"
+  }
+ },
+ {
+  "appId": "in.hanafintech",
+  "name": "PayRupik Instant Personal Loan",
+  "state": null,
+  "category": "fintech",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.5014954,
+  "ratingsCount": 2921759,
+  "developerEmail": "service@payrupikloan.in",
+  "icon": "https://play-lh.googleusercontent.com/3x3YDgscVLaiazupNTHX4dVLWWPK4UirZo0NoDYWX7EZna3jRIQm07YilgLvjhrZlYmd1NYpS6ZjGVBTNdLy",
+  "url": "https://play.google.com/store/apps/details?id=in.hanafintech&hl=en&gl=in",
+  "updated": "2026-10-22T12:48:02Z",
+  "version": "3.0.6",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://app-api.payrupikloan.in/wap/agreement?name=Privacy_Policy&system=Agreements",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.215,
+   "dist": {
+    "1": 244,
+    "2": 56,
+    "3": 103,
+    "4": 220,
+    "5": 1377
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 29
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 8
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 3
+    }
+   ],
+   "newest": "2026-12-12T12:31:35Z",
+   "oldest": "2026-11-30T15:21:36Z"
+  }
+ },
+ {
+  "appId": "com.postpe.app",
+  "name": "BharatPe UPI Payment, Loan App",
+  "state": null,
+  "category": "fintech",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.628125,
+  "ratingsCount": 290261,
+  "developerEmail": "playstore@bharatpe.com",
+  "icon": "https://play-lh.googleusercontent.com/ka_wU0H6udlxGYhqU9GT3fKEXdqhAyyTe1k5Kqi1vAP2iND-xar0HL-Fudce63-CFABrTjW6EE-LdnePBoJ5",
+  "url": "https://play.google.com/store/apps/details?id=com.postpe.app&hl=en&gl=in",
+  "updated": "2026-12-05T14:18:06Z",
+  "version": "7.6.4",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://postpe.app/privacy.html?v=1",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.093,
+   "dist": {
+    "1": 368,
+    "2": 19,
+    "3": 39,
+    "4": 207,
+    "5": 1367
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 31
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 28
+    },
+    {
+     "label": "Uninstalled",
+     "count": 11
+    }
+   ],
+   "newest": "2026-12-12T12:30:33Z",
+   "oldest": "2026-10-23T11:10:43Z"
+  }
+ },
+ {
+  "appId": "com.creditcard.onecard",
+  "name": "OneCard: Credit Card & UPI",
+  "state": null,
+  "category": "fintech",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.352587,
+  "ratingsCount": 622213,
+  "developerEmail": "support@fplabs.tech",
+  "icon": "https://play-lh.googleusercontent.com/uM8TqrUNuyG7VYh79qZxR23yG7taXVYdtcx3ectRH0HH5EW2cQ99NxhDjiGblTQ_iMY0yeH5aRCP_Ti7BkBE",
+  "url": "https://play.google.com/store/apps/details?id=com.creditcard.onecard&hl=en&gl=in",
+  "updated": "2026-12-09T06:07:07Z",
+  "version": "5.30",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://getonecard.app/legal/privacy/",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.259,
+   "dist": {
+    "1": 1239,
+    "2": 97,
+    "3": 74,
+    "4": 88,
+    "5": 502
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 279
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 251
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 203
+    }
+   ],
+   "newest": "2026-12-12T12:11:40Z",
+   "oldest": "2026-06-01T10:51:58Z"
+  }
+ },
+ {
+  "appId": "com.shriram.one",
+  "name": "Shriram One: FD, UPI, Loans",
+  "state": null,
+  "category": "fintech",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.29734,
+  "ratingsCount": 188676,
+  "developerEmail": "appsupport@shriramfinance.in",
+  "icon": "https://play-lh.googleusercontent.com/mCH4I1xq7Dqq9AOzI457AWgrWXQQ0rKUBBB4dvXnhWRvun-RPBKBCKc1eovIUqK9MUP5DdyApCPW6eglffcDjec",
+  "url": "https://play.google.com/store/apps/details?id=com.shriram.one&hl=en&gl=in",
+  "updated": "2026-12-07T12:13:09Z",
+  "version": "1.24.29",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://cdn.shriramfinance.in/Privacy_Policy_for_Shriram_One.html",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.352,
+   "dist": {
+    "1": 744,
+    "2": 49,
+    "3": 45,
+    "4": 83,
+    "5": 1079
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 84
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 52
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 44
+    }
+   ],
+   "newest": "2026-12-12T09:15:19Z",
+   "oldest": "2026-04-17T07:53:37Z"
+  }
+ },
+ {
+  "appId": "money.jupiter",
+  "name": "Jupiter: Cards, UPI, Banking",
+  "state": null,
+  "category": "fintech",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.305199,
+  "ratingsCount": 616616,
+  "developerEmail": "support@jupiter.money",
+  "icon": "https://play-lh.googleusercontent.com/hoFj8VTUn0aM2SBW9nmje6E0wX7B-hAj4uvbl2CqJnDMrXoKkrkemgxPLOOycFfmOL0cXziJpa-Ae-T5pS1QE-o",
+  "url": "https://play.google.com/store/apps/details?id=money.jupiter&hl=en&gl=in",
+  "updated": "2026-12-11T18:23:08Z",
+  "version": "3.3.9",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://jupiter.money/privacy-policy-detail/",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.772,
+   "dist": {
+    "1": 1007,
+    "2": 66,
+    "3": 61,
+    "4": 109,
+    "5": 757
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 240
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 199
+    },
+    {
+     "label": "Money stuck",
+     "count": 44
+    }
+   ],
+   "newest": "2026-12-12T07:42:36Z",
+   "oldest": "2026-05-13T10:22:38Z"
+  }
+ },
+ {
+  "appId": "in.gokiwi.kiwitpap",
+  "name": "Kiwi - Rupay UPI Credit Card",
+  "state": null,
+  "category": "fintech",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.5951915,
+  "ratingsCount": 106180,
+  "developerEmail": "arpit.johri@gokiwi.in",
+  "icon": "https://play-lh.googleusercontent.com/Kfy6YJA0m5Oqo63MWzOHCi5E2rYdHmN2AK6KqlKPqv7OKrXYsM2rCWNiSecuQZxsXKBZK3BwKCKFDj2wvkxj5Q",
+  "url": "https://play.google.com/store/apps/details?id=in.gokiwi.kiwitpap&hl=en&gl=in",
+  "updated": "2026-12-13T04:15:18Z",
+  "version": "5.0.3",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://gokiwi.in/privacy-policy_v1/",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.893,
+   "dist": {
+    "1": 39,
+    "2": 6,
+    "3": 9,
+    "4": 22,
+    "5": 1924
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 7
+    },
+    {
+     "label": "Money stuck",
+     "count": 2
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 2
+    }
+   ],
+   "newest": "2026-12-12T12:32:05Z",
+   "oldest": "2026-12-07T09:04:57Z"
+  }
+ },
+ {
+  "appId": "com.alertbox.app",
+  "name": "AlertBox - UPI SoundBox Alerts",
+  "state": null,
+  "category": "fintech",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.3681087,
+  "ratingsCount": 69945,
+  "developerEmail": "support@noxtech.co.in",
+  "icon": "https://play-lh.googleusercontent.com/PHMJfrGJuL_2c12LWeSmS8v-JpGKySkqh6mj-UbOTNNFW0hfwoqIEGNyFdQo7i8pLfF4z0caqDdrDRYE9Y7B",
+  "url": "https://play.google.com/store/apps/details?id=com.alertbox.app&hl=en&gl=in",
+  "updated": "2026-12-12T13:10:25Z",
+  "version": "1.22",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://alertboxapp.in/privacy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.335,
+   "dist": {
+    "1": 265,
+    "2": 28,
+    "3": 36,
+    "4": 113,
+    "5": 1558
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 3
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 1
+    },
+    {
+     "label": "Uninstalled",
+     "count": 1
+    }
+   ],
+   "newest": "2026-12-12T10:53:49Z",
+   "oldest": "2026-09-18T08:28:15Z"
+  }
+ },
+ {
+  "appId": "com.moneytap.bnpl.app",
+  "name": "Freo - Loan, Credit, Gold, FD",
+  "state": null,
+  "category": "fintech",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.076447,
+  "ratingsCount": 143317,
+  "developerEmail": "hello@freo.money",
+  "icon": "https://play-lh.googleusercontent.com/fgbFJXBfkl93274oiGOuZumiZ4mUVG5eowpt6UbFa1ASpURD1bGToHZ6sT3N2E152ZiecXYPAn9o9C7H9N79RA",
+  "url": "https://play.google.com/store/apps/details?id=com.moneytap.bnpl.app&hl=en&gl=in",
+  "updated": "2026-12-07T04:04:54Z",
+  "version": "3.7.1",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://freopay.com/privacy-policy/",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.829,
+   "dist": {
+    "1": 982,
+    "2": 61,
+    "3": 62,
+    "4": 108,
+    "5": 787
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 183
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 148
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 76
+    }
+   ],
+   "newest": "2026-12-12T11:09:26Z",
+   "oldest": "2026-04-11T11:35:33Z"
+  }
+ },
+ {
+  "appId": "com.novio.customer",
+  "name": "novio: UPI Credit Card for All",
+  "state": null,
+  "category": "fintech",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.7047386,
+  "ratingsCount": 7980,
+  "developerEmail": "support@novio.in",
+  "icon": "https://play-lh.googleusercontent.com/OKeehw2MuBNTSYxbzhyeJp_mideVqaKmeQ_riGtuAT8i5l9UM1ziJbuf6JTmBGf4xiCAlWZnYdkVH2hz_44PsA",
+  "url": "https://play.google.com/store/apps/details?id=com.novio.customer&hl=en&gl=in",
+  "updated": "2026-12-08T17:36:53Z",
+  "version": "2.0.8",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.credilio.in/privacy-policy/",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.329,
+   "dist": {
+    "1": 316,
+    "2": 15,
+    "3": 9,
+    "4": 15,
+    "5": 1645
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 65
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 62
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 11
+    }
+   ],
+   "newest": "2026-12-12T10:08:07Z",
+   "oldest": "2026-09-01T14:37:44Z"
+  }
+ },
+ {
+  "appId": "com.kiranaapps.app",
+  "name": "Alert Soundbox UPI Pay Alert",
+  "state": null,
+  "category": "fintech",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.5072885,
+  "ratingsCount": 10092,
+  "developerEmail": "support@kiranaapps.com",
+  "icon": "https://play-lh.googleusercontent.com/SaOSvFUb5_fbf4OrJKI7pb1oKwmpb7Ccs86ET0--NFy7mqOkzcx3L2NKjJw7ORfCRfCv9fO1GpcTLvTXw_1-ig",
+  "url": "https://play.google.com/store/apps/details?id=com.kiranaapps.app&hl=en&gl=in",
+  "updated": "2026-10-26T20:58:21Z",
+  "version": "2.7.2",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://kiranaapps.com/alert-soundbox/privacy-policy",
+  "summary": {
+   "reviewCount": 376,
+   "avgScore": 3.947,
+   "dist": {
+    "1": 86,
+    "2": 7,
+    "3": 8,
+    "4": 15,
+    "5": 260
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 4
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 3
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 1
+    }
+   ],
+   "newest": "2026-12-11T18:06:32Z",
+   "oldest": "2026-02-12T12:11:32Z"
+  }
+ },
+ {
+  "appId": "com.eroute.omnicard",
+  "name": "OmniCard: UPI, Card & Rewards",
+  "state": null,
+  "category": "fintech",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.5112534,
+  "ratingsCount": 38998,
+  "developerEmail": "care@omnicard.in",
+  "icon": "https://play-lh.googleusercontent.com/tkqoz01dI-8KMdIIgEqdRVQfYzkNPm4H1sjY1sEY0SMEdlMi8wqxUW6tGiQmUYID7mmYWuAyvj4x9JbuDFX5hNM",
+  "url": "https://play.google.com/store/apps/details?id=com.eroute.omnicard&hl=en&gl=in",
+  "updated": "2026-12-03T07:39:45Z",
+  "version": "0.9.4",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://omnicard.in/privacypolicy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.087,
+   "dist": {
+    "1": 380,
+    "2": 26,
+    "3": 54,
+    "4": 121,
+    "5": 1419
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 59
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 51
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 19
+    }
+   ],
+   "newest": "2026-12-12T11:22:08Z",
+   "oldest": "2025-11-02T08:45:49Z"
+  }
+ },
+ {
+  "appId": "com.kreditpe.android.app",
+  "name": "Kredit.Pe: Credit Cards & UPI",
+  "state": null,
+  "category": "fintech",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.4483123,
+  "ratingsCount": 9325,
+  "developerEmail": "hello@kredit.pe",
+  "icon": "https://play-lh.googleusercontent.com/eI0_KhZYmInHD4Dp09Ux22XtAX0Y-VJImn87nBNimrb3kZDKoZCaWA-McyBfbgKZge4hby5ljon9yd7Cp04ELh0",
+  "url": "https://play.google.com/store/apps/details?id=com.kreditpe.android.app&hl=en&gl=in",
+  "updated": "2026-12-10T12:32:52Z",
+  "version": "2.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.kredit.pe/policy/privacy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.492,
+   "dist": {
+    "1": 188,
+    "2": 11,
+    "3": 33,
+    "4": 166,
+    "5": 1602
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 27
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 24
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 9
+    }
+   ],
+   "newest": "2026-12-12T12:12:26Z",
+   "oldest": "2026-03-04T05:56:09Z"
+  }
+ },
+ {
+  "appId": "com.herofincorp.diyjourneys",
+  "name": "Hero Digital Lending & UPI App",
+  "state": null,
+  "category": "fintech",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.276453,
+  "ratingsCount": 12723,
+  "developerEmail": "customer.care@HeroFinCorp.com",
+  "icon": "https://play-lh.googleusercontent.com/YG6Xv0K4Nc-up5yVEXmSC_VbsZfY4G0wARLZH2_Oh852oED7KEbLpf07Ool3yRgmk5ZYczWpdTH_ngXz-HAH",
+  "url": "https://play.google.com/store/apps/details?id=com.herofincorp.diyjourneys&hl=en&gl=in",
+  "updated": "2026-12-08T09:56:24Z",
+  "version": "2.0.279",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://loans.apps.herofincorp.com/en/upi_privacy_policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.415,
+   "dist": {
+    "1": 254,
+    "2": 16,
+    "3": 22,
+    "4": 61,
+    "5": 1647
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 36
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 25
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 4
+    }
+   ],
+   "newest": "2026-12-12T08:24:46Z",
+   "oldest": "2026-09-02T10:37:53Z"
+  }
+ },
+ {
+  "appId": "com.trackmyphones.upipaymentannouncer",
+  "name": "UPI Payment Announcer SoundBox",
+  "state": null,
+  "category": "fintech",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.3879323,
+  "ratingsCount": 76044,
+  "developerEmail": "shrinidhi@trackmyphones.com",
+  "icon": "https://play-lh.googleusercontent.com/lomX2zY-mCx505KxCMJjoCvHUM6JG31nMueLHod7laQJDTy2J83mS1SaB0dqBJ1-jmQqNQulwdvW76oz8TO0vTA",
+  "url": "https://play.google.com/store/apps/details?id=com.trackmyphones.upipaymentannouncer&hl=en&gl=in",
+  "updated": "2026-12-11T16:58:57Z",
+  "version": "3.19",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://trackmyphones-account.blogspot.com/2025/07/privacy-policy-for-upi-payment.html",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.349,
+   "dist": {
+    "1": 183,
+    "2": 61,
+    "3": 94,
+    "4": 198,
+    "5": 1464
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 7
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 2
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 1
+    }
+   ],
+   "newest": "2026-12-12T10:36:53Z",
+   "oldest": "2026-04-17T08:47:48Z"
+  }
+ },
+ {
+  "appId": "com.canarabhim.upiapp.mobility",
+  "name": "Canara ai1Pe UPI - Payment App",
+  "state": null,
+  "category": "bank",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.4159403,
+  "ratingsCount": 7726,
+  "developerEmail": "ai1pe@canarabank.com",
+  "icon": "https://play-lh.googleusercontent.com/IUT7eSKnjqCcq9nifPQFWCErEMIyiPN27Ejjb06IztfaQZmi_EnuITdof1Ypam4c4jKalNRYmj31BEcbhnGH",
+  "url": "https://play.google.com/store/apps/details?id=com.canarabhim.upiapp.mobility&hl=en&gl=in",
+  "updated": "2026-11-27T14:05:57Z",
+  "version": "1.0.13",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.canarabank.bank.in/privacy-policy-for-canara-ai1pe-app",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.901,
+   "dist": {
+    "1": 431,
+    "2": 54,
+    "3": 79,
+    "4": 155,
+    "5": 1281
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 46
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 37
+    },
+    {
+     "label": "Uninstalled",
+     "count": 15
+    }
+   ],
+   "newest": "2026-12-12T08:32:12Z",
+   "oldest": "2026-01-20T05:34:59Z"
+  }
+ },
+ {
+  "appId": "xyz.multipl.multipl",
+  "name": "Multipl: Liquid Funds. UPI.",
+  "state": null,
+  "category": "fintech",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.14652,
+  "ratingsCount": 5461,
+  "developerEmail": "support@multipl.xyz",
+  "icon": "https://play-lh.googleusercontent.com/qSNiH9n1jRQzC4mocL03cjRQTq3TKeoSExknDBYyFtWsUj63dnaMzM5ZXVjZk_jI0cOk2ofL0f64vCF7PgauhkU",
+  "url": "https://play.google.com/store/apps/details?id=xyz.multipl.multipl&hl=en&gl=in",
+  "updated": "2026-12-04T13:41:41Z",
+  "version": "1.16.250",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://multipl.in/privacy",
+  "summary": {
+   "reviewCount": 1539,
+   "avgScore": 3.686,
+   "dist": {
+    "1": 434,
+    "2": 28,
+    "3": 53,
+    "4": 96,
+    "5": 928
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 79
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 56
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 22
+    }
+   ],
+   "newest": "2026-12-12T10:39:02Z",
+   "oldest": "2021-01-05T13:10:51Z"
+  }
+ },
+ {
+  "appId": "com.salaryse.android",
+  "name": "SalarySe: UPI, Credit, Rewards",
+  "state": null,
+  "category": "fintech",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.535714,
+  "ratingsCount": 5856,
+  "developerEmail": "contact@salaryse.com",
+  "icon": "https://play-lh.googleusercontent.com/xp-AdQQ2Bzm-kUX7lcJZuppukoLBn0OxzR7ZqXoFRorfrL9xaffheeIVfwfkLogJg7KSq_sUgG0PER8MIqXu",
+  "url": "https://play.google.com/store/apps/details?id=com.salaryse.android&hl=en&gl=in",
+  "updated": "2026-12-05T14:41:46Z",
+  "version": "2.4.90",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://salaryse.com/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.076,
+   "dist": {
+    "1": 429,
+    "2": 19,
+    "3": 18,
+    "4": 39,
+    "5": 1495
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 76
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 76
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 42
+    }
+   ],
+   "newest": "2026-12-12T12:34:49Z",
+   "oldest": "2026-08-24T14:44:12Z"
+  }
+ },
+ {
+  "appId": "com.usfb.roarbank",
+  "name": "Roar: Credit Card & UPI",
+  "state": null,
+  "category": "bank",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 3.9344106,
+  "ratingsCount": 10442,
+  "developerEmail": "roar@unitybank.co.in",
+  "icon": "https://play-lh.googleusercontent.com/s1IXwENGzJc1E91jq9oB3vIT17FsuLptS7_vZ-A6IZQo2698mWWDS0zDh-XEjA4HVRuA-iTOz-pho71BI2B9",
+  "url": "https://play.google.com/store/apps/details?id=com.usfb.roarbank&hl=en&gl=in",
+  "updated": "2026-12-11T15:13:12Z",
+  "version": "1.128.27",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://theroarbank.in/en/offer",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.901,
+   "dist": {
+    "1": 983,
+    "2": 39,
+    "3": 31,
+    "4": 87,
+    "5": 860
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 142
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 85
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 17
+    }
+   ],
+   "newest": "2026-12-12T09:51:45Z",
+   "oldest": "2026-04-08T04:04:33Z"
+  }
+ },
+ {
+  "appId": "com.lcode.smartz",
+  "name": "BHIM KBL UPI",
+  "state": null,
+  "category": "bank",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 3.9800613,
+  "ratingsCount": 7855,
+  "developerEmail": "karnatakabank.mobileapp@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/jSJHfYswgse7Wps46gBqtZZ-9Tv6zNXjGUXGuaGUH5n9PQkfLp9a2bpNlgaL74m95yJL1nrUsgilMqEOJBTa",
+  "url": "https://play.google.com/store/apps/details?id=com.lcode.smartz&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://karnatakabank.com/privacy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.051,
+   "dist": {
+    "1": 814,
+    "2": 90,
+    "3": 96,
+    "4": 179,
+    "5": 821
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 240
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 54
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 36
+    }
+   ],
+   "newest": "2026-11-30T09:31:54Z",
+   "oldest": "2017-02-01T14:39:31Z"
+  }
+ },
+ {
+  "appId": "com.euronet.iobupi",
+  "name": "BHIM IOB UPI",
+  "state": null,
+  "category": "bank",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 3.6792157,
+  "ratingsCount": 12737,
+  "developerEmail": "upihelp@iob.in",
+  "icon": "https://play-lh.googleusercontent.com/MOBWWb3zIhLRTFBN7fg_n1JUYSaauE62L7g-4IW8P0KuQ-pmx4SDgFBKDIYhF-JXa7I3ayKINdeSK_0RXj4L7w",
+  "url": "https://play.google.com/store/apps/details?id=com.euronet.iobupi&hl=en&gl=in",
+  "updated": "2026-03-05T09:36:11Z",
+  "version": "2.21",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.iob.bank.in/Privacy-Policy-for-BHIM-IOB-UPI",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.648,
+   "dist": {
+    "1": 508,
+    "2": 77,
+    "3": 106,
+    "4": 229,
+    "5": 1080
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 106
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 41
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 14
+    }
+   ],
+   "newest": "2026-12-07T12:23:04Z",
+   "oldest": "2024-10-19T04:53:45Z"
+  }
+ },
+ {
+  "appId": "com.lcode.ucoupi",
+  "name": "BHIM UCO UPI",
+  "state": null,
+  "category": "bank",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 3.6438596,
+  "ratingsCount": 6480,
+  "developerEmail": "uco.custcare@ucobank.co.in",
+  "icon": "https://play-lh.googleusercontent.com/w9GqZBSGgtpNoUSKPrkRnRW1PLGd1HsX2i-oTnAOn8N4PksCum-muDtzdTadl2tvKqYobSavHGrQYEdSZRy09w",
+  "url": "https://play.google.com/store/apps/details?id=com.lcode.ucoupi&hl=en&gl=in",
+  "updated": "2026-11-30T14:18:28Z",
+  "version": "1.6.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.uco.bank.in/privacy-policy-for-bhim-uco-upi",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.268,
+   "dist": {
+    "1": 715,
+    "2": 91,
+    "3": 92,
+    "4": 148,
+    "5": 954
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 132
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 35
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 30
+    }
+   ],
+   "newest": "2026-11-16T15:11:49Z",
+   "oldest": "2016-08-29T16:43:06Z"
+  }
+ },
+ {
+  "appId": "com.yesbank.yespaynext",
+  "name": "YES PAY Next: UPI, CBDC, Bills",
+  "state": null,
+  "category": "bank",
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "maxInstalls": null,
+  "score": 4.233377,
+  "ratingsCount": 7609,
+  "developerEmail": "yestouch@yesbank.in",
+  "icon": "https://play-lh.googleusercontent.com/iRJq4dqKT7O1O2hKEj6tHdXX89CR6TYNvtS5qZ_m53HY_HGY9FKHCH01Jxl3gb5e0hhoHTxgEkf4t_4Qvu34sps",
+  "url": "https://play.google.com/store/apps/details?id=com.yesbank.yespaynext&hl=en&gl=in",
+  "updated": "2026-11-05T06:24:32Z",
+  "version": "2.0.2",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.yes.bank.in/privacy-policy",
+  "summary": {
+   "reviewCount": 1451,
+   "avgScore": 3.981,
+   "dist": {
+    "1": 292,
+    "2": 39,
+    "3": 49,
+    "4": 96,
+    "5": 975
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 36
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 24
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 20
+    }
+   ],
+   "newest": "2026-12-12T10:38:44Z",
+   "oldest": "2023-10-28T13:52:51Z"
+  }
+ },
+ {
+  "appId": "omnicash.rio.app",
+  "name": "zagg.money: UPI & Credit Cards",
+  "state": null,
+  "category": "fintech",
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "maxInstalls": null,
+  "score": 4.3914657,
+  "ratingsCount": 5315,
+  "developerEmail": "support@zagg.money",
+  "icon": "https://play-lh.googleusercontent.com/ROTfylrkKcF5Abnr_mj7I0o19SG4Ji491_w8D7Zrh1oJ6tv2QHzIhV9C1RCo_d9wXUf0ldd99GRZoBBwz3qnqLo",
+  "url": "https://play.google.com/store/apps/details?id=omnicash.rio.app&hl=en&gl=in",
+  "updated": "2026-12-04T11:44:58Z",
+  "version": "4.5.7",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.rio.money/privacy-policy",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.149,
+   "dist": {
+    "1": 367,
+    "2": 19,
+    "3": 31,
+    "4": 115,
+    "5": 1468
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 59
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 31
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 24
+    }
+   ],
+   "newest": "2026-12-12T12:25:37Z",
+   "oldest": "2025-09-05T14:34:04Z"
+  }
+ },
+ {
+  "appId": "com.canarabank.voucher",
+  "name": "Canara eRUPI Acquirer",
+  "state": null,
+  "category": "bank",
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "maxInstalls": null,
+  "score": 3.8703704,
+  "ratingsCount": 1080,
+  "developerEmail": "canarambanking@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/wT2yRiXeDUZ_qv4r2fetXiYvY6fp6gAcDAJ9Dq_X3AN6vkllqAcI5aU6_YettnnFWo34Wsu523kcQL4xm-1f3PA",
+  "url": "https://play.google.com/store/apps/details?id=com.canarabank.voucher&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://canarabank.bank.in/pages/privacy-policy-for-canara-erupi-acquirer-&-canara-voucher-app",
+  "summary": {
+   "reviewCount": 151,
+   "avgScore": 3.616,
+   "dist": {
+    "1": 44,
+    "2": 4,
+    "3": 3,
+    "4": 15,
+    "5": 85
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 6
+    }
+   ],
+   "newest": "2026-11-13T14:45:10Z",
+   "oldest": "2021-11-28T14:54:24Z"
+  }
+ },
+ {
+  "appId": "in.jodo.collect.collect",
+  "name": "Collect - UPI Autopay & eNACH",
+  "state": null,
+  "category": "fintech",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": null,
+  "score": 4.981685,
+  "ratingsCount": 2438,
+  "developerEmail": "appsupport@jodopay.com",
+  "icon": "https://play-lh.googleusercontent.com/YfkmhXzrc1zRLFYcXfmoJLeSTMJ2hglwQlkiw3QmJOvRMhUCWPQ0jxNzfmWb7jyhp9L7uxsFTIoFzkfujN8l",
+  "url": "https://play.google.com/store/apps/details?id=in.jodo.collect.collect&hl=en&gl=in",
+  "updated": "2026-10-01T12:04:14Z",
+  "version": "1.0.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://collect.jodo.in/privacy-policy/",
+  "summary": {
+   "reviewCount": 1714,
+   "avgScore": 4.771,
+   "dist": {
+    "1": 69,
+    "2": 10,
+    "3": 25,
+    "4": 36,
+    "5": 1574
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 9
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 3
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 2
+    }
+   ],
+   "newest": "2026-12-12T11:40:07Z",
+   "oldest": "2025-08-19T12:08:16Z"
+  }
+ },
+ {
+  "appId": "com.sib.mpos",
+  "name": "SIB UPI-POS",
+  "state": null,
+  "category": "bank",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": null,
+  "score": 3.7227724,
+  "ratingsCount": 312,
+  "developerEmail": "storesupport@sib.bank.in",
+  "icon": "https://play-lh.googleusercontent.com/Z97iMBgjTlWrknof7oujoNV6sMqvoq1NBv0RERmbbR93pj8AvdsZofRyyOTCDTvxPwQC2TxtLlftLJ_UGJiQKg",
+  "url": "https://play.google.com/store/apps/details?id=com.sib.mpos&hl=en&gl=in",
+  "updated": "2026-09-10T06:54:00Z",
+  "version": "2.1.5",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.southindianbank.bank.in/privacy-policy/mobile-banking-privacy-policy",
+  "summary": {
+   "reviewCount": 103,
+   "avgScore": 3.243,
+   "dist": {
+    "1": 39,
+    "2": 3,
+    "3": 6,
+    "4": 4,
+    "5": 51
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 4
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 1
+    },
+    {
+     "label": "Uninstalled",
+     "count": 1
+    }
+   ],
+   "newest": "2026-10-20T15:29:28Z",
+   "oldest": "2017-03-17T14:13:08Z"
+  }
+ },
+ {
+  "appId": "com.livquik.app",
+  "name": "QuikWallet - UPI & Payments",
+  "state": null,
+  "category": "fintech",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": null,
+  "score": 3.8076923,
+  "ratingsCount": 1043,
+  "developerEmail": "support@livquik.com",
+  "icon": "https://play-lh.googleusercontent.com/HWgHNUrm_tveBP_xvU4lb8jFM0go1vO3Wm_ch8ZYSSjLPJMxbL2srh6udcB_fi6Uv2skXujUtcoFJ9Wa0AIBdA",
+  "url": "https://play.google.com/store/apps/details?id=com.livquik.app&hl=en&gl=in",
+  "updated": "2026-10-30T10:29:27Z",
+  "version": "v2.4.2",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://livquik.com/ppi/privacy-policy/",
+  "summary": {
+   "reviewCount": 534,
+   "avgScore": 2.174,
+   "dist": {
+    "1": 359,
+    "2": 13,
+    "3": 9,
+    "4": 16,
+    "5": 137
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 63
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 53
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 16
+    }
+   ],
+   "newest": "2026-12-09T12:47:43Z",
+   "oldest": "2023-06-09T10:43:34Z"
+  }
+ }
+]
