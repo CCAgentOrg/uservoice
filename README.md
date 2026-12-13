@@ -122,11 +122,15 @@ film per list: `make_video.py --data public/data/<listId>.parquet`.
 
 Published instance data is **Parquet + small JSON**, not monolithic JSON:
 the apps dashboard downloads only `<list>-apps.json` (KBs; summaries are
-precomputed by the fetcher) and never the reviews. Review pages
-(list + Watch) lazily download `<list>.parquet` once (snappy, dictionary
-encoded; e.g. eRupee 8,055 reviews: 591 KB vs 2.7 MB JSON) and decode it
-client-side with HyParquet + WASM snappy codecs (`hyparquet-compressors`),
-split into lazy chunks so landing/apps pages never pay for the reader.
+precomputed by the fetcher) and never the reviews. Reviews are stored as
+**one Parquet file per app** (`<list>/<appId>.parquet`, snappy + dictionary
+encoded) and load **on demand**: the reviews list starts with the first
+app's file and fetches further apps' files via “load more”, app filtering,
+or search; Watch streams app files in the background while rotating.
+Decoding is client-side HyParquet + WASM snappy codecs
+(`hyparquet-compressors`), in lazy chunks so landing/apps pages never pay
+for the reader. (Per-app files rather than byte-range reads of one big
+Parquet: static gzip hosting corrupts range offsets.)
 Measured cold (headless Chromium, local preview): eRupee dashboard
 transfer dropped 3,126 KB → 143 KB (also fixed: a double data download on
 manifest load, and full-size app icons — now resized to 96px and lazy).
