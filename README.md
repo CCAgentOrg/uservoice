@@ -161,6 +161,19 @@ npx hyperframes preview    # edit in Studio / the HyperFrames desktop app
 npx hyperframes render --quality draft -o renders/erupee-voice.mp4
 ```
 
+Default film is silent (lobby/TV screens are usually muted). For a music
+bed, generate one with the HyperFrames media engine (local Lyria/MusicGen
+works without sign-in) and pass it in — it is loop-extended to full length
+with crossfades, loudness-normalised, and faded in/out:
+
+```sh
+# --music takes any generated bed (wav/mp3); the committed extended bed
+# re-renders the shipped film as-is:
+python3 scripts/make_video.py --title "eRupee Voice" \
+  --music video-projects/erupee-voice/assets/bgm/music-bed.mp3 \
+  --out video-projects/erupee-voice --render
+```
+
 Agent workflow + editorial rules (verbatim-quote selection, reading-time
 holds, deliberate silence for muted lobby screens): see
 [`skills/uservoice-video/SKILL.md`](./skills/uservoice-video/SKILL.md).

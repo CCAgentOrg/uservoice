@@ -41,6 +41,7 @@ h2 { font-size: 62px; font-weight: 750; line-height: 1.12; max-width: 1500px; }
   </head>
   <body>
     <div id="root" data-composition-id="main" data-width="1920" data-height="1080" data-fps="30" data-duration="107.8">
+<audio id="music-bed" src="assets/bgm/music-bed.mp3" data-start="0" data-duration="107.8" data-track-index="10"></audio>
 
       <section id="scene-intro" class="clip" data-start="0.0" data-duration="6" data-track-index="1" data-layout-allow-overflow="true">
         <div class="bg bg-glow"></div>
@@ -269,6 +270,8 @@ h2 { font-size: 62px; font-weight: 750; line-height: 1.12; max-width: 1500px; }
       tl.from("#outro-title", {y: 46, opacity: 0, duration: 0.8, ease: "power3.out"}, 102.14999999999999);
       tl.from("#outro-sub", {opacity: 0, duration: 0.6, ease: "power2.out"}, 102.6);
       tl.from("#outro-url", {y: 26, opacity: 0, duration: 0.65, ease: "power3.out"}, 102.89999999999999);
+      tl.fromTo("#music-bed", {volume: 0}, {volume: 0.9, duration: 2.5, ease: "power2.out"}, 0);
+      tl.to("#music-bed", {volume: 0, duration: 4, ease: "power2.in"}, 103.8);
       window.__timelines["main"] = tl;
     </script>
   </body>

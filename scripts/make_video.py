@@ -20,6 +20,11 @@ Usage:
         --out video-projects/erupee-voice
     cd video-projects/erupee-voice && npx hyperframes preview
 
+    # with a music bed (any short audio file is loop-extended to full
+    # length with crossfades, loudness-normalised, and faded in/out):
+    python3 scripts/make_video.py --title "eRupee Voice" \\
+        --music path/to/music-bed.wav --render
+
     # or generate + render in one go:
     python3 scripts/make_video.py --title "eRupee Voice" --render
 
@@ -175,13 +180,58 @@ def theme_counts(reviews):
     return sorted((t for t in out if t[1] > 0), key=lambda t: -t[1])[:6]
 
 
+def extend_music(src, dest, total, crossfade=2.0):
+    """Loop-extend a music file to exactly `total` seconds (crossfades
+    between repeats, loudness-normalised) and write it as mp3 at `dest`.
+    Returns the project-relative path for the composition."""
+    src = Path(src)
+    probe = subprocess.run(
+        ["ffprobe", "-v", "error", "-show_entries", "format=duration",
+         "-show_entries", "stream=channels", "-of", "json", str(src)],
+        capture_output=True, text=True)
+    if probe.returncode != 0:
+        raise RuntimeError(f"ffprobe failed for music file {src}: {probe.stderr.strip()}")
+    probed = json.loads(probe.stdout)
+    src_dur = float(probed["format"]["duration"])
+    channels = int(probed["streams"][0].get("channels", 2)) if probed.get("streams") else 2
+    xf = crossfade if src_dur > crossfade + 4 else max(0.5, src_dur / 4)
+    if src_dur >= total:
+        n = 1
+    else:
+        n = math.ceil((total - xf) / (src_dur - xf))
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    loud = "loudnorm=I=-16:TP=-1.5:LRA=11"
+    if n == 1:
+        filt = f"[0:a]atrim=0:{total},asetpts=PTS-STARTPTS,{loud}[a]"
+    else:
+        # acrossfade needs later segments timestamp-offset to their overlap
+        # point (adelay), otherwise each segment collapses onto t=0.
+        chain = [f"[0:a]asplit={n}" + "".join(f"[s{i}]" for i in range(n))]
+        for i in range(1, n):
+            ms = round(i * (src_dur - xf) * 1000)
+            delays = "|".join([str(ms)] * channels)
+            chain.append(f"[s{i}]adelay={delays},asetpts=PTS-STARTPTS[d{i}]")
+        prev = "[s0]"
+        for i in range(1, n):
+            chain.append(f"{prev}[d{i}]acrossfade=d={xf}:c1=tri:c2=tri[x{i}]")
+            prev = f"[x{i}]"
+        chain.append(f"{prev}atrim=0:{total},asetpts=PTS-STARTPTS,{loud}[a]")
+        filt = ";".join(chain)
+    cmd = ["ffmpeg", "-y", "-v", "error", "-i", str(src),
+           "-filter_complex", filt, "-map", "[a]",
+           "-c:a", "libmp3lame", "-b:a", "128k", str(dest)]
+    subprocess.run(cmd, check=True)
+    return "assets/bgm/music-bed.mp3"
+
+
 def stars_html(score):
     on = max(0, min(5, round(score or 0)))
     return (f'<span class="star-on">{"★" * on}</span>'
             f'<span class="star-off">{"★" * (5 - on)}</span>')
 
 
-def build_html(apps, title, subtitle, site_line, quotes, gsap_src):
+def build_html(apps, title, subtitle, site_line, quotes, gsap_src,
+               music_src=None, music_volume=0.9):
     reviews = [r for a in apps for r in (a.get("reviews") or [])]
     total_reviews = len(reviews)
     total_ratings = sum(a.get("ratingsCount") or 0 for a in apps)
@@ -335,6 +385,16 @@ def build_html(apps, title, subtitle, site_line, quotes, gsap_src):
     ]
 
     total = t
+    if music_src:
+        # Music bed: direct child of the composition root (HyperFrames owns
+        # playback); fades are volume tweens on the paused timeline.
+        tweens.append(
+            f'tl.fromTo("#music-bed", {{volume: 0}}, {{volume: {music_volume}, duration: 2.5, ease: "power2.out"}}, 0);')
+        tweens.append(
+            f'tl.to("#music-bed", {{volume: 0, duration: 4, ease: "power2.in"}}, {max(0.0, total - 4):.1f});')
+    # No data-volume: the timeline volume tweens below are the gain automation.
+    audio_el = (f'<audio id="music-bed" src="{music_src}" data-start="0" '
+                f'data-duration="{total}" data-track-index="10"></audio>\n') if music_src else ""
     return f"""<!doctype html>
 <html lang="en">
   <head>
@@ -346,7 +406,7 @@ def build_html(apps, title, subtitle, site_line, quotes, gsap_src):
   </head>
   <body>
     <div id="root" data-composition-id="main" data-width="1920" data-height="1080" data-fps="30" data-duration="{total}">
-{''.join(body for _, _, body in scenes)}
+{audio_el}{''.join(body for _, _, body in scenes)}
     </div>
     <script>
       window.__timelines = window.__timelines || {{}};
@@ -367,6 +427,8 @@ def main(argv=None):
     p.add_argument("--site-line", default="Reviews as posted on Google Play")
     p.add_argument("--out", default=str(ROOT / "video-projects/uservoice"))
     p.add_argument("--quotes", type=int, default=6)
+    p.add_argument("--music", help="music file to lay under the film (loop-extended to full length via ffmpeg)")
+    p.add_argument("--music-volume", type=float, default=0.9, help="music bed volume 0-1 (default: 0.9, no narration)" )
     p.add_argument("--render", action="store_true", help="render mp4 after generating (npx hyperframes render)")
     p.add_argument("--quality", default="draft", help="hyperframes render quality (default: draft)")
     args = p.parse_args(argv)
@@ -392,9 +454,21 @@ def main(argv=None):
     except Exception as e:
         print(f"warning: could not vendor GSAP ({e}); using CDN", file=sys.stderr)
 
+    music_src = "assets/bgm/music-bed.mp3" if args.music else None
     html_text, total = build_html(apps, args.title, args.subtitle,
-                                  args.site_line, quotes, gsap_src)
+                                  args.site_line, quotes, gsap_src,
+                                  music_src=music_src,
+                                  music_volume=args.music_volume)
     (out / "index.html").write_text(html_text)
+    if args.music:
+        src = Path(args.music)
+        if not src.is_absolute() and not src.exists():
+            src = ROOT / args.music
+        if not src.exists():
+            print(f"error: music file not found: {args.music}", file=sys.stderr)
+            return 1
+        rel = extend_music(src, out / "assets/bgm/music-bed.mp3", total)
+        print(f"  music: {src} -> {out}/{rel} ({total:.1f}s, volume {args.music_volume})")
 
     reviews = sum(len(a.get("reviews") or []) for a in apps)
     print(f"generated {out}/index.html")

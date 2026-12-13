@@ -58,11 +58,16 @@ counts) → quality-ranked quotes → outro.
   enough to read every row.
 - **Honest counts:** fetched-sample counts are labelled as such; store
   rating totals come from metadata, never from the fetched sample.
-- **Silent by design for ambient screens.** Lobby/TV playback is muted,
-  so the default film has no audio track (the `film_silent` check warning
-  is deliberate here). For a narrated/shared cut, add music/VO as a
-  separate step (HyperFrames media tooling) — don't bake audio into the
-  generator.
+- **Silent by default for ambient screens.** Lobby/TV playback is usually
+  muted, so the default film has no audio track (the `film_silent` check
+  warning is deliberate here). When the user asks for music/audio: make a
+  bed with the HyperFrames media engine
+  (`hyperframes-media` `scripts/audio.mjs --only bgm`, after its auth
+  preflight — HeyGen retrieval signed-in, else local Lyria/MusicGen),
+  wait with `wait-bgm.mjs`, then pass `--music <file>` to regenerate:
+  the generator loop-extends the bed to full length with crossfades,
+  loudness-normalises it, and fades it in/out via timeline volume tweens.
+  Narration/VO is a separate step (media tooling), not baked in here.
 
 ## Verify, preview, render
 
@@ -84,6 +89,9 @@ Expect duration ≈ root `data-duration` (quote holds make it ~1¾ min for
 ## Publishing
 
 Renders and `.hyperframes/` state are gitignored — regenerate, don't
-commit MP4s. Commit the generator/script/skill changes plus the generated
-project (`index.html`, vendored GSAP is fine), then publish the site with
+commit MP4s. The raw generated bed (`assets/bgm/track.wav`, logs) is also
+gitignored; the loop-extended `assets/bgm/music-bed.mp3` is committed so
+the film re-renders identically from a fresh clone (pass it as `--music`).
+Commit the generator/script/skill changes plus the generated project
+(`index.html`, vendored GSAP is fine), then publish the site with
 `scripts/publish.sh` as usual.
