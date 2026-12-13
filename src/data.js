@@ -23,11 +23,60 @@ export function pickDashboard(entries, listId) {
 }
 
 export function appsUrlFor(entry) {
-  return entry?.data ? `${BASE_URL}${entry.data}` : DATA_URL;
+  const rel = entry?.appsData || entry?.data;
+  return rel ? `${BASE_URL}${rel}` : DATA_URL;
 }
 
 export async function fetchApps(entry) {
   const r = await fetch(appsUrlFor(entry));
   if (!r.ok) throw new Error(`HTTP ${r.status} for ${appsUrlFor(entry)}`);
   return r.json();
+}
+
+// Reviews live in Parquet (snappy) per list; apps metadata (with per-app
+// summaries) stays small JSON. The Parquet reader + WASM snappy codec
+// (hyparquet + hyparquet-compressors, whose snappy decoder is a minimal
+// WASM module) load lazily — only review pages pay for them, the apps
+// dashboard never downloads reviews at all. Falls back to plain JSON
+// entries (legacy / no-pyarrow fetches) transparently.
+export async function fetchReviewsData(entry) {
+  const apps = await fetchApps(entry);
+  if (!entry?.parquet) return apps;
+  let rows;
+  try {
+    const [{ parquetReadObjects, asyncBufferFromBlob }, { compressors }] =
+      await Promise.all([import("hyparquet"), import("hyparquet-compressors")]);
+    // Single cached fetch: these pages read every column/row, so HTTP
+    // range slicing (asyncBufferFromUrl) only adds duplicate transfers.
+    const res = await fetch(`${BASE_URL}${entry.parquet}`);
+    if (!res.ok) throw new Error(`HTTP ${res.status} for ${entry.parquet}`);
+    const file = asyncBufferFromBlob(await res.blob());
+    rows = await parquetReadObjects({ file, compressors });
+  } catch (e) {
+    console.error("Parquet reviews load failed, showing apps without reviews:", e);
+    for (const a of apps) a.reviews = [];
+    return apps;
+  }
+  const byId = new Map(apps.map((a) => [a.appId, a]));
+  for (const a of apps) a.reviews = [];
+  for (const r of rows) {
+    const app = byId.get(r.app_id);
+    if (app) {
+      app.reviews.push({
+        id: r.id, userName: r.user_name, date: r.date,
+        // Parquet int64 decodes as BigInt in JS — normalise to Number.
+        score: r.score == null ? r.score : Number(r.score),
+        scoreText: r.score_text, url: r.url, title: r.title, text: r.text,
+      });
+    }
+  }
+  return apps;
+}
+
+// Play Store icons are served full-size (~150 KB PNGs shown at 32px).
+// Google's image CDN resizes via a =w96-h96 suffix — use it.
+export function iconUrl(icon) {
+  if (!icon) return icon;
+  if (/=w\d+-h\d+/.test(icon)) return icon.replace(/=w\d+-h\d+[^/]*$/, "=w96-h96");
+  return icon.includes("play-lh.googleusercontent.com") ? `${icon}=w96-h96` : icon;
 }

@@ -1,0 +1,1019 @@
+[
+ {
+  "appId": "org.npci.erupeeSBI",
+  "name": "eRupee by SBI",
+  "state": null,
+  "category": "retail",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": 6974350,
+  "score": 4.3339543,
+  "ratingsCount": 20618,
+  "developerEmail": "developer.erupee@sbi.co.in",
+  "icon": "https://play-lh.googleusercontent.com/IVC5Yx0vtEdxE1E-Hf9aBP99sF56JQrh7HlYVdaZhDVpfO4MUX-TBPuA95oRlzS5IW5XyaMCkOgFZv8bMc-i",
+  "url": "https://play.google.com/store/apps/details?id=org.npci.erupeeSBI&hl=en&gl=IN",
+  "updated": "2026-11-04T04:26:31Z",
+  "version": "3.9.01",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.onlinesbi.sbi/sbijava/Privacy_Statement.html",
+  "summary": {
+   "reviewCount": 500,
+   "avgScore": 4.328,
+   "dist": {
+    "1": 70,
+    "2": 9,
+    "3": 6,
+    "4": 17,
+    "5": 398
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 16
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 15
+    },
+    {
+     "label": "Money stuck",
+     "count": 14
+    }
+   ],
+   "newest": "2026-12-12T00:00:00Z",
+   "oldest": "2026-10-17T00:00:00Z"
+  }
+ },
+ {
+  "appId": "org.npci.token.hdfc",
+  "name": "HDFC Bank Digital Rupee",
+  "state": null,
+  "category": "retail",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": 1366927,
+  "score": 4.5634675,
+  "ratingsCount": 22443,
+  "developerEmail": "digitalrupee.support@hdfc.bank.in",
+  "icon": "https://play-lh.googleusercontent.com/RAJfxDA0XE2j3Ssa3BEtIQrj4DZAVWdvYOqH1ssDhnDRzzs3nrGGUett36jNyYH6qsDaTkq_nwboIavEMQSRmHE",
+  "url": "https://play.google.com/store/apps/details?id=org.npci.token.hdfc&hl=en&gl=IN",
+  "updated": "2026-09-15T05:26:49Z",
+  "version": "1.0.27-hdfc",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.hdfcbank.com/personal/useful-links/privacy",
+  "summary": {
+   "reviewCount": 500,
+   "avgScore": 3.526,
+   "dist": {
+    "1": 146,
+    "2": 18,
+    "3": 34,
+    "4": 31,
+    "5": 271
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 18
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 16
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 10
+    }
+   ],
+   "newest": "2026-12-12T00:00:00Z",
+   "oldest": "2026-08-17T00:00:00Z"
+  }
+ },
+ {
+  "appId": "org.npci.token.bob",
+  "name": "bob World Digital Rupee",
+  "state": null,
+  "category": "retail",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": 2748207,
+  "score": 3.5654953,
+  "ratingsCount": 6241,
+  "developerEmail": "cbdcr.dppg@bankofbaroda.com",
+  "icon": "https://play-lh.googleusercontent.com/z0DAZA4LgYJkjR_LW3tHFKyLBjqRt9cE0l2BNzhHsvDw-1HNLyQJ9LeUAnpmQ7cuOfzBYsqnh4FJjDg80v0zYg",
+  "url": "https://play.google.com/store/apps/details?id=org.npci.token.bob&hl=en&gl=IN",
+  "updated": "2026-10-29T04:00:31Z",
+  "version": "1.0.35.1",
+  "contentRating": "Rated for 12+",
+  "privacyPolicy": "https://bankofbaroda.bank.in/privacy-policy",
+  "summary": {
+   "reviewCount": 500,
+   "avgScore": 3.136,
+   "dist": {
+    "1": 206,
+    "2": 17,
+    "3": 19,
+    "4": 19,
+    "5": 239
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 25
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 21
+    },
+    {
+     "label": "Money stuck",
+     "count": 19
+    }
+   ],
+   "newest": "2026-12-11T00:00:00Z",
+   "oldest": "2026-04-15T00:00:00Z"
+  }
+ },
+ {
+  "appId": "org.npci.erupeeCANARA",
+  "name": "CANARA DIGITAL RUPEE",
+  "state": null,
+  "category": "retail",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": 2510609,
+  "score": 4.297973,
+  "ratingsCount": 23152,
+  "developerEmail": "cbdcsupport@canarabank.com",
+  "icon": "https://play-lh.googleusercontent.com/tMWVd_scZWqoD8ClvrLsp1bWWK8tfLTBFjPArt1Gjn0WMEu6cMEFuRon4x8B8tAyox5sL9gPuPUBWCJkbXXGQQ",
+  "url": "https://play.google.com/store/apps/details?id=org.npci.erupeeCANARA&hl=en&gl=IN",
+  "updated": "2026-11-07T10:28:25Z",
+  "version": "0.0.59",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.canarabank.bank.in/privacy-and-cookies-policies",
+  "summary": {
+   "reviewCount": 500,
+   "avgScore": 4.098,
+   "dist": {
+    "1": 84,
+    "2": 13,
+    "3": 20,
+    "4": 36,
+    "5": 347
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 20
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 14
+    },
+    {
+     "label": "Money stuck",
+     "count": 4
+    }
+   ],
+   "newest": "2026-12-12T00:00:00Z",
+   "oldest": "2026-09-18T00:00:00Z"
+  }
+ },
+ {
+  "appId": "org.npci.erupeeUBI",
+  "name": "Digital Rupee by UBI",
+  "state": null,
+  "category": "retail",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": 1398971,
+  "score": 4.1282053,
+  "ratingsCount": 5054,
+  "developerEmail": "digital.rupee@unionbankofindia.bank",
+  "icon": "https://play-lh.googleusercontent.com/sYtTzVvYRSum1DjI7UQKlebbsRbz3sqRp6QTXHxZbbDXtIJ2qxOXXZdXxFa0_-ix_0p084V0hQiRJusCynqz",
+  "url": "https://play.google.com/store/apps/details?id=org.npci.erupeeUBI&hl=en&gl=IN",
+  "updated": "2026-10-12T07:04:01Z",
+  "version": "0.0.33",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.unionbankofindia.co.in/en/common/privacypolicy",
+  "summary": {
+   "reviewCount": 500,
+   "avgScore": 3.524,
+   "dist": {
+    "1": 162,
+    "2": 19,
+    "3": 9,
+    "4": 15,
+    "5": 295
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 29
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 12
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 10
+    }
+   ],
+   "newest": "2026-12-12T00:00:00Z",
+   "oldest": "2026-01-12T00:00:00Z"
+  }
+ },
+ {
+  "appId": "com.axisbank.cbdc",
+  "name": "Axis Mobile Digital Rupee",
+  "state": null,
+  "category": "retail",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": 1316322,
+  "score": 3.9926472,
+  "ratingsCount": 4044,
+  "developerEmail": "digitalrupee.support@axisbank.com",
+  "icon": "https://play-lh.googleusercontent.com/8ktgeLitTBxYb6PJsAaJoJqgt-GmknC1TUVMctkML8XLstvrX--ZxqFru5vtj_nzhpQ01gWtOe08C5sim-vPiDM",
+  "url": "https://play.google.com/store/apps/details?id=com.axisbank.cbdc&hl=en&gl=IN",
+  "updated": "2026-10-28T11:40:41Z",
+  "version": "2.0.2",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "http://www.axisbank.com/privacy-policy.aspx",
+  "summary": {
+   "reviewCount": 500,
+   "avgScore": 3.41,
+   "dist": {
+    "1": 166,
+    "2": 22,
+    "3": 18,
+    "4": 29,
+    "5": 265
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 27
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 23
+    },
+    {
+     "label": "Money stuck",
+     "count": 8
+    }
+   ],
+   "newest": "2026-12-09T00:00:00Z",
+   "oldest": "2025-01-06T00:00:00Z"
+  }
+ },
+ {
+  "appId": "com.icici.digitalrupee",
+  "name": "Digital Rupee By ICICI Bank",
+  "state": null,
+  "category": "retail",
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "maxInstalls": 885484,
+  "score": 4.707237,
+  "ratingsCount": 5700,
+  "developerEmail": "imobileapps@icicibank.com",
+  "icon": "https://play-lh.googleusercontent.com/ZmKmkFFIwJ9MnsQA8LtXrJ_-DubIAsq8Bh0eW_4rijG8Tizk_xSgDhv0MpVy0_kG1BG0RMNHWK--GGZ1yNUz0A",
+  "url": "https://play.google.com/store/apps/details?id=com.icici.digitalrupee&hl=en&gl=IN",
+  "updated": "2026-11-30T04:43:49Z",
+  "version": "5.2",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.icicibank.com/privacy.page",
+  "summary": {
+   "reviewCount": 500,
+   "avgScore": 4.454,
+   "dist": {
+    "1": 50,
+    "2": 10,
+    "3": 10,
+    "4": 23,
+    "5": 407
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 11
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 6
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 2
+    }
+   ],
+   "newest": "2026-12-11T00:00:00Z",
+   "oldest": "2026-05-07T00:00:00Z"
+  }
+ },
+ {
+  "appId": "org.npci.erupeeKOTAK",
+  "name": "Digital Rupee by Kotak Bank",
+  "state": null,
+  "category": "retail",
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "maxInstalls": 982945,
+  "score": 2.9277108,
+  "ratingsCount": 4953,
+  "developerEmail": "social.experts@kotak.com",
+  "icon": "https://play-lh.googleusercontent.com/41W5JwtWiNk87pf0tVHuSB1nC3wYDFW84P94ti_vo_3TbqnqucwQfbDkpekg-qYKULq0pWpb2Iw08ZlCUGBIuA",
+  "url": "https://play.google.com/store/apps/details?id=org.npci.erupeeKOTAK&hl=en&gl=IN",
+  "updated": "2026-11-19T16:10:35Z",
+  "version": "1.0.17",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.kotak.com/en/privacy-policy.html",
+  "summary": {
+   "reviewCount": 500,
+   "avgScore": 2.486,
+   "dist": {
+    "1": 281,
+    "2": 29,
+    "3": 15,
+    "4": 16,
+    "5": 159
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 51
+    },
+    {
+     "label": "Uninstalled",
+     "count": 24
+    },
+    {
+     "label": "Money stuck",
+     "count": 23
+    }
+   ],
+   "newest": "2026-12-10T00:00:00Z",
+   "oldest": "2025-12-27T00:00:00Z"
+  }
+ },
+ {
+  "appId": "com.boi.erupee.prod",
+  "name": "Bank of India Digital Rupee",
+  "state": null,
+  "category": "retail",
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "maxInstalls": 963890,
+  "score": 3.7745664,
+  "ratingsCount": 1715,
+  "developerEmail": "support.tph@bankofindia.co.in",
+  "icon": "https://play-lh.googleusercontent.com/vJP0ENI6MquEZuH8LIesqdkS2iIpvb3wkj_Pe9WgbamdVzm0Pkia2BJ-pnMW5zXANLks9g5sL-4CJGcsv2PCPXM",
+  "url": "https://play.google.com/store/apps/details?id=com.boi.erupee.prod&hl=en&gl=IN",
+  "updated": "2026-07-16T13:53:30Z",
+  "version": "4.3.5",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://bankofindia.co.in/privacy-policy-information",
+  "summary": {
+   "reviewCount": 500,
+   "avgScore": 2.618,
+   "dist": {
+    "1": 265,
+    "2": 29,
+    "3": 15,
+    "4": 14,
+    "5": 177
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 55
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 23
+    },
+    {
+     "label": "Money stuck",
+     "count": 22
+    }
+   ],
+   "newest": "2026-12-11T00:00:00Z",
+   "oldest": "2025-11-04T00:00:00Z"
+  }
+ },
+ {
+  "appId": "com.pnb.cbdc",
+  "name": "PNB Digital Rupee",
+  "state": null,
+  "category": "retail",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": 3953406,
+  "score": 4.0672646,
+  "ratingsCount": 6616,
+  "developerEmail": "dbtd.partnerships@pnb.co.in",
+  "icon": "https://play-lh.googleusercontent.com/eK6TowbZFBv9mshJx0SrN1Q2pfmmH8fowrBvgXv4SlVj09XqX2N-ZmJ71031y2wk6PYqokrPo3he0M7NVaQDTg",
+  "url": "https://play.google.com/store/apps/details?id=com.pnb.cbdc&hl=en&gl=IN",
+  "updated": "2026-11-02T11:03:33Z",
+  "version": "3.12.3",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.pnb.bank.in/Digital-Rupee-Privacy-Policy.html",
+  "summary": {
+   "reviewCount": 500,
+   "avgScore": 2.734,
+   "dist": {
+    "1": 253,
+    "2": 21,
+    "3": 16,
+    "4": 26,
+    "5": 184
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 34
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 23
+    },
+    {
+     "label": "Money stuck",
+     "count": 10
+    }
+   ],
+   "newest": "2026-12-11T00:00:00Z",
+   "oldest": "2026-03-08T00:00:00Z"
+  }
+ },
+ {
+  "appId": "org.npci.erupeeINDIAN",
+  "name": "Indian Bank Digital Rupee",
+  "state": null,
+  "category": "retail",
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "maxInstalls": 701550,
+  "score": 4.4413795,
+  "ratingsCount": 2870,
+  "developerEmail": "cbdcsupport@indianbank.co.in",
+  "icon": "https://play-lh.googleusercontent.com/Xb0xcev46QbrWR0Y7iYMtW2irFjdNRP7fKHLt7edcoQfmVtZczYXqeLIur96C7D23M9Dmj2_CQq1HizXcpKGf38",
+  "url": "https://play.google.com/store/apps/details?id=org.npci.erupeeINDIAN&hl=en&gl=IN",
+  "updated": "2026-12-02T13:08:45Z",
+  "version": "0.0.22",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "http://indianbank.bank.in/en/privacy-policy-digital-currency",
+  "summary": {
+   "reviewCount": 500,
+   "avgScore": 4.144,
+   "dist": {
+    "1": 88,
+    "2": 9,
+    "3": 13,
+    "4": 23,
+    "5": 367
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 16
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 8
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 6
+    }
+   ],
+   "newest": "2026-12-11T00:00:00Z",
+   "oldest": "2026-07-08T00:00:00Z"
+  }
+ },
+ {
+  "appId": "com.uco.cbdc",
+  "name": "UCO Digital Rupee",
+  "state": null,
+  "category": "retail",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": 265974,
+  "score": 4.4344826,
+  "ratingsCount": 1368,
+  "developerEmail": "complaints.cbdc@uco.bank.in",
+  "icon": "https://play-lh.googleusercontent.com/LMyblUkJBPHaAhUiI62bsz2JqljYjj_-BLWu9nAzdpz8g4zDNkKlTdOHs2901JefJGUD6YsLD7dj_eG-FYqm",
+  "url": "https://play.google.com/store/apps/details?id=com.uco.cbdc&hl=en&gl=IN",
+  "updated": "2026-10-03T20:47:59Z",
+  "version": "2.6.2",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.uco.bank.in/en/web/guest/privacy-policy-of-uco-digital-rupee-app",
+  "summary": {
+   "reviewCount": 500,
+   "avgScore": 4.054,
+   "dist": {
+    "1": 103,
+    "2": 10,
+    "3": 9,
+    "4": 13,
+    "5": 365
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 14
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 14
+    },
+    {
+     "label": "Money stuck",
+     "count": 13
+    }
+   ],
+   "newest": "2026-12-11T00:00:00Z",
+   "oldest": "2025-10-29T00:00:00Z"
+  }
+ },
+ {
+  "appId": "in.sarvatra.erupeeINDUSIND",
+  "name": "Digital Rupee by IndusInd Bank",
+  "state": null,
+  "category": "retail",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": 375032,
+  "score": 2.2380953,
+  "ratingsCount": 1890,
+  "developerEmail": "socialm@indusind.com",
+  "icon": "https://play-lh.googleusercontent.com/WYg2Vb7lYJHfpO_gKwBiAkm8f20ZOE8MBIZPkYbWZrFW_n12bTmnaOIY4-1Jl-yF9HexbLbNKw9gsuGUsgxUMA",
+  "url": "https://play.google.com/store/apps/details?id=in.sarvatra.erupeeINDUSIND&hl=en&gl=IN",
+  "updated": "2026-12-10T13:31:38Z",
+  "version": "3.4.6",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.indusind.bank.in/in/en/personal/privacy-policy.html",
+  "summary": {
+   "reviewCount": 500,
+   "avgScore": 1.526,
+   "dist": {
+    "1": 419,
+    "2": 15,
+    "3": 5,
+    "4": 6,
+    "5": 55
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 50
+    },
+    {
+     "label": "Money stuck",
+     "count": 35
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 28
+    }
+   ],
+   "newest": "2026-12-03T00:00:00Z",
+   "oldest": "2024-12-09T00:00:00Z"
+  }
+ },
+ {
+  "appId": "org.npci.erupeeIDFC",
+  "name": "IDFC FIRST Bank Digital Rupee",
+  "state": null,
+  "category": "retail",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": 384656,
+  "score": 4.7224574,
+  "ratingsCount": 4712,
+  "developerEmail": "digital.rupee@idfcfirstbank.com",
+  "icon": "https://play-lh.googleusercontent.com/wAhhwkEKaHNtNirAiLftSUHGxxGCvRbiOPTBBp1Mwh8oSxfUaXbUDOjDNHy1iecHtCYUkyyfxIxz-Z4Ey9bH",
+  "url": "https://play.google.com/store/apps/details?id=org.npci.erupeeIDFC&hl=en&gl=IN",
+  "updated": "2026-11-03T14:01:31Z",
+  "version": "3.3.1",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.idfcfirstbank.com/cbdc-privacy-policy",
+  "summary": {
+   "reviewCount": 500,
+   "avgScore": 4.062,
+   "dist": {
+    "1": 95,
+    "2": 17,
+    "3": 9,
+    "4": 20,
+    "5": 359
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 13
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 11
+    },
+    {
+     "label": "Money stuck",
+     "count": 9
+    }
+   ],
+   "newest": "2026-12-06T00:00:00Z",
+   "oldest": "2025-03-03T00:00:00Z"
+  }
+ },
+ {
+  "appId": "org.npci.erupeeFEDERAL",
+  "name": "Federal Bank Digital Rupee",
+  "state": null,
+  "category": "retail",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": 321970,
+  "score": 4.5980864,
+  "ratingsCount": 1485,
+  "developerEmail": "contact@federalbank.co.in",
+  "icon": "https://play-lh.googleusercontent.com/BYxuDy8lAYvcOeULtlAAVGrYY3461psi8WGn1sIlD50aQ4UQ5Byhobb5yO1oSSvPGKk3mR6k_TGc-9-0lrgY3mc",
+  "url": "https://play.google.com/store/apps/details?id=org.npci.erupeeFEDERAL&hl=en&gl=IN",
+  "updated": "2026-10-16T07:40:02Z",
+  "version": "0.0.17",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://federalbank.co.in/privacy-policy",
+  "summary": {
+   "reviewCount": 500,
+   "avgScore": 3.126,
+   "dist": {
+    "1": 221,
+    "2": 7,
+    "3": 9,
+    "4": 14,
+    "5": 249
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 44
+    },
+    {
+     "label": "Money stuck",
+     "count": 28
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 28
+    }
+   ],
+   "newest": "2026-11-25T00:00:00Z",
+   "oldest": "2024-02-13T00:00:00Z"
+  }
+ },
+ {
+  "appId": "com.ktkbank.digitalrupee",
+  "name": "Karnataka Bank Digital Rupee",
+  "state": null,
+  "category": "retail",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": 105743,
+  "score": 3.61,
+  "ratingsCount": 301,
+  "developerEmail": "info@ktkbank.com",
+  "icon": "https://play-lh.googleusercontent.com/ycGZyDnoZk5afs7Ekq0h4tgtEGBiCW5Vu15NX2XnbJ9fiB_tVGV-EQ4hGN_4AwWkGllm1Sl2WwurE1BPdtFjOw",
+  "url": "https://play.google.com/store/apps/details?id=com.ktkbank.digitalrupee&hl=en&gl=IN",
+  "updated": "2026-11-20T10:09:53Z",
+  "version": "0.0.12",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://karnatakabank.com/privacy-policy",
+  "summary": {
+   "reviewCount": 116,
+   "avgScore": 3.06,
+   "dist": {
+    "1": 49,
+    "2": 3,
+    "3": 8,
+    "4": 4,
+    "5": 52
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 9
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 6
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 5
+    }
+   ],
+   "newest": "2026-12-07T00:00:00Z",
+   "oldest": "2024-06-04T00:00:00Z"
+  }
+ },
+ {
+  "appId": "com.mahabank.digitalrupee",
+  "name": "eRupee by Bank of Maharashtra",
+  "state": null,
+  "category": "retail",
+  "installs": "50,000+",
+  "minInstalls": 50000,
+  "maxInstalls": 73549,
+  "score": 4.46,
+  "ratingsCount": 271,
+  "developerEmail": "cbdcsupport@mahabank.co.in",
+  "icon": "https://play-lh.googleusercontent.com/-hba_rYn7GJg5FUwzIYIrCGyUguy6cXgjVNbCxct2t2hYuIE_jhH_ejUEwwgYh99cxBYjPvdAoQ5RiAH2NJ2",
+  "url": "https://play.google.com/store/apps/details?id=com.mahabank.digitalrupee&hl=en&gl=IN",
+  "updated": "2026-11-04T06:56:45Z",
+  "version": "3.2.4",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://bankofmaharashtra.bank.in/general-terms-conditions.asp",
+  "summary": {
+   "reviewCount": 118,
+   "avgScore": 4.059,
+   "dist": {
+    "1": 23,
+    "2": 4,
+    "3": 2,
+    "4": 3,
+    "5": 86
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 5
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 3
+    }
+   ],
+   "newest": "2026-11-27T00:00:00Z",
+   "oldest": "2025-09-15T00:00:00Z"
+  }
+ },
+ {
+  "appId": "com.olive.canaramerchant",
+  "name": "Canara Digital Rupee Merchant",
+  "state": null,
+  "category": "merchant",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": 37278,
+  "score": 3.93,
+  "ratingsCount": 125,
+  "developerEmail": "cbdcsupport@canarabank.com",
+  "icon": "https://play-lh.googleusercontent.com/TGQZsWQctW0sa1I5RREEcUp38S8rRXOkq8kxhEvBj4DIcUChqsesPqIUvUlabEEZegDb1txJfmvc2EG7ZOPNkg",
+  "url": "https://play.google.com/store/apps/details?id=com.olive.canaramerchant&hl=en&gl=IN",
+  "updated": "2026-11-21T21:41:41Z",
+  "version": "0.0.16",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://cbdc.canarabank.bank.in/merchantprivacypolicy.html",
+  "summary": {
+   "reviewCount": 28,
+   "avgScore": 3.464,
+   "dist": {
+    "1": 10,
+    "2": 0,
+    "3": 1,
+    "4": 1,
+    "5": 16
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 1
+    }
+   ],
+   "newest": "2026-11-27T00:00:00Z",
+   "oldest": "2023-11-11T00:00:00Z"
+  }
+ },
+ {
+  "appId": "com.olive.axismerchant",
+  "name": "Axis Mobile Biz Digital Rupee",
+  "state": null,
+  "category": "merchant",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": 47651,
+  "score": 3.86,
+  "ratingsCount": 110,
+  "developerEmail": "digitalrupee.support@axisbank.com",
+  "icon": "https://play-lh.googleusercontent.com/JmJ1b_jkZBuVgoYIMLhNzE6ejkZEcvQNQGJ3CwOEPH3_PmrDfY8_8nCjgIDXuPX48aBCjKFAQg06k3rBvUUlug",
+  "url": "https://play.google.com/store/apps/details?id=com.olive.axismerchant&hl=en&gl=IN",
+  "updated": "2026-01-13T07:40:31Z",
+  "version": "0.0.9",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "http://www.axisbank.com/privacy-policy.aspx",
+  "summary": {
+   "reviewCount": 24,
+   "avgScore": 2.875,
+   "dist": {
+    "1": 12,
+    "2": 1,
+    "3": 0,
+    "4": 0,
+    "5": 11
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 1
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 1
+    }
+   ],
+   "newest": "2026-07-02T00:00:00Z",
+   "oldest": "2023-06-25T00:00:00Z"
+  }
+ },
+ {
+  "appId": "org.erupeeUBI.merchant",
+  "name": "Digital Rupee by UBI-Merchant",
+  "state": null,
+  "category": "merchant",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": 12326,
+  "score": 3.7592592,
+  "ratingsCount": 54,
+  "developerEmail": "cbdc.digitization@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/DMsMLjNrH-1DNMrOKBqOF-f9ixftsHuGapedR4FUv4l-rlMIogD2PJCikCgg2U3KaVXQQrCRB-RrZacpKj9DGg",
+  "url": "https://play.google.com/store/apps/details?id=org.erupeeUBI.merchant&hl=en&gl=IN",
+  "updated": "2026-01-17T13:07:26Z",
+  "version": "0.0.2",
+  "contentRating": "Rated for 12+",
+  "privacyPolicy": "https://www.unionbankofindia.co.in/en/common/privacypolicy",
+  "summary": {
+   "reviewCount": 17,
+   "avgScore": 2.941,
+   "dist": {
+    "1": 8,
+    "2": 1,
+    "3": 0,
+    "4": 0,
+    "5": 8
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 1
+    }
+   ],
+   "newest": "2026-11-21T00:00:00Z",
+   "oldest": "2025-09-23T00:00:00Z"
+  }
+ },
+ {
+  "appId": "org.npci.indianbank.erupeeMERCHANT",
+  "name": "Indian Bank CBDC Merchant",
+  "state": null,
+  "category": "merchant",
+  "installs": "5,000+",
+  "minInstalls": 5000,
+  "maxInstalls": 5987,
+  "score": 4.111111,
+  "ratingsCount": 9,
+  "developerEmail": "cbdcmerchantindianbank@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/EDp2P9UptrRlm309696ek63PQOyvdBa2DN3kOo7nMyIbLfuBlEMKDGmrN2opDNq1i6jqVu6gP5lUgiEfsh6SCw",
+  "url": "https://play.google.com/store/apps/details?id=org.npci.indianbank.erupeeMERCHANT&hl=en&gl=IN",
+  "updated": "2026-10-26T11:21:50Z",
+  "version": "M0.0.6",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://indianbank.bank.in/en/privacy-policy-digital-currency",
+  "summary": {
+   "reviewCount": 1,
+   "avgScore": 1.0,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "themes": [],
+   "newest": "2026-09-21T00:00:00Z",
+   "oldest": "2026-09-21T00:00:00Z"
+  }
+ },
+ {
+  "appId": "com.federal.erupee",
+  "name": "Fed Merchant Digital Rupee",
+  "state": null,
+  "category": "merchant",
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "maxInstalls": 3160,
+  "score": 2.9545455,
+  "ratingsCount": 22,
+  "developerEmail": "contact@federalbank.co.in",
+  "icon": "https://play-lh.googleusercontent.com/Of-q1Z5iqZDabne66kNBulWe0QT9ZRlix7ELejMN0Z70IxA5LpLgvXeBTYQSm3ttK-xH1YL9Ed4fRR_XLNhbxA",
+  "url": "https://play.google.com/store/apps/details?id=com.federal.erupee&hl=en&gl=IN",
+  "updated": "2026-06-20T06:56:20Z",
+  "version": "M0.0.5",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.federalbank.co.in/privacy-policy",
+  "summary": {
+   "reviewCount": 10,
+   "avgScore": 1.8,
+   "dist": {
+    "1": 8,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+   },
+   "themes": [],
+   "newest": "2026-05-23T00:00:00Z",
+   "oldest": "2024-08-16T00:00:00Z"
+  }
+ },
+ {
+  "appId": "com.pnb.cbdcmerchant",
+  "name": "PNB Digital Rupee Merchant",
+  "state": null,
+  "category": "merchant",
+  "installs": "10,000+",
+  "minInstalls": 10000,
+  "maxInstalls": 24725,
+  "score": null,
+  "ratingsCount": null,
+  "developerEmail": "cbdc@pnb.bank.in",
+  "icon": "https://play-lh.googleusercontent.com/FsXj69DcJB2rTt5Sd81Jg9ywgsAiGXjj93eoZzYtofVg_n-qy0hdicry0VncZuxP3uAwvSEuT5ZOBJ8y0pfdNbc",
+  "url": "https://play.google.com/store/apps/details?id=com.pnb.cbdcmerchant&hl=en&gl=IN",
+  "updated": "2026-08-03T09:42:24Z",
+  "version": "VARY",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://pnb.bank.in/Digital-Rupee-Privacy-Policy.html",
+  "summary": {
+   "reviewCount": 0,
+   "avgScore": null,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "themes": [],
+   "newest": null,
+   "oldest": null
+  }
+ },
+ {
+  "appId": "org.olive.cbdcloan",
+  "name": "PM Vidyalaxmi Digital Rupee",
+  "state": null,
+  "category": "loan",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": 155502,
+  "score": 3,
+  "ratingsCount": 900,
+  "developerEmail": "cbdcsupport@canarabank.com",
+  "icon": "https://play-lh.googleusercontent.com/Zf2MQnr3Ue7aKYiPwnxqNg9MA5drhAwzIpCryUO9PR4padToYUSvVvVBaXgma_KuNLotH554s6UxdIpUiPRdvg",
+  "url": "https://play.google.com/store/apps/details?id=org.olive.cbdcloan&hl=en&gl=IN",
+  "updated": "2026-12-04T04:34:28Z",
+  "version": "0.0.8",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.canarabank.bank.in/privacy-and-cookies-policies",
+  "summary": {
+   "reviewCount": 241,
+   "avgScore": 3.087,
+   "dist": {
+    "1": 102,
+    "2": 11,
+    "3": 6,
+    "4": 8,
+    "5": 114
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 8
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 6
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 6
+    }
+   ],
+   "newest": "2026-12-11T00:00:00Z",
+   "oldest": "2025-02-18T00:00:00Z"
+  }
+ }
+]

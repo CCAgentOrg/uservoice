@@ -2,7 +2,7 @@ import { useState, useEffect, useRef, useCallback } from "react";
 import { Play, Pause, SkipBack, SkipForward, Shuffle, Star, Quote } from "lucide-react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import { theme } from "../config";
-import { fetchApps, fetchManifest, pickDashboard } from "../data";
+import { fetchManifest, fetchReviewsData, iconUrl, pickDashboard } from "../data";
 
 const MIN_REVIEW_LENGTH = 20;
 const ROTATE_INTERVAL_MS = 12000;
@@ -35,7 +35,7 @@ function buildCommentPool(apps) {
         + (lang === "en" ? 3 : 18);
       all.push({
         appId: app.appId, appName: app.name || app.appId, appState: app.state || "",
-        appCategory: app.category, appIcon: app.icon, userName: r.userName || "Anonymous",
+        appCategory: app.category, appIcon: iconUrl(app.icon), userName: r.userName || "Anonymous",
         date: r.date, score: r.score, text, lang, langLabel: SCRIPT_LABELS[lang] || lang, rankingScore: score
       });
     }
@@ -138,7 +138,7 @@ export default function Reviews() {
       try {
         const manifest = await fetchManifest();
         const entry = pickDashboard(manifest, listId);
-        const data = await fetchApps(entry);
+        const data = await fetchReviewsData(entry); // Parquet via WASM codecs when available
         if (!alive) return;
         const poolAll = buildCommentPool(data);
         const p = appFilter ? poolAll.filter((x) => x.appId === appFilter) : poolAll;

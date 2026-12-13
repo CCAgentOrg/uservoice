@@ -47,8 +47,44 @@ function dateRange(reviews) {
   return { newest, oldest };
 }
 
+export function normalizeDist(dist) {
+  const out = { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0 };
+  for (const s of [1, 2, 3, 4, 5]) out[s] = dist?.[s] ?? dist?.[String(s)] ?? 0;
+  return out;
+}
+
+// Precomputed summaries (fetcher embeds them in apps metadata / manifest
+// when reviews live in Parquet): normalise and return as-is.
+export function normalizeSummary(s) {
+  return s ? { ...s, dist: normalizeDist(s.dist) } : null;
+}
+
 export function summarizeApps(apps) {
   const reviews = (apps || []).flatMap((a) => a.reviews || []);
+  if (!reviews.length && (apps || []).every((a) => a.summary)) {
+    // Metadata-only apps (Parquet reviews): aggregate per-app summaries.
+    const dist = { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0 };
+    const themeMap = new Map();
+    let newest = null, oldest = null, reviewCount = 0;
+    for (const a of apps) {
+      const s = normalizeSummary(a.summary);
+      reviewCount += s.reviewCount || 0;
+      for (const k of [1, 2, 3, 4, 5]) dist[k] += s.dist[k] || 0;
+      for (const t of s.themes || []) themeMap.set(t.label, (themeMap.get(t.label) || 0) + t.count);
+      if (s.newest && (!newest || s.newest > newest)) newest = s.newest;
+      if (s.oldest && (!oldest || s.oldest < oldest)) oldest = s.oldest;
+    }
+    const totalRatings = apps.reduce((sum, a) => sum + (a.ratingsCount || 0), 0);
+    const weighted = apps.reduce((sum, a) => sum + (a.score || 0) * (a.ratingsCount || 0), 0);
+    return {
+      appCount: apps.length, reviewCount, totalRatings,
+      weightedScore: totalRatings ? weighted / totalRatings : null,
+      dist,
+      themes: [...themeMap.entries()].map(([label, count]) => ({ label, count }))
+        .sort((x, y) => y.count - x.count).slice(0, 5),
+      newest, oldest,
+    };
+  }
   const totalRatings = (apps || []).reduce((s, a) => s + (a.ratingsCount || 0), 0);
   const weighted = (apps || []).reduce(
     (s, a) => s + (a.score || 0) * (a.ratingsCount || 0), 0);
@@ -64,6 +100,7 @@ export function summarizeApps(apps) {
 }
 
 export function summarizeApp(app) {
+  if (app?.summary) return normalizeSummary(app.summary);
   const reviews = app?.reviews || [];
   const avg = reviews.length
     ? reviews.reduce((s, r) => s + (r.score || 0), 0) / reviews.length

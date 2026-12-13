@@ -94,8 +94,10 @@ file + title/subtitle per dashboard), then fetch everything at once:
 
 ```sh
 python3 scripts/fetch_reviews.py --instance config/instance.json --all-reviews
-# → public/dashboards.json (manifest) + public/data/<id>.json per dashboard
-#   + public/apps.json mirrored from the first dashboard (legacy compat)
+# → public/dashboards.json (manifest, incl. per-list summary)
+#   + public/data/<id>-apps.json  (app metadata + per-app summary, NO reviews)
+#   + public/data/<id>.parquet    (flattened reviews, snappy; needs pyarrow,
+#                                  falls back to a single JSON file without it)
 ```
 
 Apps and reviews are **per list**: each list loads only its own data file,
@@ -111,7 +113,21 @@ working. Without a manifest the site falls back to the single
 `apps.json`/`VITE_DATA_URL` file, so single-preset deploys are unchanged.
 `scripts/publish.sh --fetch` uses instance mode automatically when
 `config/instance.json` exists. Videos are per-list too, one HyperFrames
-film per list: `make_video.py --data public/data/<listId>.json`.
+film per list: `make_video.py --data public/data/<listId>.parquet`.
+
+### Data format & performance
+
+Published instance data is **Parquet + small JSON**, not monolithic JSON:
+the apps dashboard downloads only `<list>-apps.json` (KBs; summaries are
+precomputed by the fetcher) and never the reviews. Review pages
+(list + Watch) lazily download `<list>.parquet` once (snappy, dictionary
+encoded; e.g. eRupee 8,055 reviews: 591 KB vs 2.7 MB JSON) and decode it
+client-side with HyParquet + WASM snappy codecs (`hyparquet-compressors`),
+split into lazy chunks so landing/apps pages never pay for the reader.
+Measured cold (headless Chromium, local preview): eRupee dashboard
+transfer dropped 3,126 KB → 143 KB (also fixed: a double data download on
+manifest load, and full-size app icons — now resized to 96px and lazy).
+Single-preset mode still writes the plain JSON documented below.
 
 ### Optional configuration (`src/config.js` / env)
 

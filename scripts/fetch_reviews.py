@@ -29,10 +29,11 @@ Review volume:
 
 Multi-dashboard instances:
     python3 scripts/fetch_reviews.py --instance config/instance.json --all-reviews
-fetches every dashboard preset listed in the instance file to
-public/<data> per dashboard, writes the public/dashboards.json manifest
-the site switches on, and mirrors the first dashboard to public/apps.json
-for backward compatibility (video script, legacy single-file deploys).
+fetches every dashboard preset listed in the instance file and publishes,
+per dashboard, <stem>-apps.json (metadata + summaries, no reviews) and
+<stem>.parquet (flattened reviews, snappy; needs pyarrow, else a JSON
+fallback), plus the public/dashboards.json manifest the site switches on.
+Single-preset mode still writes plain JSON to --out.
 
 Usage:
     pip install google-play-scraper   # only for the scraper backend
@@ -246,6 +247,125 @@ def fetch_one(entry, *, wanted, lang, country, source, base_url):
     return fetch_one_scraper(entry, wanted=wanted, lang=lang, country=country)
 
 
+THEMES = [
+    ("Blocked / locked wallet", ["blocked", "lock"]),
+    ("Money stuck", ["stuck"]),
+    ("Support unresponsive", ["support", "no response", "no reply", "customer care"]),
+    ("Debited, not credited", ["debited", "not credited", "not received"]),
+    ("Worst / terrible", ["worst", "terrible", "pathetic"]),
+    ("Uninstalled", ["uninstall"]),
+    ("Slow / glitchy", ["slow", "glitch", "bug", "crash"]),
+    ("Location / privacy", ["location permission", "privacy"]),
+]
+
+
+def _score_dist(reviews):
+    dist = {str(s): 0 for s in range(1, 6)}
+    for r in reviews:
+        s = round(r.get("score") or 0)
+        if str(s) in dist:
+            dist[str(s)] += 1
+    return dist
+
+
+def _theme_counts(reviews, limit):
+    low = [r for r in reviews if (r.get("score") or 5) <= 2]
+    out = []
+    for label, keys in THEMES:
+        n = sum(1 for r in low
+                if any(k in (r.get("text") or "").lower() for k in keys))
+        if n:
+            out.append({"label": label, "count": n})
+    return sorted(out, key=lambda t: -t["count"])[:limit]
+
+
+def _date_range(reviews):
+    dates = [r["date"] for r in reviews if r.get("date")]
+    return {"newest": max(dates) if dates else None,
+            "oldest": min(dates) if dates else None}
+
+
+def app_summary(app):
+    reviews = app.get("reviews") or []
+    avg = (sum(r.get("score") or 0 for r in reviews) / len(reviews)
+           if reviews else None)
+    return {"reviewCount": len(reviews),
+            "avgScore": round(avg, 3) if avg is not None else None,
+            "dist": _score_dist(reviews),
+            "themes": _theme_counts(reviews, 3),
+            **_date_range(reviews)}
+
+
+def list_summary(apps):
+    reviews = [r for a in apps for r in (a.get("reviews") or [])]
+    total_ratings = sum(a.get("ratingsCount") or 0 for a in apps)
+    weighted = sum((a.get("score") or 0) * (a.get("ratingsCount") or 0)
+                   for a in apps)
+    return {"appCount": len(apps),
+            "reviewCount": len(reviews),
+            "totalRatings": total_ratings,
+            "weightedScore": (round(weighted / total_ratings, 3)
+                              if total_ratings else None),
+            "dist": _score_dist(reviews),
+            "themes": _theme_counts(reviews, 5),
+            **_date_range(reviews)}
+
+
+def write_dashboard_outputs(apps, stem, public_dir):
+    """Write one dashboard's published outputs under public/:
+    <stem>-apps.json (app metadata + per-app summary, NO reviews — this
+    is all the apps dashboard needs) and <stem>.parquet (flattened
+    reviews, snappy + dictionary encoded, read client-side via WASM
+    codecs). Without pyarrow, falls back to a single full JSON file.
+    Returns (apps_data_rel, parquet_rel_or_None) relative to public/."""
+    apps_meta = [{k: v for k, v in a.items() if k != "reviews"}
+                 | {"summary": app_summary(a)} for a in apps]
+    apps_data_path = stem.with_name(stem.name + "-apps.json")
+    apps_data_path.parent.mkdir(parents=True, exist_ok=True)
+    apps_data_path.write_text(json.dumps(apps_meta, ensure_ascii=False, indent=1))
+    apps_rel = str(apps_data_path.relative_to(public_dir))
+    try:
+        import pyarrow as pa
+        import pyarrow.parquet as pq
+    except ImportError:
+        full_path = stem.with_suffix(".json")
+        full_path.write_text(json.dumps(apps, ensure_ascii=False, indent=1))
+        print("warning: pyarrow not installed; wrote full JSON instead of "
+              "Parquet (pip install pyarrow for the compact format)",
+              file=sys.stderr)
+        return str(full_path.relative_to(public_dir)), None
+    cols = {name: [] for name in (
+        "app_id", "app_name", "state", "category", "id", "user_name",
+        "date", "score", "score_text", "url", "title", "text")}
+    for a in apps:
+        for r in a.get("reviews") or []:
+            cols["app_id"].append(a["appId"])
+            cols["app_name"].append(a.get("name"))
+            cols["state"].append(a.get("state"))
+            cols["category"].append(a.get("category"))
+            cols["id"].append(r.get("id"))
+            cols["user_name"].append(r.get("userName"))
+            cols["date"].append(r.get("date"))
+            cols["score"].append(r.get("score"))
+            cols["score_text"].append(r.get("scoreText"))
+            cols["url"].append(r.get("url"))
+            cols["title"].append(r.get("title"))
+            cols["text"].append(r.get("text"))
+    schema = pa.schema([
+        ("app_id", pa.string()), ("app_name", pa.string()),
+        ("state", pa.string()), ("category", pa.string()),
+        ("id", pa.string()), ("user_name", pa.string()),
+        ("date", pa.string()), ("score", pa.int16()),
+        ("score_text", pa.string()), ("url", pa.string()),
+        ("title", pa.string()), ("text", pa.string()),
+    ])
+    table = pa.table(cols, schema=schema)
+    parquet_path = stem.with_suffix(".parquet")
+    pq.write_table(table, parquet_path, compression="snappy",
+                   use_dictionary=True, write_statistics=True)
+    return apps_rel, str(parquet_path.relative_to(public_dir))
+
+
 class FetchConfigError(Exception):
     pass
 
@@ -332,7 +452,8 @@ def main(argv=None):
         except Exception as e:
             print(f"error: cannot read instance {instance_path}: {e}", file=sys.stderr)
             return 2
-        manifest, first_data = [], None
+        manifest = []
+        public_dir = ROOT / "public"
         for d in dashboards:
             print(f"\n=== dashboard {d.get('id')}: {d.get('title', '')} ===")
             preset_path = _resolve(d["preset"], instance_path.parent)
@@ -351,35 +472,39 @@ def main(argv=None):
             if not apps:
                 print(f"skip dashboard {d.get('id')}: no apps fetched", file=sys.stderr)
                 continue
-            out_path = ROOT / "public" / d["data"]
-            out_path.parent.mkdir(parents=True, exist_ok=True)
-            out_path.write_text(json.dumps(apps, ensure_ascii=False, indent=1))
-            reviews = [r for a in apps for r in a["reviews"]]
+            # Published outputs per dashboard: <stem>-apps.json (metadata +
+            # per-app summary, no reviews) and <stem>.parquet (reviews).
+            # The instance entry's appsData/data names the apps file; the
+            # stem is its basename minus a trailing "-apps".
+            rel = Path(d.get("appsData") or d["data"])
+            stem_name = rel.stem[:-5] if rel.stem.endswith("-apps") else rel.stem
+            stem = public_dir / rel.parent / stem_name
+            apps_rel, parquet_rel = write_dashboard_outputs(apps, stem, public_dir)
+            summary = list_summary(apps)
             manifest.append({
                 "id": d["id"],
                 "title": d.get("title", d["id"]),
                 "subtitle": d.get("subtitle", ""),
-                "data": d["data"],
+                "data": apps_rel,
+                "appsData": apps_rel,
+                "parquet": parquet_rel,
                 "preset": d["preset"],
                 "source": source,
                 "appCount": len(apps),
-                "reviewCount": len(reviews),
+                "reviewCount": summary["reviewCount"],
                 "failures": failures,
-                "newestReviewDate": max((r.get("date") or "" for r in reviews), default=None),
+                "newestReviewDate": summary["newest"],
+                "summary": summary,
             })
-            if first_data is None:
-                first_data = apps
             print(f"wrote {len(apps)} apps ({failures} failed, "
-                  f"{len(reviews)} reviews) -> {out_path}")
+                  f"{summary['reviewCount']} reviews) -> {apps_rel}"
+                  + (f" + {parquet_rel}" if parquet_rel else " (JSON fallback)"))
         if not manifest:
             print("error: no dashboards fetched; leaving output untouched", file=sys.stderr)
             return 1
         manifest_path = ROOT / "public/dashboards.json"
         manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n")
-        legacy_path = ROOT / "public/apps.json"
-        legacy_path.write_text(json.dumps(first_data, ensure_ascii=False, indent=1))
-        print(f"\nwrote manifest -> {manifest_path} "
-              f"({len(manifest)} dashboards) and legacy {legacy_path} (first dashboard)")
+        print(f"\nwrote manifest -> {manifest_path} ({len(manifest)} dashboards)")
         return 0
 
     # --- Single-preset mode (original behaviour) ----------------------------

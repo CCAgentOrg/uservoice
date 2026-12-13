@@ -2,7 +2,7 @@ import { useState, useEffect, useMemo } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import { Search, Star } from "lucide-react";
 import { APP_TITLE, theme } from "../config";
-import { fetchApps, fetchManifest, pickDashboard } from "../data";
+import { fetchManifest, fetchReviewsData, pickDashboard } from "../data";
 import { prettyDate } from "../summary";
 
 // Reviews LIST view (vs. Watch = TV rotator): every fetched review in this
@@ -41,7 +41,7 @@ export default function ReviewsList() {
       try {
         const manifest = await fetchManifest();
         const e = pickDashboard(manifest, listId);
-        const data = await fetchApps(e);
+        const data = await fetchReviewsData(e); // Parquet via WASM codecs when available
         if (!alive) return;
         setEntry(e);
         setApps(data);

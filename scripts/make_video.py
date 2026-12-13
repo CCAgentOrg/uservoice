@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Generate a HyperFrames video project from public/apps.json (UserVoice data).
+"""Generate a HyperFrames video project from UserVoice data (per-list Parquet
+or legacy JSON; see load_apps()).
 
 Reads the same schema the dashboard consumes (see README) and writes a
 standalone HyperFrames composition (1920x1080, 30 fps) to --out:
@@ -426,9 +427,48 @@ def build_html(apps, title, subtitle, site_line, quotes, gsap_src,
 """, total
 
 
+def load_apps(data_arg):
+    """Load apps+reviews for one list. Accepts a .parquet file (reviews
+    flattened in Parquet; app metadata from the sibling <stem>-apps.json),
+    a legacy full JSON file, or None (first dashboard in
+    public/dashboards.json manifest, else public/apps.json)."""
+    if data_arg:
+        path = Path(data_arg)
+        if not path.is_absolute() and not path.exists():
+            path = ROOT / data_arg
+    else:
+        manifest_path = ROOT / "public/dashboards.json"
+        if manifest_path.exists():
+            entry = json.loads(manifest_path.read_text())[0]
+            rel = entry.get("parquet") or entry.get("data")
+            path = ROOT / "public" / rel
+        else:
+            path = ROOT / "public/apps.json"
+    if path.suffix == ".parquet":
+        import pyarrow.parquet as pq
+
+        apps_path = path.with_name(path.stem + "-apps.json")
+        apps = json.loads(apps_path.read_text())
+        by_id = {a["appId"]: a for a in apps}
+        for a in apps:
+            a["reviews"] = []
+        for r in pq.read_table(path).to_pylist():
+            app = by_id.get(r["app_id"])
+            if app:
+                app["reviews"].append({
+                    "id": r["id"], "userName": r["user_name"], "date": r["date"],
+                    "score": r["score"], "scoreText": r["score_text"],
+                    "url": r["url"], "title": r["title"], "text": r["text"],
+                })
+        return apps
+    return json.loads(path.read_text())
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    p.add_argument("--data", default=str(ROOT / "public/apps.json"))
+    p.add_argument("--data", default=None,
+                   help="data file: <list>.parquet (with sibling <list>-apps.json), "
+                        "legacy apps.json, or omitted = first manifest dashboard")
     p.add_argument("--title", default=os.environ.get("VITE_APP_TITLE") or "UserVoice")
     p.add_argument("--subtitle", default="What users are saying, in their own words")
     p.add_argument("--site-line", default="Reviews as posted on Google Play")
@@ -440,7 +480,11 @@ def main(argv=None):
     p.add_argument("--quality", default="draft", help="hyperframes render quality (default: draft)")
     args = p.parse_args(argv)
 
-    apps = json.loads(Path(args.data).read_text())
+    try:
+        apps = load_apps(args.data)
+    except Exception as e:
+        print(f"error: cannot load data: {e}", file=sys.stderr)
+        return 1
     if not apps:
         print("error: data file has no apps", file=sys.stderr)
         return 1

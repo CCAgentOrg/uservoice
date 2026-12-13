@@ -1,0 +1,251 @@
+[
+ {
+  "appId": "com.bankofbaroda.merchant.tcs.bob",
+  "name": "BHIM Aadhaar Baroda pay",
+  "state": null,
+  "category": "merchant",
+  "installs": "500,000+",
+  "minInstalls": 500000,
+  "maxInstalls": 622207,
+  "score": 3.5034013,
+  "ratingsCount": 1481,
+  "developerEmail": "aspire.digital@bankofbaroda.com",
+  "icon": "https://play-lh.googleusercontent.com/Fga8Atv8X49R-aRrxcs9IfSm7DzJzB2pcg7GKu0sXhN5Y2s_cCbSUMvpO8W0CJi4D2Xgj6bfwUJTNh1THIIY2g",
+  "url": "https://play.google.com/store/apps/details?id=com.bankofbaroda.merchant.tcs.bob&hl=en&gl=IN",
+  "updated": "2026-09-30T11:12:12Z",
+  "version": "5.2.2",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://bankofbaroda.bank.in/privacy-policy",
+  "summary": {
+   "reviewCount": 500,
+   "avgScore": 3.142,
+   "dist": {
+    "1": 198,
+    "2": 20,
+    "3": 27,
+    "4": 23,
+    "5": 232
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 4
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 4
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 2
+    }
+   ],
+   "newest": "2026-10-08T00:00:00Z",
+   "oldest": "2018-02-16T00:00:00Z"
+  }
+ },
+ {
+  "appId": "integra.canara.aadhaarpay",
+  "name": "BHIM Aadhaar Pay-Canara Bank",
+  "state": null,
+  "category": "merchant",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": 292584,
+  "score": 3.18,
+  "ratingsCount": 722,
+  "developerEmail": "bhimapos@canarabank.com",
+  "icon": "https://play-lh.googleusercontent.com/JQHQRlFf4ukPVBWSjXqzkpVYLf4hn-6U89ghRgTi8SQMaVJSVV5vQqLsC8Cz2sdM3g-CJha0BQcvQP8kFVM0cKg",
+  "url": "https://play.google.com/store/apps/details?id=integra.canara.aadhaarpay&hl=en&gl=IN",
+  "updated": "2025-02-17T12:42:04Z",
+  "version": "2.0.0.36",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://canarabank.com/pages/terms-and-conditions-and-privacy-policy-for-bhim-aadhaar-pos-mobile-application",
+  "summary": {
+   "reviewCount": 257,
+   "avgScore": 3.21,
+   "dist": {
+    "1": 95,
+    "2": 8,
+    "3": 22,
+    "4": 12,
+    "5": 120
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 13
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 4
+    },
+    {
+     "label": "Uninstalled",
+     "count": 2
+    }
+   ],
+   "newest": "2026-07-22T00:00:00Z",
+   "oldest": "2018-01-19T00:00:00Z"
+  }
+ },
+ {
+  "appId": "integra.ubi.aadhaarpay",
+  "name": "BHIM Aadhaar - UBI",
+  "state": null,
+  "category": "merchant",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": 341581,
+  "score": 3.33,
+  "ratingsCount": 765,
+  "developerEmail": "mbteam@unionbankofindia.com",
+  "icon": "https://play-lh.googleusercontent.com/CrkPyyeSmg9HPWvzo1rWpOwheRylEX-3OMd-eKyGeZ1qY7fcQCjrmzzimlaHL1Lt26A7BKovfRBflEoBVxcWeA",
+  "url": "https://play.google.com/store/apps/details?id=integra.ubi.aadhaarpay&hl=en&gl=IN",
+  "updated": "2026-02-26T12:29:36Z",
+  "version": "2.0.0.28",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.unionbankofindia.co.in/en/common/privacypolicy",
+  "summary": {
+   "reviewCount": 285,
+   "avgScore": 2.954,
+   "dist": {
+    "1": 120,
+    "2": 16,
+    "3": 18,
+    "4": 19,
+    "5": 112
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 7
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 7
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 3
+    }
+   ],
+   "newest": "2025-10-21T00:00:00Z",
+   "oldest": "2017-12-31T00:00:00Z"
+  }
+ },
+ {
+  "appId": "integra.indianbank.aadhaarpay",
+  "name": "Bhim Aadhaar - Indian Bank",
+  "state": null,
+  "category": "merchant",
+  "installs": "100,000+",
+  "minInstalls": 100000,
+  "maxInstalls": 128546,
+  "score": 3.69,
+  "ratingsCount": 317,
+  "developerEmail": "integra.support@indianbank.co.in",
+  "icon": "https://play-lh.googleusercontent.com/XOgtfF8VoYPU3fWtccuyoCRbyE_Je6cuwlt7V3F5lrw7DBDgcjZUc-CWmRBzgYy7YS_WNBkJYObSt9RVydEocZY",
+  "url": "https://play.google.com/store/apps/details?id=integra.indianbank.aadhaarpay&hl=en&gl=IN",
+  "updated": "2026-10-05T10:37:44Z",
+  "version": "VARY",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://indianbank.bank.in/departments/privacy-policy-bhim-aadhaar-indian-bank/",
+  "summary": {
+   "reviewCount": 88,
+   "avgScore": 3.034,
+   "dist": {
+    "1": 38,
+    "2": 2,
+    "3": 5,
+    "4": 5,
+    "5": 38
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 8
+    }
+   ],
+   "newest": "2026-11-21T00:00:00Z",
+   "oldest": "2021-06-30T00:00:00Z"
+  }
+ },
+ {
+  "appId": "ganaseva.jkbmerchant.pay",
+  "name": "BHIM Aadhaar J&K Bank",
+  "state": null,
+  "category": "merchant",
+  "installs": "1,000+",
+  "minInstalls": 1000,
+  "maxInstalls": 3179,
+  "score": 4.6666665,
+  "ratingsCount": 12,
+  "developerEmail": "kamlesh.rai@atyati.com",
+  "icon": "https://play-lh.googleusercontent.com/nIKWqdsmqpCGWaspeUJVlmMAvrw7vflVdrnSlpWuWO7Z6SnMtEFQm4bQMA4BkxJ9dhwSmVBtCxBpU3y4jiPEFI8",
+  "url": "https://play.google.com/store/apps/details?id=ganaseva.jkbmerchant.pay&hl=en&gl=IN",
+  "updated": "2026-01-16T05:14:02Z",
+  "version": "4.0.0.15.M",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.jkbank.com/transactions/services/mpay_policy.html",
+  "summary": {
+   "reviewCount": 6,
+   "avgScore": 4.333,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 5
+   },
+   "themes": [],
+   "newest": "2026-10-31T00:00:00Z",
+   "oldest": "2025-03-30T00:00:00Z"
+  }
+ },
+ {
+  "appId": "com.tcs.merchant.cags.iob",
+  "name": "BHIM Aadhaar IOB",
+  "state": null,
+  "category": "merchant",
+  "installs": "50,000+",
+  "minInstalls": 50000,
+  "maxInstalls": 50890,
+  "score": 3.31,
+  "ratingsCount": 152,
+  "developerEmail": "mdd@iobnet.co.in",
+  "icon": "https://play-lh.googleusercontent.com/U9ooHoI7jo78ZHzgv3glCc9Re_EZfgnOkxEQVdSeZQIxhGQ2bgMRbI0OAMFO4HwRUKOEuEY2KsFl13oyDpTGP7I",
+  "url": "https://play.google.com/store/apps/details?id=com.tcs.merchant.cags.iob&hl=en&gl=IN",
+  "updated": "2025-11-27T20:40:28Z",
+  "version": "5.2.3",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.iob.bank.in/Privacy-Policy-BHIM-Aadhaar-IOB",
+  "summary": {
+   "reviewCount": 72,
+   "avgScore": 2.819,
+   "dist": {
+    "1": 32,
+    "2": 4,
+    "3": 7,
+    "4": 3,
+    "5": 26
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 4
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 3
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 1
+    }
+   ],
+   "newest": "2026-02-09T00:00:00Z",
+   "oldest": "2018-06-04T00:00:00Z"
+  }
+ }
+]

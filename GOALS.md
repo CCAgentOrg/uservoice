@@ -88,7 +88,10 @@ the exported data (G7 demos, Roadmap), not by a backend inside this repo.
   - `gplayapi`: a deployed google-play-api instance (default
     `https://gplayapi.cashlessconsumer.in`), stdlib HTTP, no pip deps.
   Both map into the identical `apps.json` schema; swapping source must not
-  require UI changes.
+  require UI changes. Published instance data is Parquet (snappy) for
+  reviews + small apps-metadata JSON with precomputed summaries — the apps
+  dashboard never downloads reviews; review pages decode Parquet lazily
+  client-side (WASM snappy codecs). Single-preset mode still emits JSON.
 - (Roadmap) scheduled refresh via GitHub Actions so the data stays fresh
   without a human running it.
 

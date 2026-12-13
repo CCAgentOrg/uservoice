@@ -1,5 +1,5 @@
 {
-  "_comment": "UserVoice instance: one deployment (CashlessConsumer) hosting multiple dashboards. Each dashboard = a preset (config/presets/<id>.json) fetched to public/<data> by `fetch_reviews.py --instance config/instance.json`. The site header is the instance title (VITE_APP_TITLE at deploy); each dashboard carries its own title/subtitle here. Single-preset deploys can ignore this file and keep using config/apps.json + public/apps.json.",
+  "_comment": "UserVoice instance: one deployment (CashlessConsumer) hosting multiple dashboards. Each dashboard = a preset (config/presets/<id>.json) fetched by `fetch_reviews.py --instance config/instance.json` to public/<appsData> (app metadata + per-app summary, no reviews) and public/<parquet> (flattened reviews, snappy Parquet read client-side via WASM codecs). The site header is the instance title (VITE_APP_TITLE at deploy); each dashboard carries its own title/subtitle here. Single-preset deploys can ignore this file and keep using config/apps.json + public/apps.json.",
   "instance": "CashlessConsumer",
   "dashboards": [
     {
@@ -7,14 +7,16 @@
       "title": "eRupee Voice",
       "subtitle": "What India says about its CBDC apps",
       "preset": "config/presets/erupee.json",
-      "data": "data/erupee.json"
+      "appsData": "data/erupee-apps.json",
+      "parquet": "data/erupee.parquet"
     },
     {
       "id": "aeps",
       "title": "AePS Voice",
       "subtitle": "BHIM Aadhaar (AePS) apps from Indian banks, in users' own words",
       "preset": "config/presets/aeps.json",
-      "data": "data/aeps.json"
+      "appsData": "data/aeps-apps.json",
+      "parquet": "data/aeps.parquet"
     }
   ]
 }

@@ -3,24 +3,102 @@
   "id": "erupee",
   "title": "eRupee Voice",
   "subtitle": "What India says about its CBDC apps",
-  "data": "data/erupee.json",
+  "data": "data/erupee-apps.json",
+  "appsData": "data/erupee-apps.json",
+  "parquet": "data/erupee.parquet",
   "preset": "config/presets/erupee.json",
   "source": "gplayapi",
   "appCount": 24,
   "reviewCount": 8055,
   "failures": 0,
-  "newestReviewDate": "2026-12-12T00:00:00Z"
+  "newestReviewDate": "2026-12-12T00:00:00Z",
+  "summary": {
+   "appCount": 24,
+   "reviewCount": 8055,
+   "totalRatings": 114653,
+   "weightedScore": 4.218,
+   "dist": {
+    "1": 2822,
+    "2": 265,
+    "3": 224,
+    "4": 318,
+    "5": 4426
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 429
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 222
+    },
+    {
+     "label": "Money stuck",
+     "count": 200
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 189
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 77
+    }
+   ],
+   "newest": "2026-12-12T00:00:00Z",
+   "oldest": "2023-06-25T00:00:00Z"
+  }
  },
  {
   "id": "aeps",
   "title": "AePS Voice",
   "subtitle": "BHIM Aadhaar (AePS) apps from Indian banks, in users' own words",
-  "data": "data/aeps.json",
+  "data": "data/aeps-apps.json",
+  "appsData": "data/aeps-apps.json",
+  "parquet": "data/aeps.parquet",
   "preset": "config/presets/aeps.json",
   "source": "gplayapi",
   "appCount": 6,
   "reviewCount": 1208,
   "failures": 0,
-  "newestReviewDate": "2026-11-21T00:00:00Z"
+  "newestReviewDate": "2026-11-21T00:00:00Z",
+  "summary": {
+   "appCount": 6,
+   "reviewCount": 1208,
+   "totalRatings": 3449,
+   "weightedScore": 3.41,
+   "dist": {
+    "1": 484,
+    "2": 50,
+    "3": 79,
+    "4": 62,
+    "5": 533
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 36
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 12
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 11
+    },
+    {
+     "label": "Debited, not credited",
+     "count": 3
+    },
+    {
+     "label": "Uninstalled",
+     "count": 3
+    }
+   ],
+   "newest": "2026-11-21T00:00:00Z",
+   "oldest": "2017-12-31T00:00:00Z"
+  }
  }
 ]

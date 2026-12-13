@@ -35,8 +35,9 @@ python3 scripts/make_video.py \
 # Generic product film from the active preset (public/apps.json):
 python3 scripts/make_video.py --out video-projects/uservoice
 
-# Per-list film on a multi-dashboard instance (apps/reviews are per list):
-python3 scripts/make_video.py --data public/data/aeps.json \
+# Per-list film on a multi-dashboard instance (apps/reviews are per list;
+# reviews live in Parquet next to <list>-apps.json metadata):
+python3 scripts/make_video.py --data public/data/aeps.parquet \
   --title "AePS Voice" --out video-projects/aeps-voice
 
 # Generate + render in one step (draft quality):

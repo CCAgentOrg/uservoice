@@ -3,8 +3,8 @@ import { Search, ArrowUpDown, Star, Smartphone, Download, MessageSquare, Externa
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import React from "react";
 import { APP_TITLE, theme, categoryColor, prettifyCategory } from "../config";
-import { fetchApps, fetchManifest, pickDashboard } from "../data";
-import { prettyDate, summarizeApp, summarizeApps } from "../summary";
+import { fetchApps, fetchManifest, iconUrl, pickDashboard } from "../data";
+import { normalizeSummary, prettyDate, summarizeApp, summarizeApps } from "../summary";
 // Demo instances are data (config/demo-prompts.json): title, blurb and the
 // 1-click agent prompt that recreates the demo from this generic engine.
 import demoPrompts from "../../config/demo-prompts.json";
@@ -70,23 +70,32 @@ export default function Dashboard() {
   // back to apps.json via a synthetic default entry.
   // Per-list route (/<listId>/dashboard) wins; ?list= is the legacy form.
   const listId = routeListId || searchParams.get("list");
-  const [dashboards, setDashboards] = useState([]);
+  // Manifest first, THEN the selected list's apps file — fetching a
+  // synthetic legacy entry before the manifest arrives would download
+  // the wrong (large) file and then the right one (profiling caught
+  // this double-download). manifestEntries: null=pending, []=none.
+  const [manifestEntries, setManifestEntries] = useState(null);
   useEffect(() => {
     let alive = true;
-    fetchManifest().then((m) => { if (alive && m) setDashboards(m); });
+    fetchManifest().then((m) => { if (alive) setManifestEntries(m || []); });
     return () => { alive = false; };
   }, []);
+  const dashboards = manifestEntries?.length ? manifestEntries : [];
   const activeEntry = useMemo(
-    () => pickDashboard(dashboards, listId), [dashboards, listId]);
-  const activeKey = `${activeEntry?.id || "default"}:${activeEntry?.data || ""}`;
+    () => (manifestEntries === null ? null : pickDashboard(manifestEntries, listId)),
+    [manifestEntries, listId]);
+  const activeKey = activeEntry
+    ? `${activeEntry.id}:${activeEntry.appsData || activeEntry.data || ""}`
+    : null;
   useEffect(() => {
+    if (!activeEntry) return;
     let alive = true;
     fetchApps(activeEntry)
       .then((d) => { if (alive) { setApps(d); setLoadedFor(activeKey); } })
       .catch(() => { if (alive) setLoadedFor(activeKey); });
     return () => { alive = false; };
   }, [activeEntry, activeKey]);
-  const loading = loadedFor !== activeKey;
+  const loading = !activeEntry || loadedFor !== activeKey;
 
   // Apps/reviews are per list: data loads only for the active entry
   // (activeEntry/listId above), never merged across lists.
@@ -113,7 +122,7 @@ export default function Dashboard() {
           case "name": return a.name || "";
           case "installs": return a.maxInstalls || a.minInstalls || 0;
           case "score": return a.score || 0;
-          case "reviews": return (a.reviews?.length || 0);
+          case "reviews": return a.summary?.reviewCount ?? a.reviews?.length ?? 0;
           case "state": return a.state || "";
           default: return 0;
         }
@@ -139,20 +148,17 @@ export default function Dashboard() {
   };
 
   const totalInstalls = useMemo(() => apps.reduce((s, a) => s + (a.maxInstalls || 0), 0), [apps]);
-  const totalReviews = useMemo(() => apps.reduce((s, a) => s + (a.reviews?.length || 0), 0), [apps]);
-
-  // Provenance for the active snapshot: reviews are a fetched sample, so we
-  // show how fresh it is (newest review date) rather than implying live totals.
-  const newestReviewDate = useMemo(() => {
-    let newest = null;
-    for (const a of apps) for (const r of a.reviews || []) {
-      if (r.date && (!newest || r.date > newest)) newest = r.date;
-    }
-    return newest ? new Date(newest).toLocaleDateString("en-IN", { year: "numeric", month: "short", day: "numeric" }) : null;
-  }, [apps]);
+  const totalReviews = useMemo(
+    () => apps.reduce((s, a) => s + (a.summary?.reviewCount ?? a.reviews?.length ?? 0), 0), [apps]);
 
   // List-level summary for the active list only (never merged across lists).
-  const listSummary = useMemo(() => summarizeApps(apps), [apps]);
+  // Prefer the manifest's precomputed summary (reviews are in Parquet and
+  // the dashboard must not download them); fall back to computing from
+  // loaded reviews / per-app summaries for legacy JSON deploys.
+  const listSummary = useMemo(
+    () => normalizeSummary(activeEntry?.summary) ?? summarizeApps(apps),
+    [activeEntry, apps]);
+  const newestReviewDate = listSummary?.newest ? prettyDate(listSummary.newest) : null;
   const listBase = activeEntry?.id && activeEntry.id !== "default" ? `/${activeEntry.id}` : "";
 
   if (loading) return (
@@ -297,7 +303,7 @@ export default function Dashboard() {
               <tbody>
                 {filtered.map((app) => {
                   const catColor = categoryColor(app.category, categories.indexOf(app.category));
-                  const reviewCount = app.reviews?.length || 0;
+                  const reviewCount = app.summary?.reviewCount ?? app.reviews?.length ?? 0;
                   const appSummary = summarizeApp(app);
                   const encLabel = app.dataEncrypted === false ? "❌" : app.dataEncrypted === true ? "✅" : "—";
                   return (
@@ -307,7 +313,7 @@ export default function Dashboard() {
                         style={{ borderColor: "rgba(255,255,255,0.04)" }}>
                         <td className="px-3 py-3">
                           <div className="flex items-center gap-2">
-                            {app.icon && <img src={app.icon} alt="" className="w-8 h-8 rounded-lg" onError={e => e.target.style.display = "none"} />}
+                            {app.icon && <img src={iconUrl(app.icon)} alt="" loading="lazy" decoding="async" className="w-8 h-8 rounded-lg" onError={e => e.target.style.display = "none"} />}
                             <div>
                               <div className="font-medium text-sm">{app.name || app.appId?.split(".").pop()}</div>
                               <div className="text-xs font-mono" style={{ color: theme.muted }}>{app.appId}</div>
