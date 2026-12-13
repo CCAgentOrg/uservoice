@@ -312,6 +312,33 @@ def list_summary(apps):
             **_date_range(reviews)}
 
 
+def auto_category(app):
+    """Deterministic auto-categorisation from name/developer/appId.
+
+    First match wins (order matters: agent/merchant surfaces before the
+    generic payment/bank buckets they often also match). The preset's
+    own category is preserved separately as presetCategory."""
+    text = " ".join(str(app.get(k) or "") for k in
+                    ("name", "appId", "developerEmail")).lower()
+    rules = [
+        ("Government", [".gov", "govt", "uidai", "nic.", "npci"]),
+        ("Merchant / Agent", ["merchant", "agent", "aeps", "aadhaar", "matm",
+                              "mitra", "paynearby", "spice money", "relipay",
+                              "payworld", "merchants", "business app", "for business"]),
+        ("Insurance", ["insurance", "policy", "assurance"]),
+        ("Investment", ["mutual fund", "stocks", "stock ", "shares", "demat",
+                        "invest", "sip", "gold", "trading", "broker"]),
+        ("Lending", ["loan", "lending", "emi", "bnpl", "pay later",
+                     "credit score", "instant loan"]),
+        ("Payments / UPI", ["upi", "wallet", "pay", "payment", "bharatpe"]),
+        ("Bank", ["bank", "banking"]),
+    ]
+    for label, keys in rules:
+        if any(k in text for k in keys):
+            return label
+    return "Fintech"
+
+
 def write_dashboard_outputs(apps, stem, public_dir):
     """Write one dashboard's published outputs under public/:
     <stem>-apps.json (app metadata + per-app summary, NO reviews — this
@@ -334,6 +361,8 @@ def write_dashboard_outputs(apps, stem, public_dir):
     apps_meta = []
     for a in apps:
         meta = {k: v for k, v in a.items() if k != "reviews"}
+        meta["presetCategory"] = meta.get("category")
+        meta["category"] = auto_category(meta)
         meta["summary"] = app_summary(a)
         old = prior_ai.get(a["appId"])
         if old:
@@ -517,7 +546,7 @@ def write_seo_files(entries, instance_cfg, public_dir, unique_app_count):
     <h1>{html.escape(e['title'])}</h1>
     <p>{html.escape(e.get('subtitle', ''))}</p>
     <p>{e.get('appCount', 0)} apps · {e.get('reviewCount', 0):,} fetched Google Play reviews
-    {f"· weighted rating {summary.get('weightedScore')}★ ({summary.get('totalRatings', 0):,} store ratings)" if summary.get('weightedScore') else ""}
+    {f"· weighted rating {summary.get('weightedScore')}★" if summary.get('weightedScore') else ""}
     {f"· newest review {summary.get('newest')}" if summary.get('newest') else ""}</p>
     <p>Top 1–2★ complaint themes: {html.escape(themes_txt)}</p>
     <ul>

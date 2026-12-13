@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
-import { APP_TITLE, theme } from "../config";
+import { APP_TITLE } from "../config";
+import ThemeCustomizer from "../components/ThemeCustomizer";
 import { fetchManifest } from "../data";
 
 // Instance landing page: one card per list (dashboard). Apps and reviews
@@ -12,7 +13,10 @@ function prettyDate(iso) {
   return Number.isNaN(d) ? null : d.toLocaleDateString("en-IN", { year: "numeric", month: "short", day: "numeric" });
 }
 
+import { useTheme } from "../theme";
+
 export default function Lists() {
+  const theme = useTheme();
   const [entries, setEntries] = useState(null); // null = loading
 
   useEffect(() => {
@@ -36,7 +40,13 @@ export default function Lists() {
   return (
     <main className="min-h-screen" style={{ background: theme.bg, color: theme.fg }}>
       <div className="max-w-7xl mx-auto px-4 py-10">
-        <h1 className="text-3xl font-bold tracking-tight" style={{ color: theme.fg }}>{APP_TITLE}</h1>
+        <div className="flex items-start justify-between gap-3">
+          <h1 className="text-3xl font-bold tracking-tight" style={{ color: theme.fg }}>{APP_TITLE}</h1>
+          <span className="flex gap-2 shrink-0">
+            <Link to="/search" className="px-3 py-1.5 rounded-full text-xs font-medium hover:opacity-90" style={{ background: theme.card, color: theme.muted, border: "1px solid rgba(255,255,255,0.06)" }}>Search</Link>
+            <ThemeCustomizer />
+          </span>
+        </div>
         <p className="mt-2 text-sm" style={{ color: theme.muted }}>
           Choose a list — apps and reviews are kept per list, in users&apos; own words.{" "}
           <Link to="/" className="hover:underline" style={{ color: theme.accent }}>Overall dashboard →</Link>

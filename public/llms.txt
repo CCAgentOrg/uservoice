@@ -1,27 +1,27 @@
 # UserVoice · CashlessConsumer
 
-> UserVoice is an open, static dashboard over Google Play reviews. This CashlessConsumer instance covers 6 review lists, 259 unique apps (272 app-listings) and 384,432 fetched reviews of Indian fintech apps, in users' own words, verbatim from Google Play.
+> UserVoice is an open, static dashboard over Google Play reviews. This CashlessConsumer instance covers 6 review lists, 165 unique apps (178 app-listings) and 342,938 fetched reviews of Indian fintech apps, in users' own words, verbatim from Google Play.
 
 ## Lists
 
-- [eRupee Voice](https://ccagentorg.github.io/uservoice/erupee/): What India says about its CBDC apps — 24 apps, 23,347 fetched reviews. [Apps](https://ccagentorg.github.io/uservoice/#/erupee/dashboard) · [Reviews list](https://ccagentorg.github.io/uservoice/#/erupee/reviews) · [Watch (TV)](https://ccagentorg.github.io/uservoice/#/erupee/watch)
-- [AePS Voice](https://ccagentorg.github.io/uservoice/aeps/): BHIM Aadhaar (AePS) apps from Indian banks, in users' own words — 48 apps, 25,134 fetched reviews. [Apps](https://ccagentorg.github.io/uservoice/#/aeps/dashboard) · [Reviews list](https://ccagentorg.github.io/uservoice/#/aeps/reviews) · [Watch (TV)](https://ccagentorg.github.io/uservoice/#/aeps/watch)
-- [UPI Voice](https://ccagentorg.github.io/uservoice/upi/): What India says about its UPI apps — 50 apps, 91,868 fetched reviews. [Apps](https://ccagentorg.github.io/uservoice/#/upi/dashboard) · [Reviews list](https://ccagentorg.github.io/uservoice/#/upi/reviews) · [Watch (TV)](https://ccagentorg.github.io/uservoice/#/upi/watch)
-- [Lending Voice](https://ccagentorg.github.io/uservoice/lending/): What borrowers say about loan apps in India — 50 apps, 100,000 fetched reviews. [Apps](https://ccagentorg.github.io/uservoice/#/lending/dashboard) · [Reviews list](https://ccagentorg.github.io/uservoice/#/lending/reviews) · [Watch (TV)](https://ccagentorg.github.io/uservoice/#/lending/watch)
-- [Investment Voice](https://ccagentorg.github.io/uservoice/investment/): What investors say about mutual-fund, stock and digital-gold apps — 50 apps, 95,645 fetched reviews. [Apps](https://ccagentorg.github.io/uservoice/#/investment/dashboard) · [Reviews list](https://ccagentorg.github.io/uservoice/#/investment/reviews) · [Watch (TV)](https://ccagentorg.github.io/uservoice/#/investment/watch)
-- [Insurance Voice](https://ccagentorg.github.io/uservoice/insurance/): What policyholders say about insurance apps in India — 50 apps, 48,438 fetched reviews. [Apps](https://ccagentorg.github.io/uservoice/#/insurance/dashboard) · [Reviews list](https://ccagentorg.github.io/uservoice/#/insurance/reviews) · [Watch (TV)](https://ccagentorg.github.io/uservoice/#/insurance/watch)
+- [eRupee](https://ccagentorg.github.io/uservoice/erupee/): What India says about its CBDC apps — 7 apps, 13,371 fetched reviews. [Apps](https://ccagentorg.github.io/uservoice/#/erupee/dashboard) · [Reviews list](https://ccagentorg.github.io/uservoice/#/erupee/reviews) · [Watch (TV)](https://ccagentorg.github.io/uservoice/#/erupee/watch)
+- [AePS](https://ccagentorg.github.io/uservoice/aeps/): BHIM Aadhaar (AePS) apps from Indian banks, in users' own words — 6 apps, 12,000 fetched reviews. [Apps](https://ccagentorg.github.io/uservoice/#/aeps/dashboard) · [Reviews list](https://ccagentorg.github.io/uservoice/#/aeps/reviews) · [Watch (TV)](https://ccagentorg.github.io/uservoice/#/aeps/watch)
+- [UPI](https://ccagentorg.github.io/uservoice/upi/): What India says about its UPI apps — 44 apps, 85,915 fetched reviews. [Apps](https://ccagentorg.github.io/uservoice/#/upi/dashboard) · [Reviews list](https://ccagentorg.github.io/uservoice/#/upi/reviews) · [Watch (TV)](https://ccagentorg.github.io/uservoice/#/upi/watch)
+- [Lending](https://ccagentorg.github.io/uservoice/lending/): What borrowers say about loan apps in India — 50 apps, 100,000 fetched reviews. [Apps](https://ccagentorg.github.io/uservoice/#/lending/dashboard) · [Reviews list](https://ccagentorg.github.io/uservoice/#/lending/reviews) · [Watch (TV)](https://ccagentorg.github.io/uservoice/#/lending/watch)
+- [Investment](https://ccagentorg.github.io/uservoice/investment/): What investors say about mutual-fund, stock and digital-gold apps — 50 apps, 95,645 fetched reviews. [Apps](https://ccagentorg.github.io/uservoice/#/investment/dashboard) · [Reviews list](https://ccagentorg.github.io/uservoice/#/investment/reviews) · [Watch (TV)](https://ccagentorg.github.io/uservoice/#/investment/watch)
+- [Insurance](https://ccagentorg.github.io/uservoice/insurance/): What policyholders say about insurance apps in India — 21 apps, 36,007 fetched reviews. [Apps](https://ccagentorg.github.io/uservoice/#/insurance/dashboard) · [Reviews list](https://ccagentorg.github.io/uservoice/#/insurance/reviews) · [Watch (TV)](https://ccagentorg.github.io/uservoice/#/insurance/watch)
 
 ## Data
 
 - [Instance overall dashboard](https://ccagentorg.github.io/uservoice/#/)
 - [Lists index](https://ccagentorg.github.io/uservoice/#/lists)
 - [Manifest (all lists + summaries)](https://ccagentorg.github.io/uservoice/dashboards.json)
-- eRupee Voice data: [apps metadata](https://ccagentorg.github.io/uservoice/data/erupee-apps.json) · [reviews Parquet dir](https://ccagentorg.github.io/uservoice/data/erupee/)
-- AePS Voice data: [apps metadata](https://ccagentorg.github.io/uservoice/data/aeps-apps.json) · [reviews Parquet dir](https://ccagentorg.github.io/uservoice/data/aeps/)
-- UPI Voice data: [apps metadata](https://ccagentorg.github.io/uservoice/data/upi-apps.json) · [reviews Parquet dir](https://ccagentorg.github.io/uservoice/data/upi/)
-- Lending Voice data: [apps metadata](https://ccagentorg.github.io/uservoice/data/lending-apps.json) · [reviews Parquet dir](https://ccagentorg.github.io/uservoice/data/lending/)
-- Investment Voice data: [apps metadata](https://ccagentorg.github.io/uservoice/data/investment-apps.json) · [reviews Parquet dir](https://ccagentorg.github.io/uservoice/data/investment/)
-- Insurance Voice data: [apps metadata](https://ccagentorg.github.io/uservoice/data/insurance-apps.json) · [reviews Parquet dir](https://ccagentorg.github.io/uservoice/data/insurance/)
+- eRupee data: [apps metadata](https://ccagentorg.github.io/uservoice/data/erupee-apps.json) · [reviews Parquet dir](https://ccagentorg.github.io/uservoice/data/erupee/)
+- AePS data: [apps metadata](https://ccagentorg.github.io/uservoice/data/aeps-apps.json) · [reviews Parquet dir](https://ccagentorg.github.io/uservoice/data/aeps/)
+- UPI data: [apps metadata](https://ccagentorg.github.io/uservoice/data/upi-apps.json) · [reviews Parquet dir](https://ccagentorg.github.io/uservoice/data/upi/)
+- Lending data: [apps metadata](https://ccagentorg.github.io/uservoice/data/lending-apps.json) · [reviews Parquet dir](https://ccagentorg.github.io/uservoice/data/lending/)
+- Investment data: [apps metadata](https://ccagentorg.github.io/uservoice/data/investment-apps.json) · [reviews Parquet dir](https://ccagentorg.github.io/uservoice/data/investment/)
+- Insurance data: [apps metadata](https://ccagentorg.github.io/uservoice/data/insurance-apps.json) · [reviews Parquet dir](https://ccagentorg.github.io/uservoice/data/insurance/)
 
 ## Method
 

@@ -1,9 +1,10 @@
 import { useState, useEffect, useMemo, useRef } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import { Search, Star } from "lucide-react";
-import { APP_TITLE, theme } from "../config";
+import { APP_TITLE } from "../config";
 import { fetchAppReviews, fetchApps, fetchManifest, pickDashboard } from "../data";
 import { prettyDate } from "../summary";
+import ThemeCustomizer from "../components/ThemeCustomizer";
 
 // Reviews LIST view (vs. Watch = TV rotator): fetched reviews in this
 // list as rows, with text search, app + score filters, and sorting.
@@ -23,7 +24,10 @@ function Stars({ score }) {
   );
 }
 
+import { useTheme } from "../theme";
+
 export default function ReviewsList() {
+  const theme = useTheme();
   const [searchParams, setSearchParams] = useSearchParams();
   const { listId: routeListId } = useParams();
   const listId = routeListId || searchParams.get("list");
@@ -193,6 +197,7 @@ export default function ReviewsList() {
           <Link to={`${base}/dashboard`} className="hover:underline" style={{ color: theme.muted }}>← {entry?.title || APP_TITLE} apps</Link>
           <Link to={`${base}/watch${appFilter !== "all" ? `?app=${appFilter}` : ""}`} className="hover:underline px-3 py-1 rounded-full" style={{ background: theme.card, color: theme.accent, border: "1px solid rgba(255,255,255,0.06)" }}>▶ Watch (TV)</Link>
           <Link to="/lists" className="hover:underline" style={{ color: theme.muted }}>All lists</Link>
+          <span className="ml-auto"><ThemeCustomizer /></span>
         </div>
 
         <h1 className="mt-4 text-2xl font-bold tracking-tight">

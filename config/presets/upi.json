@@ -1,5 +1,5 @@
 {
-  "_comment": "UserVoice preset: UPI Voice \u2014 UPI apps from the inventory (title/query contains upi), ranked by installs, top 50. Source: banking-apps-india inventory (data/expansion/universe.json); installs from inventory or gplayapi metadata. Source=scraper so --all-reviews paginates past the deployed gplayapi 500/app ceiling.",
+  "_comment": "UserVoice preset: UPI \u2014 UPI apps from the inventory (title/query contains upi), ranked by installs, top 50. Source: banking-apps-india inventory (data/expansion/universe.json); installs from inventory or gplayapi metadata. Source=scraper so --all-reviews paginates past the deployed gplayapi 500/app ceiling.",
   "source": "scraper",
   "apps": [
     {
@@ -177,30 +177,6 @@
     {
       "appId": "com.lcode.ucoupi",
       "category": "bank"
-    },
-    {
-      "appId": "com.yesbank.yespaynext",
-      "category": "bank"
-    },
-    {
-      "appId": "omnicash.rio.app",
-      "category": "fintech"
-    },
-    {
-      "appId": "com.canarabank.voucher",
-      "category": "bank"
-    },
-    {
-      "appId": "in.jodo.collect.collect",
-      "category": "fintech"
-    },
-    {
-      "appId": "com.sib.mpos",
-      "category": "bank"
-    },
-    {
-      "appId": "com.livquik.app",
-      "category": "fintech"
     }
   ]
 }

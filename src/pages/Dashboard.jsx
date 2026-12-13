@@ -2,9 +2,10 @@ import { useState, useEffect, useMemo } from "react";
 import { Search, ArrowUpDown, Star, Smartphone, Download, MessageSquare, ExternalLink, Copy, Check } from "lucide-react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import React from "react";
-import { APP_TITLE, theme, categoryColor, prettifyCategory } from "../config";
+import { APP_TITLE, categoryColor, prettifyCategory } from "../config";
 import { fetchApps, fetchManifest, iconUrl, pickDashboard } from "../data";
 import { normalizeSummary, prettyDate, summarizeApp, summarizeApps } from "../summary";
+import ThemeCustomizer from "../components/ThemeCustomizer";
 // Demo instances are data (config/demo-prompts.json): title, blurb and the
 // 1-click agent prompt that recreates the demo from this generic engine.
 import demoPrompts from "../../config/demo-prompts.json";
@@ -31,7 +32,10 @@ function ScoreBar({ score }) {
   );
 }
 
+import { useTheme } from "../theme";
+
 export default function Dashboard() {
+  const theme = useTheme();
   const [apps, setApps] = useState([]);
   // Which dashboard's data is currently loaded (derived loading state:
   // while switching dashboards the previously loaded data is stale).
@@ -194,6 +198,10 @@ export default function Dashboard() {
                 </Link>
               </>
             )}
+            <Link to={listBase ? `/search?list=${activeEntry.id}` : "/search"} className="text-xs hover:underline px-3 py-1 rounded-full" style={{ background: theme.card, color: theme.muted, border: "1px solid rgba(255,255,255,0.06)" }}>
+              Search
+            </Link>
+            <ThemeCustomizer />
           </p>
           <p className="mt-2 text-[11px]" style={{ color: theme.muted }}>
             Reviews as posted on Google Play, fetched into a static snapshot
@@ -228,10 +236,6 @@ export default function Dashboard() {
             <div>
               <div className="text-2xl font-bold" style={{ color: theme.accent }}>{listSummary.weightedScore ? listSummary.weightedScore.toFixed(2) + "★" : "—"}</div>
               <div className="text-[11px]" style={{ color: theme.muted }}>weighted rating (by rating totals)</div>
-            </div>
-            <div>
-              <div className="text-2xl font-bold">{listSummary.totalRatings.toLocaleString()}</div>
-              <div className="text-[11px]" style={{ color: theme.muted }}>total ratings (store metadata)</div>
             </div>
             <div>
               <div className="text-2xl font-bold">{listSummary.reviewCount.toLocaleString()}</div>

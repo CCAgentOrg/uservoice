@@ -1,5 +1,5 @@
 {
-  "_comment": "UserVoice preset: Lending Voice \u2014 Lending apps from the inventory (title contains loan or query=emi), ranked by installs, top 50. Source: banking-apps-india inventory (data/expansion/universe.json); installs from inventory or gplayapi metadata. Source=scraper so --all-reviews paginates past the deployed gplayapi 500/app ceiling.",
+  "_comment": "UserVoice preset: Lending \u2014 Lending apps from the inventory (title contains loan or query=emi), ranked by installs, top 50. Source: banking-apps-india inventory (data/expansion/universe.json); installs from inventory or gplayapi metadata. Source=scraper so --all-reviews paginates past the deployed gplayapi 500/app ceiling.",
   "source": "scraper",
   "apps": [
     {

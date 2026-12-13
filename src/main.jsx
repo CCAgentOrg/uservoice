@@ -7,6 +7,7 @@ import InstanceDashboard from './pages/InstanceDashboard'
 import Dashboard from './pages/Dashboard'
 import ReviewsList from './pages/ReviewsList'
 import Reviews from './pages/Reviews'
+import Search from './pages/Search'
 
 // HashRouter: the built site is static and may be served from a sub-path
 // (e.g. GitHub Pages), where BrowserRouter deep links would 404.
@@ -26,6 +27,7 @@ createRoot(document.getElementById('root')).render(
       <Routes>
         <Route path="/" element={<InstanceDashboard />} />
         <Route path="/lists" element={<Lists />} />
+        <Route path="/search" element={<Search />} />
         <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/reviews-list" element={<ReviewsList />} />
         <Route path="/reviews" element={<Reviews />} />

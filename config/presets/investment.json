@@ -1,5 +1,5 @@
 {
-  "_comment": "UserVoice preset: Investment Voice \u2014 Investment apps from the inventory (query in mutual fund/stock market/digital gold), ranked by installs, top 50. Source: banking-apps-india inventory (data/expansion/universe.json); installs from inventory or gplayapi metadata. Source=scraper so --all-reviews paginates past the deployed gplayapi 500/app ceiling.",
+  "_comment": "UserVoice preset: Investment \u2014 Investment apps from the inventory (query in mutual fund/stock market/digital gold), ranked by installs, top 50. Source: banking-apps-india inventory (data/expansion/universe.json); installs from inventory or gplayapi metadata. Source=scraper so --all-reviews paginates past the deployed gplayapi 500/app ceiling.",
   "source": "scraper",
   "apps": [
     {

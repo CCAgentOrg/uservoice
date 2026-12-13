@@ -1,7 +1,8 @@
 import { useState, useEffect, useMemo } from "react";
 import { Link } from "react-router-dom";
 import { Smartphone } from "lucide-react";
-import { APP_TITLE, theme } from "../config";
+import { APP_TITLE } from "../config";
+import ThemeCustomizer from "../components/ThemeCustomizer";
 import { fetchApps, fetchManifest, pickDashboard } from "../data";
 import { normalizeSummary, prettyDate, summarizeApps } from "../summary";
 
@@ -12,7 +13,10 @@ import { normalizeSummary, prettyDate, summarizeApps } from "../summary";
 // under /<listId>/…; this page never merges review rows across lists.
 // Legacy single-file deploys (no manifest) fall back to summarizing the
 // one published list.
+import { useTheme } from "../theme";
+
 export default function InstanceDashboard() {
+  const theme = useTheme();
   const [manifest, setManifest] = useState(null); // null=loading, false=none
   const [legacySummary, setLegacySummary] = useState(null);
 
@@ -81,10 +85,16 @@ export default function InstanceDashboard() {
   return (
     <main className="min-h-screen" style={{ background: theme.bg, color: theme.fg }}>
       <div className="max-w-7xl mx-auto px-4 py-6">
-        <h1 className="text-3xl font-bold tracking-tight flex items-center gap-3">
-          <Smartphone className="inline" size={28} style={{ color: theme.accent }} />
-          {APP_TITLE}
-        </h1>
+        <div className="flex items-start justify-between gap-3">
+          <h1 className="text-3xl font-bold tracking-tight flex items-center gap-3">
+            <Smartphone className="inline" size={28} style={{ color: theme.accent }} />
+            {APP_TITLE}
+          </h1>
+          <span className="flex gap-2 shrink-0">
+            <Link to="/search" className="px-3 py-1.5 rounded-full text-xs font-medium hover:opacity-90" style={{ background: theme.card, color: theme.muted, border: "1px solid rgba(255,255,255,0.06)" }}>Search</Link>
+            <ThemeCustomizer />
+          </span>
+        </div>
         <p className="mt-1 text-sm" style={{ color: theme.muted }}>
           Overall instance dashboard — totals across all lists. Apps and reviews stay per list;
           drill into a list for its apps, reviews list, and TV watch view.
@@ -103,10 +113,6 @@ export default function InstanceDashboard() {
             <div>
               <div className="text-3xl font-bold">{agg.reviews.toLocaleString()}</div>
               <div className="text-[11px]" style={{ color: theme.muted }}>fetched reviews (all lists)</div>
-            </div>
-            <div>
-              <div className="text-3xl font-bold">{agg.ratings.toLocaleString()}</div>
-              <div className="text-[11px]" style={{ color: theme.muted }}>total store ratings</div>
             </div>
             <div>
               <div className="text-3xl font-bold">{agg.lists}</div>

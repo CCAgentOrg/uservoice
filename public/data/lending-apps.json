@@ -3,7 +3,7 @@
   "appId": "com.phonepe.app",
   "name": "PhonePe UPI, Personal Loan App",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "1,000,000,000+",
   "minInstalls": 1000000000,
   "maxInstalls": null,
@@ -45,13 +45,14 @@
   },
   "aiSummary": "Users praise the app for providing financial freedom and convenience in everyday tasks like sending and receiving money, paying bills, and making mobile recharges through a fast, user-friendly, and reliable interface. Conversely, the main complaints and failure modes involve unresponsive or nonexistent customer support, missing or deleted transaction histories, delayed or pending payments, failed transactions where money is still deducted, and safety or transparency issues with bank transfers and wrong recipients. Users typically rely on the app for daily digital payments and financial management. Notably, the store rating is a high 4.4 out of 5 stars based on over 14 million ratings, and the sampled reviews reflect this positive sentiment with a large majority of five-star ratings alongside a minority of one-star complaints.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.myairtelapp",
   "name": "Airtel: Recharge, Bank & Loans",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "500,000,000+",
   "minInstalls": 500000000,
   "maxInstalls": null,
@@ -93,13 +94,14 @@
   },
   "aiSummary": "Users praise the app and network for offering good 4G and 5G speeds, reliable connectivity, and unlimited data plans that help with tasks like online studying. However, the sampled reviews show a notably poor overall sentiment with a low average rating driven largely by a high volume of one-star reviews. The primary complaints focus on terrible overall service, unresponsive or unhelpful customer support, and slow, glitchy app performance alongside unstable Wi-Fi and mobile internet connections. Users rely on the app and network for managing telecom services, internet data plans, and banking details, but frequently express frustration over unresolved technical issues and unwanted billing notifications after disconnection.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.whizdm.moneyview.loans",
   "name": "Moneyview: UPI, Personal Loans",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "maxInstalls": null,
@@ -141,13 +143,14 @@
   },
   "aiSummary": "Based on the provided sample, users praise the app for faster loan disbursals and for providing financial support and approving loans even for individuals with lower CIBIL scores. However, the main complaints and failure modes include unresponsive customer support, delays where loan amounts are debited or stuck in processing without being credited, technical bugs such as app crashes and screen overlay payment errors, and verification issues with selfie steps. Users also report dissatisfaction with high interest rates, processing and foreclosure fees, hidden charges, and delayed loan approvals or status updates even after timely EMI repayments. The recurring context shows that users turn to the app during financial emergencies to secure personal loans. The rating pattern is notable for being generally positive overall—averaging around 4.47 stars in the sample with a high volume of 5-star ratings—while still containing a distinct group of 1-star reviews detailing severe service and technical frustrations.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "org.altruist.BajajExperia",
   "name": "Bajaj Finance: EMI, Loan & UPI",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "maxInstalls": null,
@@ -189,13 +192,14 @@
   },
   "aiSummary": "The sampled store data shows a high overall average of about 4.56 stars with predominantly five-star ratings, though a notable group of users left one-star reviews. Users praise the app for providing small financial support, fast loan approvals above one lakh, and affordability when payments are clear. The main complaints and failure modes include slow performance with blank loading screens and freezing, unresponsive customer support, unexpected or hidden ECS charges, and frustrating technical issues when trying to view loan details or check application statuses. Customers primarily use the application to manage personal loans, check loan records and availability of goods, handle EMI payments, and utilize financial services.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.kreditbee.android",
   "name": "KreditBee: Personal Loans, UPI",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "maxInstalls": null,
@@ -237,13 +241,14 @@
   },
   "aiSummary": "Users generally give the app high praise for its fast, smooth, and user-friendly loan application process, timely approvals, and transparent services, reflected in an overall average of over 4.6 stars in the sampled reviews. Conversely, the main complaints focus on unprofessional lending practices, unresponsive customer support, blocked or locked wallets, and predatory collection behavior, such as rude or threatening recovery tactics toward borrowers and their family members. Additional failure modes include unexpected drops in loan eligibility or credit limit offers after clearing previous loans, and issues regarding incorrect MSME certificate registrations. Users rely on the platform primarily to secure personal loans and manage loan repayment tenures, though some report severe distress when payments are delayed due to emergencies.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.mobikwik_new",
   "name": "MobiKwik: Loans, UPI & Wallet",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "maxInstalls": null,
@@ -285,13 +290,14 @@
   },
   "aiSummary": "Users appreciate the app for its user-friendly interface and the ability to maintain a digital wallet without a bank account. However, the overall rating is polarized, with a significant number of one-star reviews highlighting frustration over unresponsive customer support, unexplained account or wallet blocks, and failed referral rewards. Common technical complaints include issues with SMS verification, aggressive security alerts that flag legitimate software, and the limited utility of the Supercash reward system. Users frequently express dissatisfaction with investment returns and the lack of specific features like UPI fingerprint authentication or UPI Lite.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.phonepe.app.business",
   "name": "PhonePe Business UPI, Loan App",
   "state": null,
-  "category": "fintech",
+  "category": "Merchant / Agent",
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "maxInstalls": null,
@@ -333,13 +339,14 @@
   },
   "aiSummary": "Users primarily utilize the PhonePe Business app for merchant payment collection and managing business transactions. While some appreciate the platform for its ease of use and transparency in money transfers, the overall sentiment is heavily negative, reflected by a low average rating of 2.45 stars in the sample compared to the store's higher lifetime average. The most frequent complaints center on unresponsive customer support, hidden or unexpected monthly charges for hardware like smart speakers and POS machines, and persistent issues with the KYC and onboarding process. Additionally, merchants express frustration over loan application failures that negatively impact their credit scores and report technical glitches that hinder their daily business operations.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.fastbanking",
   "name": "Kissht: Instant Personal Loans",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "maxInstalls": null,
@@ -381,13 +388,14 @@
   },
   "aiSummary": "Based on the sampled data, users who praise the app highlight its smooth, quick, and efficient application process that delivers fast loan approvals and funds hitting accounts sooner than expected, with some noting clear terms and helpful support for specific issues. Conversely, main complaints focus on terrible overall experiences, unresponsive support, delayed loan disbursements, and unexpected charges such as high interest rates, late interest, and EMI bounce penalties. Users also report aggressive recovery tactics when missing payments, poorly managed e-mandate and payment options, and an inability to cancel pending applications. Customers use the app for instant personal loans during financial needs. The rating pattern is notable for being heavily skewed toward five-star ratings out",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.ideopay.user",
   "name": "RING by Kissht: Personal Loan",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "maxInstalls": null,
@@ -429,13 +437,14 @@
   },
   "aiSummary": "Users who praise the app highlight its fast, digital, and hassle-free onboarding and KYC process, noting that loan approvals and disbursements can occur within minutes. Conversely, negative reviews frequently label the app as fraudulent, citing issues such as failure to approve loans after login, unexpected charges for services like CIBIL score improvements, and difficulties with payment history reconciliation. While the overall store rating is exceptionally high at 4.8, a small but vocal segment of users expresses strong distrust, warning others against using the service due to perceived financial risks. The app is primarily used by individuals seeking quick personal loans, with some users reporting that the platform is understanding of their specific repayment circumstances.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.balancehero.truebalance",
   "name": "True Balance - Loan App & UPI",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "maxInstalls": null,
@@ -477,13 +486,14 @@
   },
   "aiSummary": "The overall sentiment in the sampled reviews is largely positive, reflected in a high average sample rating of about 4.49 stars alongside the store's 4.65 rating. Users who praise the app highlight its quick, seamless payment processes and its usefulness during peak times or for obtaining multiple loans when repaid on time. However, the main complaints focus on poor or unresponsive customer service, unexpected loan denials or failure to increase credit limits after full or early repayments, high interest rates and fees, and issues with automatic or duplicate EMI deductions. Customers use the app as a fintech platform to secure and repay personal loans, though some express frustration over broken promises regarding higher loan limits after closing previous balances.",
   "aiSummaryProvider": "gemini:gemini-2.5-flash",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.branch_international.branch.branch_demo_android",
   "name": "Branch Instant Personal Loan",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "maxInstalls": null,
@@ -525,13 +535,14 @@
   },
   "aiSummary": "Based on the provided review sample, users with positive experiences praise the clear procedure requiring just a mobile number, PAN card, and Aadhaar card for quick verification, with some noting that past loans were credited smoothly and on time. However, the sample shows a notable polarization with a high number of one-star ratings alongside the five-star reviews. The main complaints center on unresponsive customer support, delayed or missing disbursements where loan statuses show as in progress or disbursed without funds reaching bank accounts, and automated AI systems repeatedly calling and threatening legal notice despite payments already being made. Additionally, users report issues with ballooning outstanding repayment amounts during financial difficulties, and returning users express frustration over suddenly becoming ineligible for new loans despite maintaining good repayment histories.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.mpokket.app",
   "name": "mPokket: Instant Loan App",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "maxInstalls": null,
@@ -573,13 +584,14 @@
   },
   "aiSummary": "Users generally praise mPokket for providing quick access to small loans, making it a convenient financial resource for students and young professionals during emergencies. However, the app faces significant criticism regarding high interest rates, excessive penalty charges, and a lack of responsive customer support. Many long-term users express frustration over stagnant or reduced credit limits despite maintaining good repayment histories, as well as difficulties in managing or canceling automatic payment mandates. While the app maintains a high overall store rating, the review distribution shows a notable polarization, with a substantial number of one-star ratings highlighting issues with account blocking and technical errors.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.csam.icici.bank.imobile",
   "name": "iMobile: Loan, Cards & Banking",
   "state": null,
-  "category": "bank",
+  "category": "Lending",
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "maxInstalls": null,
@@ -621,13 +633,14 @@
   },
   "aiSummary": "Users generally appreciate the app for its utility in managing credit cards and tracking payments, with many long-term customers finding it helpful for banking tasks. However, the app suffers from a polarized rating distribution, as evidenced by a high volume of one-star reviews that frequently cite poor performance, glitches, and unresponsive customer support. Common technical complaints include issues with dark mode visibility, forced app closures, and confusing navigation regarding payment receipts and autopay status. Users also express frustration over mandatory Android version upgrades and security concerns regarding unauthorized transactions.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "bank"
  },
  {
   "appId": "app.oolka.com",
   "name": "Oolka AI: Credit Score & Loans",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -669,13 +682,14 @@
   },
   "aiSummary": "Users generally praise the app for its user-friendly interface and helpful customer support, with many reviewers expressing satisfaction with the convenience of having financial information in one place. However, significant complaints center on privacy concerns regarding the requirement to provide PAN card details and subscription fees before accessing credit scores. Some users report negative experiences involving unauthorized payments, persistent marketing calls, and a lack of effective resolution from support when issues arise. The app appears to be used primarily by individuals seeking to manage credit scores and loan information, though the high overall rating contrasts with specific reports of technical glitches and perceived fraudulent activity.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "in.rebase.app",
   "name": "Olyv: Loans & Credit Score",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -717,13 +731,14 @@
   },
   "aiSummary": "Users generally praise Olyv for its quick loan disbursal, low interest rates, and the availability of discounts for first-time borrowers. However, the app faces significant criticism regarding unresponsive customer support and failures to disburse approved loan amounts within promised timeframes. Some users also report technical issues such as duplicate EMI charges or difficulties reapplying for new loans after clearing previous ones. While many users utilize the platform for urgent, small-scale financial needs, the high volume of one-star reviews highlights a notable polarization between satisfied repeat customers and those experiencing unresolved transaction delays.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.ltfs.d2c",
   "name": "L&T Finance : PLANET Loan App",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -765,13 +780,14 @@
   },
   "aiSummary": "The L&T Finance PLANET app maintains a high average rating of 4.64 stars, with the vast majority of users awarding it five stars for its quick loan disbursement, efficient service, and straightforward interface. Conversely, dissatisfied users frequently label the experience as poor, citing unresponsive customer support, rude interactions with staff, and a lack of transparency regarding loan details and additional charges. Common complaints include frustration over EMI bounce fees, aggressive collection reminders, and technical issues such as inaccurate loan status displays. Users primarily utilize the platform for vehicle financing and personal loans, though some note a lack of features like foreclosure or part-payment options.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.flexsalary",
   "name": "FlexSalary Instant Loan App",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -813,13 +829,14 @@
   },
   "aiSummary": "Users generally appreciate the app for its ability to provide quick financial assistance during emergencies, with some reporting fast loan approvals. However, the app has a polarized rating distribution, with a significant number of one-star reviews highlighting issues like unresponsive customer support, technical failures during the e-mandate process, and instances where funds were debited but not credited. Common complaints also include high interest rates, aggressive marketing through excessive SMS and unsolicited calls, and difficulties with loan foreclosure. Users often turn to this app for urgent monetary needs, but many express frustration over poor communication and perceived lack of transparency regarding billing and repayment.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.finance.loan.emicalculator",
   "name": "EMI Calculator: Calculate Loan",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -861,13 +878,14 @@
   },
   "aiSummary": "Users generally appreciate the app for its ability to calculate EMIs, compare loans, and provide helpful investment tools. However, the overall experience is significantly hampered by an excessive volume of advertisements that often trigger upon clicking buttons or navigating the interface. Many long-term users have expressed frustration with recent updates, citing a difficult new design, the removal of previously available features like principal balance tracking, and the introduction of subscription fees. The app appears to be used by individuals for financial planning, though some users find the frequent interruptions and technical glitches make it nearly unusable in professional or client-facing settings. While the store rating remains high at 4.6, the sample data shows a polarized distribution with a notable number of one-star reviews centered on these usability and monetization concerns.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.lendingplate",
   "name": "lendingplate Personal Loan App",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -909,13 +927,14 @@
   },
   "aiSummary": "The app maintains a high average rating of 4.56 stars, with the vast majority of users providing 5-star feedback. Satisfied customers frequently use the platform to fund personal milestones, educational courses, or household purchases when traditional bank loans are inaccessible. Conversely, negative reviews highlight significant frustration regarding high interest rates, excessive processing fees, and unprofessional conduct by recovery agents. Other common failure modes include technical glitches during the e-sign or verification process, unresponsive customer support, and reports of funds being debited without proper credit.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.hdbfs.myportal",
   "name": "HDB OnTheGo: Personal Loan App",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -957,13 +976,14 @@
   },
   "aiSummary": "Users generally praise the app for its quick and smooth loan application process, with some customers reporting approvals in as little as five minutes. However, the app holds a polarized rating distribution, as many users report significant frustrations with technical glitches, login failures, and unresponsive customer support. Common complaints involve misleading information regarding interest rates, unexpected charges, and aggressive recovery practices that do not align with the terms initially presented by staff. The app is primarily used for managing personal, two-wheeler, and mobile loans, though users frequently express concerns over a lack of transparency regarding hidden fees and repayment schedules.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.citrus.citruspay",
   "name": "LazyPay: Loan App & Pay Later",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -1005,13 +1025,14 @@
   },
   "aiSummary": "Users appreciate the app for its convenient one-tap checkout and its utility in managing daily expenses for services like Zomato and grocery platforms. However, the app faces significant criticism, reflected in a polarized rating distribution where nearly 40 percent of sampled reviews are one-star, driven by reports of unresponsive customer support and blocked accounts. Common complaints include unauthorized loan activations, unexpected impacts on CIBIL credit scores, and issues with payment processing or billing cycles. Users typically rely on the app for small-scale credit limits and express loans, though many express frustration over security concerns and perceived unethical practices regarding repayment reporting.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.rupeeredee.app",
   "name": "RupeeRedee - Personal Loan App",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -1053,13 +1074,14 @@
   },
   "aiSummary": "Users who rate the app highly often describe it as a helpful resource during financial emergencies and appreciate its speed and reliability in providing loans. However, the app has a polarized rating distribution, with a significant number of one-star reviews highlighting severe frustrations. The most frequent complaints involve loans being approved without the funds actually being credited to the user's account, alongside reports of unresponsive customer support and high penalty charges for late payments. Users also express concerns regarding high interest rates and difficulties in obtaining an NOC after repayment, with some noting that the app occasionally fails to log them in or process auto-payments correctly.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.earlysalary.android",
   "name": "Fibe: Instant Personal Loan",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -1101,13 +1123,14 @@
   },
   "aiSummary": "Users generally praise the app for its clean, intuitive interface, smooth KYC process, and the speed at which funds are credited to their accounts. While the overall rating is high, a significant portion of negative feedback centers on unprofessional behavior, alleged harassment by recovery agents, and concerns regarding data privacy. Some users report frustration with customer support, unexpected daily charges, and issues with the auto-debit or disbursement process. The app is primarily used by salaried individuals seeking quick access to personal loans and credit facilities.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.pocketly",
   "name": "Pocketly Instant Personal Loan",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -1149,13 +1172,14 @@
   },
   "aiSummary": "Users generally praise the app for providing quick access to funds during financial emergencies and for increasing credit limits after timely repayments. However, the app receives a notable number of negative reviews from users who experience sudden loan rejections or restricted credit limits despite maintaining a perfect repayment history. Common complaints include unresponsive customer support, technical issues with transaction processing, and frustration over unexpected policy changes during the disbursement stage. Many users appear to rely on the service for urgent personal or medical expenses, leading to significant dissatisfaction when the promised funds are not delivered at the final step.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.zype.mobile",
   "name": "Zype Instant Personal Loan App",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -1197,13 +1221,14 @@
   },
   "aiSummary": "Users frequently praise Zype for its smooth, user-friendly interface and the speed of its loan disbursement process, often describing it as a reliable solution for financial emergencies. Conversely, the primary complaints center on the aggressive and unprofessional behavior of the collection team, including reports of harassment toward borrowers and their contacts. Other significant failure modes involve unresponsive customer support and technical issues regarding the accurate reflection of payments or loan foreclosures. While the app maintains a high overall rating, the negative feedback highlights a stark divide between those who value the quick access to funds and those who experience distress due to rigid collection practices and poor service communication.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.portal.hcin",
   "name": "Home Credit: Personal Loan App",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -1245,13 +1270,14 @@
   },
   "aiSummary": "Users appreciate the app for its accessibility, noting that it provides easy loan approvals for first-time borrowers with minimal documentation and does not strictly require a high credit score. Conversely, the primary complaints center on unresponsive customer support, with users frequently reporting that emails and calls fail to resolve issues regarding blocked accounts, delayed loan disbursements, or payment settlement errors. Some users also express frustration over high interest rates and aggressive collection tactics during personal hardships. The app maintains a generally positive rating, though the significant number of one-star reviews highlights a recurring pattern of dissatisfaction with the company's communication and administrative processes.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.innofinsolutions.instamoney",
   "name": "Instant Loan App - InstaMoney",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -1293,13 +1319,14 @@
   },
   "aiSummary": "Users who have a positive experience with the app appreciate the convenience of obtaining loans during financial emergencies and find the interface clear for navigating loan information. However, the app has a polarized rating distribution, with a significant number of one-star reviews highlighting serious concerns regarding upfront processing fees that are charged even when loan applications are subsequently rejected. Many users report frustration with unresponsive customer support and a lack of clear channels to resolve issues like account updates or missing funds. The app is primarily used by individuals seeking quick access to credit, but many report feeling misled by the application process and the high cost of service fees.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "in.hanafintech",
   "name": "PayRupik Instant Personal Loan",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -1341,13 +1368,14 @@
   },
   "aiSummary": "Users frequently praise the app for its fast loan disbursal and its utility during financial emergencies, with some noting the availability of multilingual customer support. Conversely, negative reviews highlight aggressive collection practices, including harassment of contacts, and complaints regarding hidden fees, high interest rates, and short repayment windows. Many users express frustration over sudden loan application rejections despite having a history of timely repayments. The app is primarily used for quick access to personal funds, and while it maintains a high average rating, the review distribution shows a significant polarization between satisfied customers and those reporting severe service issues.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.nirafinance.customer",
   "name": "NIRA Instant Personal Loan App",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -1389,13 +1417,14 @@
   },
   "aiSummary": "Users who rate the NIRA app highly praise its quick loan disbursement process and its effectiveness in helping them manage or improve their credit scores. Conversely, negative reviews frequently highlight significant technical failures, particularly regarding the app's payment portal, which prevents users from repaying EMIs on time. Many dissatisfied customers report that auto-debit systems fail to trigger, leading to frustration when they are subsequently penalized for late payments despite their attempts to resolve the issue. Support responsiveness is a recurring point of contention, with users expressing difficulty in reaching the team via email or WhatsApp to address these technical glitches. The app is often used by individuals seeking urgent financial assistance for personal or medical needs, though some users report being stuck in the application process without clear feedback on their status.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.fatakpay",
   "name": "FatakPay: Loans & Insurance",
   "state": null,
-  "category": "fintech",
+  "category": "Insurance",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -1437,13 +1466,14 @@
   },
   "aiSummary": "Users who rate the app highly praise its clean interface, the convenience of a fully digital loan application process, and its utility for accessing emergency funds. Conversely, the most frequent complaints center on significant delays or failures in loan disbursement, with many users reporting that funds were not credited to their bank accounts despite approval. Other critical issues include unresponsive customer support, difficulties completing EMI payments, and reports of aggressive collection tactics. The app maintains a high overall rating, yet the significant volume of one-star reviews highlights a recurring pattern of frustration regarding technical reliability and poor service communication.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.muthootfinance.imuthoot",
   "name": "iMuthoot Muthoot Finance Loans",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -1485,13 +1515,14 @@
   },
   "aiSummary": "The app holds an overall store rating of about 4.4 out of 5 stars based on over 230,000 ratings, though the sampled reviews average 3.75 stars with a polarized distribution heavily leaning toward five-star and one-star reviews. Users who leave positive feedback praise the app for offering a quick and easy way to manage gold loans and transact without visiting a branch in person, alongside compliments for supportive branch staff. Conversely, main complaints focus on terrible service, unresponsive support, slow or glitchy performance, high interest rates, extra bounce or late charges, and difficulties and strict daily limits when trying to repay loans or release pledged gold. Reviewers also report login frustrations caused by recent security updates requiring SIM card verification, as well as confusion among multiple similarly named Muthoot apps. The app is primarily used by customers managing personal and gold loans, including long-term and short-term repayment tracking.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.postpe.app",
   "name": "BharatPe UPI Payment, Loan App",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -1533,13 +1564,14 @@
   },
   "aiSummary": "Based on the provided sample, users use the BharatPe app for transactions, loans, flex payments, and rewards. While some reviewers praise smooth transactions, the overall review pattern is notably polarized, with a high count of five-star ratings contrasted by over 350 one-star reviews. The main complaints focus on terrible service, unresponsive customer support, unexplained or unexpected fee deductions, loan eligibility confusion, sudden login or account blocking issues, and slow interface performance. Additionally, users report frustrating technical hurdles such as location permission loops, OTP auto-detection failures, and disappearing reward points.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "in.bajajfinservmarkets.app",
   "name": "Bajaj Markets: Loan & Finance",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -1581,13 +1613,14 @@
   },
   "aiSummary": "Users generally praise the app for its convenience as a centralized platform to compare and apply for financial products like loans, credit cards, and investment accounts. Many reviewers report a smooth, digital-first experience, particularly for instant loan disbursements and opening demat accounts. Conversely, negative feedback centers on poor customer service, difficulties with product returns or refunds for e-commerce purchases, and technical glitches that prevent users from completing loan applications or viewing account details. Some users also express frustration regarding aggressive collection practices for late EMI payments and unexpected extra charges. While the vast majority of the 2,000 sampled reviews are highly positive, the small minority of critical reviews highlight significant friction in the post-purchase and loan management processes.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "io.attabot.app.paymeindia",
   "name": "PayMe: Instant Loans Fast Cash",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -1629,13 +1662,14 @@
   },
   "aiSummary": "Users generally appreciate the app for providing access to loan amounts when the service functions as intended. However, the experience is highly polarized, as evidenced by a significant number of one-star reviews alongside the positive ratings. The primary complaints involve slow disbursement times that exceed the promised windows, unresponsive customer support, and aggressive or rude behavior from the collection team. Users also report technical frustrations such as login failures, OTP issues, and concerns regarding high interest rates and discrepancies between approved loan amounts and the actual funds received. The app is primarily used by individuals seeking urgent financial assistance, though many warn that it is unreliable for emergency needs due to these operational delays and communication difficulties.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "co.tslc.cashe.android",
   "name": "CASHe: Quick Personal Loan App",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -1677,13 +1711,14 @@
   },
   "aiSummary": "Users who have a positive experience describe the app as a helpful tool for emergency financial needs, though even satisfied customers often note that the interest rates are high and the process can be slow. The most frequent complaints center on unresponsive customer support, long delays in loan disbursement, and applications that remain stuck in verification or processing stages before being rejected. Many users express frustration regarding high processing fees, unexpected deductions, and difficulties in obtaining a No Objection Certificate after settling their loans. The reviews reflect a polarized sentiment, with a notable split between a large group of five-star ratings and a significant volume of one-star reviews citing poor service and perceived lack of transparency.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.shriram.one",
   "name": "Shriram One: FD, UPI, Loans",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -1725,13 +1760,14 @@
   },
   "aiSummary": "Users praise the app for being a simple, fast, and useful single platform to manage financial needs like UPI payments, bill payments, loans, fixed deposits, and cashbacks. However, the sampled rating pattern is notably polarized, featuring a high number of one-star ratings alongside five-star reviews, yielding an average of roughly 3.4 stars in the sample compared to the higher overall store rating. Main complaints and failure modes include unresponsive customer support, slow or laggy performance, failed transactions with money deducted, unupdated loan details, and issues with unauthorized or confusing loan processing. Customers seem to use the app for personal finance management, including bike loans, recharges, and everyday UPI transactions.",
   "aiSummaryProvider": "gemini:gemini-2.5-flash",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "in.zestmoney.android.zestlife",
   "name": "ZestMoney - Shop on easy EMIs",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -1773,13 +1809,14 @@
   },
   "aiSummary": "Users who praise the app highlight its utility for online shopping and personal loans, noting that it provides accessible credit and easy documentation for those who may struggle to get approval elsewhere. However, the app has a polarized rating distribution with a high volume of one-star reviews, reflecting significant frustration with unresponsive customer support and unresolved technical issues. Common complaints include failure to issue NOC certificates after loan repayment, delays in processing refunds, and credit reporting errors that negatively impact users' CIBIL scores. Long-term users also report sudden, unexplained account freezes and the removal of previously available EMI options, leading to a general sense of dissatisfaction regarding the service's reliability.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "in.loanfront.android",
   "name": "LoanFront - Personal Loan App",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -1821,13 +1858,14 @@
   },
   "aiSummary": "Users who praise LoanFront highlight its simple, user-friendly, and fast application, approval, and verification process, with some noting low interest and helpful customer support during emergencies. Conversely, negative reviewers complain about arbitrary loan rejections without explanation, money being debited without the loan being credited, unresponsive customer support, and aggressive collection tactics including threats and rude behavior. Users turn to the app for personal loans and managing urgent financial needs. The sampled reviews show a polarized rating pattern, heavily skewed toward five-star ratings alongside a distinct group of one-star complaints regarding scams and poor support.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "in.dmifinance.app",
   "name": "DMI Finance: Personal Loan App",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -1869,13 +1907,14 @@
   },
   "aiSummary": "Users who leave positive feedback praise the helpful and polite customer support executives, the easy process, and timely financial assistance. Conversely, the most common complaints focus on unresponsive customer service, delayed or uncredited payments, multiple EMI deductions causing bounced payments and extra charges, and difficulties closing or foreclosing loans. Users primarily engage with the app for personal loans, MSME business loans, and financing purchases made through Flipkart. The store rating stands at 4.7 out of 5 stars based on over 86,000 total ratings, though the sampled reviews show a polarized mix of high ratings alongside significant 1-star complaints regarding payment and account updates.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.indigo.hdfcloans",
   "name": "Loan Assist - Quick Bank Loans",
   "state": null,
-  "category": "bank",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -1917,13 +1956,14 @@
   },
   "aiSummary": "The sampled reviews show a distinctly negative rating pattern, averaging 2.23 stars with a heavy majority of one-star ratings and common complaints about the app being worst or terrible. Users who praise the app highlight its convenience for tracking loan details and managing consumer or car loans, with some noting prompt customer service responses. The primary complaints and failure modes include an unresponsive login interface, errors requiring specific keyboard settings like Gboard, security violation prompts claiming devices are rooted, and concerns about unnecessary data collection. Reviewers indicate the app is used by both existing customers and consumer loan holders to track loan status and interact with HDFC Bank services.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "bank"
  },
  {
   "appId": "com.gopaysense.android.boost",
   "name": "PaySense: Personal Loan App",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
@@ -1965,13 +2005,14 @@
   },
   "aiSummary": "Users praise the app for offering quick and easy personal loans with minimal documentation and fast fund disbursement during emergencies, with a few positive experiences noting smooth loan foreclosure. However, the overall rating pattern leans negative, driven by a high volume of one-star reviews. The main complaints focus on terrible service, unresponsive customer support regarding document requests and account issues, and aggressive collection tactics such as contacting personal phone contacts when an EMI is missed. Users typically rely on the platform for personal loans and additional financing needs, though some report issues with data privacy and unfulfilled loan offers despite constant messaging.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "in.pocketmitra",
   "name": "PocketMitra Personal Loan App",
   "state": null,
-  "category": "fintech",
+  "category": "Merchant / Agent",
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
@@ -2013,13 +2054,14 @@
   },
   "aiSummary": "The app holds a notable split in user sentiment, reflected by an overall store rating of 4.6 out of 5 from over 212,000 ratings alongside a noticeable cluster of 473 one-star reviews. Users who leave positive or moderate feedback praise the app for quick loan approvals and the recent addition of EMI options. However, the main complaints center around severe delays or failures in loan disbursement, with funds stuck in processing and unresponsive customer support. Other frequent grievances include negative impacts on CIBIL scores despite timely repayments, unapplied repayment extensions, and drastically reduced loan limits after previous defaults. Users typically turn to the app during financial emergencies to quickly secure loans and handle repayments, but many ultimately report frustration and misleading experiences.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.iifl.mobile.hfc",
   "name": "IIFL Finance",
   "state": null,
-  "category": "fintech",
+  "category": "Fintech",
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
@@ -2061,13 +2103,14 @@
   },
   "aiSummary": "Based on the sampled Google Play reviews, users primarily use the IIFL Finance app for managing various loans, including gold loans and home loans. Satisfied users praise the smooth and quick digital application process, helpful staff, and professional service. Conversely, the main complaints center around poor customer support, unresponsive staff during gold loan release processes, unexpected interest rate hikes for home loans, and app glitches such as incorrect EMI displays and limited payment options. The review distribution is notable for being predominantly positive, with the vast majority being 5-star ratings out of the 2,000 sampled reviews, despite a notable cluster of 1-star complaints regarding branch experiences and loan closures.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.tatacapital.moneyfy",
   "name": "Moneyfy Mutual Fund, SIP, Loan",
   "state": null,
-  "category": "fintech",
+  "category": "Investment",
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
@@ -2109,13 +2152,14 @@
   },
   "aiSummary": "Users generally praise the app for its clean, intuitive interface and its ability to serve as a comprehensive platform for managing mutual funds, SIPs, and loans. Despite a high average rating of 4.76 stars, a subset of users reports significant frustration with unresponsive customer support across phone, email, and WhatsApp channels. Common technical failure modes include persistent app crashes, errors preventing portfolio access, and difficulties with bank account linking or application form validation. The app is primarily used by both beginners and experienced investors looking for a centralized tool for goal-based financial management and investment tracking.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.incred.customer",
   "name": "Instant Personal Loan : InCred",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
@@ -2157,13 +2201,14 @@
   },
   "aiSummary": "The application holds a store rating of about 4.6 stars based on over 61,000 ratings, with the sampled reviews averaging around 3.9 stars and showing a polarized split between highly satisfied users and severe critics. Users who praise the app highlight fast, smooth, and hassle-free loan approvals and disbursements for urgent needs like home renovation, alongside helpful customer support from specific agents. On the other hand, the primary complaints focus on hidden or significantly higher interest rates than initially promised, opaque loan terms, forced repayment setups like NACH, unresponsiveness or difficulty with customer support and chat bots, unexpected fines for bounced payments, and aggressive harassment from recovery agents. Reviewers typically appear to be salaried individuals seeking personal financing or emergency funds, though some experience sudden loan rejections after completing video KYC or face technical bugs when trying to download documents from the app.",
   "aiSummaryProvider": "gemini:gemini-2.5-flash",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.mgc.ogl",
   "name": "Manappuram Gold Loan OGL Lite",
   "state": null,
-  "category": "fintech",
+  "category": "Investment",
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
@@ -2205,13 +2250,14 @@
   },
   "aiSummary": "Users who praise the app appreciate that it makes obtaining a loan very easy and note that the interest rates are low and trustworthy. The primary complaints focus on very poor service and unresponsiveness from offline branches when trying to release gold, long waiting times, and app glitches such as freezing during login from abroad or issues with part-payments. Customers use the app and its physical branches to manage gold loans, make transactions, and repay interest. The rating pattern shows an overall average of 4.2 stars within the fetched sample, supported by a majority of five-star ratings alongside notable one-star complaints regarding customer service and technical issues.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.finnable.customer",
   "name": "Finnable: Loan & Credit Score",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
@@ -2253,13 +2299,14 @@
   },
   "aiSummary": "Users praise the app for its smooth, user-friendly interface, quick loan disbursement, and helpful customer support agents or managers who guide them through the process. Conversely, the main complaints center on terrible service, unresponsive customer support, misleading interest rates that differ from what was promised, unexpected pre-closure fees, and issues regarding loan rejections after setting up autopay mandates. Users also mention utilizing the app to secure emergency loans. The rating pattern is notable for being polarized, featuring a high number of five-star reviews alongside a significant portion of one-star ratings and complaints about unresponsiveness.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.continuum.emi.calculator",
   "name": "EMI Calculator",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
@@ -2301,13 +2348,14 @@
   },
   "aiSummary": "Users praise the app as a wonderfully developed and useful tool that offers a simple design alongside all necessary financial calculation options, including an SIP calculator and support for business and agricultural uses. The main complaints and failure modes center around excessive and disruptive advertisements, subscription issues where users paid for lifetime or monthly plans but still encountered ads or unupdated accounts, unresponsive support, unexpected money withdrawals, unrequested and unstoppable notifications after creating a loan profile, UI errors like a dark mode chart issue, and typing limitations when trying to save loan account numbers containing letters. The app is used by individuals, including bankers and those in business or agriculture, for financial planning and loan profile management. The rating pattern is notable for being predominantly positive, with over 1,750 ratings in the 4- and 5-star categories compared to fewer than 200 one-star reviews, despite persistent issues with ads and subscriptions.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "rapidrupee.app",
   "name": "RapidRupee - Personal Loan App",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
@@ -2349,13 +2397,14 @@
   },
   "aiSummary": "Based on the provided review samples, the overall rating is relatively high at an average of about 4.15 stars out of 2000 sampled reviews, despite a notable portion of 1-star ratings. Users who leave positive feedback praise the app for approving loans quickly when other platforms reject them, providing helpful urgent funds, and offering manageable repayment terms with low interest compared to predatory apps. Conversely, the main complaints focus heavily on funds that are marked as disbursed in the app but never actually reach the user's bank account, leaving them facing unreceived loans and premature EMI due dates. Reviewers also frequently complain about unresponsive customer support, ignored emails, and difficulties making payments through the app. Customers appear to use the application when they urgently need small, quick personal loans, ranging from small amounts like ₹500 to ₹2000.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  },
  {
   "appId": "com.chinmay.io",
   "name": "Chinmay - Personal Loan App",
   "state": null,
-  "category": "fintech",
+  "category": "Lending",
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
@@ -2397,6 +2446,7 @@
   },
   "aiSummary": "Users who have a positive experience praise the app for its smooth, professional, and fast loan disbursement process, often highlighting helpful customer support. Conversely, a significant number of users report frustration with unexplained loan application rejections despite having good credit scores and repayment histories. Other major complaints include aggressive loan recovery tactics, delays in receiving funds after approval, and unresponsive customer service. The app is primarily used by individuals seeking quick financial assistance, though some users note that high interest rates and rigid EMI structures are significant drawbacks. The rating distribution is polarized, with a high volume of five-star reviews contrasted by a notable cluster of one-star ratings.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12
+  "aiSummaryReviews": 12,
+  "presetCategory": "fintech"
  }
 ]

@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 import { Play, Pause, SkipBack, SkipForward, Shuffle, Star, Quote } from "lucide-react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
-import { theme } from "../config";
+
 import { fetchAppReviews, fetchApps, fetchManifest, iconUrl, pickDashboard } from "../data";
 
 const MIN_REVIEW_LENGTH = 20;
@@ -45,6 +45,7 @@ function buildCommentPool(apps) {
 }
 
 function ReviewCard({ review, fade, onPrev, onNext, onPause, paused, total, idx, onShuffle, backTo = "/dashboard", listTo = "/reviews-list" }) {
+  const theme = useTheme();
   const stars = Math.round(review.score);
   const dateStr = review.date ? new Date(review.date).toLocaleDateString("en-IN", { year: "numeric", month: "short", day: "numeric" }) : "";
   return (
@@ -107,7 +108,10 @@ function ReviewCard({ review, fade, onPrev, onNext, onPause, paused, total, idx,
   );
 }
 
+import { useTheme } from "../theme";
+
 export default function Reviews() {
+  const theme = useTheme();
   const [pool, setPool] = useState([]);
   const [loading, setLoading] = useState(true);
   const [currentIdx, setCurrentIdx] = useState(0);

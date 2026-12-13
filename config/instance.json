@@ -5,7 +5,7 @@
   "dashboards": [
     {
       "id": "erupee",
-      "title": "eRupee Voice",
+      "title": "eRupee",
       "subtitle": "What India says about its CBDC apps",
       "preset": "config/presets/erupee.json",
       "appsData": "data/erupee-apps.json",
@@ -14,7 +14,7 @@
     },
     {
       "id": "aeps",
-      "title": "AePS Voice",
+      "title": "AePS",
       "subtitle": "BHIM Aadhaar (AePS) apps from Indian banks, in users' own words",
       "preset": "config/presets/aeps.json",
       "appsData": "data/aeps-apps.json",
@@ -23,7 +23,7 @@
     },
     {
       "id": "upi",
-      "title": "UPI Voice",
+      "title": "UPI",
       "subtitle": "What India says about its UPI apps",
       "preset": "config/presets/upi.json",
       "appsData": "data/upi-apps.json",
@@ -32,7 +32,7 @@
     },
     {
       "id": "lending",
-      "title": "Lending Voice",
+      "title": "Lending",
       "subtitle": "What borrowers say about loan apps in India",
       "preset": "config/presets/lending.json",
       "appsData": "data/lending-apps.json",
@@ -41,7 +41,7 @@
     },
     {
       "id": "investment",
-      "title": "Investment Voice",
+      "title": "Investment",
       "subtitle": "What investors say about mutual-fund, stock and digital-gold apps",
       "preset": "config/presets/investment.json",
       "appsData": "data/investment-apps.json",
@@ -50,7 +50,7 @@
     },
     {
       "id": "insurance",
-      "title": "Insurance Voice",
+      "title": "Insurance",
       "subtitle": "What policyholders say about insurance apps in India",
       "preset": "config/presets/insurance.json",
       "appsData": "data/insurance-apps.json",
