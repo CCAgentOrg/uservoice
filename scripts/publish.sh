@@ -7,9 +7,10 @@
 #      defaulting to the product name; the deploy workflow sets the
 #      deployed demo instance's title itself)
 #   3. commit any working-tree changes (unless --no-commit)
-#   4. create the GitHub repo under the org if it does not exist yet,
-#      otherwise just push the branch
-#   5. enable GitHub Pages (Actions source) if not enabled yet
+#   4. create the GitHub repo under the org if it does not exist yet
+#   5. enable GitHub Pages (Actions source) and allow the target branch
+#      to deploy (before pushing, so the first workflow run passes)
+#   6. push the branch (triggers the deploy workflow)
 #
 # Usage:
 #   scripts/publish.sh [owner/repo] [--fetch] [--title TITLE] [--no-commit]
@@ -85,25 +86,25 @@ else
   echo "==> No changes to commit"
 fi
 
-# --- 4. Create repo if needed, ensure origin, push -------------------------
+# --- 4. Create repo if needed (no push yet), ensure origin -----------------
+# Pages + deployment-branch policy are configured BEFORE the first push
+# (step 5): pushing first makes the deploy workflow fail with
+# 'Branch "master" is not allowed to deploy to github-pages'.
 if gh repo view "$FULL" >/dev/null 2>&1; then
   echo "==> Repo $FULL exists"
-  URL="$(gh repo view "$FULL" --json url --jq .url)"
-  if git remote get-url origin >/dev/null 2>&1; then
-    git remote set-url origin "$URL"
-  else
-    git remote add origin "$URL"
-  fi
 else
   echo "==> Creating $FULL ($VISIBILITY) under $OWNER"
   gh repo create "$FULL" --"$VISIBILITY" \
-    --description "UserVoice engine — Google Play reviews dashboard (demo instances are presets in config/)" \
-    --source=. --remote=origin
+    --description "UserVoice engine — Google Play reviews dashboard (demo instances are presets in config/)"
 fi
-echo "==> Pushing HEAD:$TARGET_BRANCH"
-git push -u origin "HEAD:$TARGET_BRANCH"
+URL="$(gh repo view "$FULL" --json url --jq .url)"
+if git remote get-url origin >/dev/null 2>&1; then
+  git remote set-url origin "$URL"
+else
+  git remote add origin "$URL"
+fi
 
-# --- 5. Enable GitHub Pages (Actions source) if needed ---------------------
+# --- 5. Enable GitHub Pages + allow TARGET_BRANCH to deploy ----------------
 if gh api "repos/$FULL/pages" >/dev/null 2>&1; then
   echo "==> GitHub Pages already enabled"
 else
@@ -112,6 +113,20 @@ else
     echo "   (Pages enable skipped/failed — enable manually: repo Settings → Pages → Source: GitHub Actions)"
   fi
 fi
+printf '%s' '{"deployment_branch_policy":{"protected_branches":false,"custom_branch_policies":true}}' \
+  | gh api --method PUT "repos/$FULL/environments/github-pages" --input - >/dev/null 2>&1 || true
+if gh api "repos/$FULL/environments/github-pages/deployment-branch-policies" \
+     --jq ".branch_policies[].name" 2>/dev/null | grep -qx "$TARGET_BRANCH"; then
+  echo "==> Branch $TARGET_BRANCH already allowed to deploy to github-pages"
+else
+  echo "==> Allowing branch $TARGET_BRANCH to deploy to github-pages"
+  gh api --method POST "repos/$FULL/environments/github-pages/deployment-branch-policies" \
+    -f name="$TARGET_BRANCH" >/dev/null 2>&1 || true
+fi
+
+# --- 6. Push (this triggers the deploy workflow) ---------------------------
+echo "==> Pushing HEAD:$TARGET_BRANCH"
+git push -u origin "HEAD:$TARGET_BRANCH"
 
 # --- Summary ----------------------------------------------------------------
 REPO_URL="$(gh repo view "$FULL" --json url --jq .url)"
