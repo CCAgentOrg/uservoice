@@ -71,6 +71,10 @@ if [ "$FETCH" = 1 ]; then
   if [ -f config/instance.json ]; then
     echo "==> Fetching all dashboards (instance mode, all reviews)"
     python3 scripts/fetch_reviews.py --instance config/instance.json --all-reviews
+    if [ -n "${GEMINI_API_KEY:-}${OPENROUTER_API_KEY:-}" ]; then
+      echo "==> Generating missing per-app AI summaries"
+      python3 scripts/generate_summaries.py || echo "warning: summary generation incomplete (apps keep prior summaries where present)"
+    fi
   else
     echo "==> Fetching reviews (scripts/fetch_reviews.py, active preset)"
     python3 scripts/fetch_reviews.py

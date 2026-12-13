@@ -42,7 +42,10 @@
    ],
    "newest": "2026-12-12T12:14:08Z",
    "oldest": "2026-10-30T15:36:47Z"
-  }
+  },
+  "aiSummary": "Users who have a positive experience praise the app as a convenient, user-friendly platform for managing digital identity, updating contact details, and verifying credentials. However, the app suffers from a polarized rating distribution, with a significant number of one-star reviews citing technical failures such as security violation errors, login issues, and persistent OTP verification problems. Many users express frustration over the inability to perform essential updates, like changing mobile numbers or correcting personal data, often forcing them to visit physical service centers instead. A recurring theme involves users struggling with the transition from the older mAadhar app, reporting issues like lost profiles, payment errors, and repetitive data syncing requirements.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.bnb.paynearby",
@@ -87,7 +90,10 @@
    ],
    "newest": "2026-12-12T10:26:07Z",
    "oldest": "2026-02-16T11:38:05Z"
-  }
+  },
+  "aiSummary": "Users primarily utilize PayNearby as a digital banking and financial service platform for their shops, with positive reviews highlighting the app as a secure, easy-to-use, and efficient tool for managing transactions. However, the platform faces significant criticism regarding unresponsive customer support, transaction failures, and delays in service activation. A notable recurring complaint involves the mandatory SIM card verification, which prevents users on Wi-Fi-only devices from accessing the service. While the overall rating remains high, the review distribution shows a polarized experience, with a substantial number of one-star ratings centered on unresolved financial issues and technical glitches.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "in.spicemudra",
@@ -132,7 +138,10 @@
    ],
    "newest": "2026-12-12T12:02:55Z",
    "oldest": "2026-03-18T12:31:27Z"
-  }
+  },
+  "aiSummary": "Users primarily praise the app for its ability to generate income through services like AEPS, money transfers, and account opening. However, the experience is marred by a significant number of negative reviews, with the most frequent complaint being unresponsive or ineffective customer support. Users often report frustration over blocked accounts, unexplained ID suspensions, and technical errors such as invalid geo-codes or failed transactions. The app is used by retailers who rely on it for daily business operations, and while many provide high ratings, the notable volume of one-star reviews highlights deep dissatisfaction with the company's resolution processes.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.services.relipay",
@@ -177,7 +186,10 @@
    ],
    "newest": "2026-12-12T06:27:25Z",
    "oldest": "2023-08-09T09:54:49Z"
-  }
+  },
+  "aiSummary": "Users who view the app favorably appreciate the platform's growth, the inclusion of UPI withdrawal services, and the support provided by some distributors and area managers. However, the app suffers from a polarized rating distribution, with a significant number of one-star reviews highlighting severe dissatisfaction. The primary complaints focus on unresponsive customer support, aggressive sales tactics regarding unwanted subscription plans, and issues with money being debited without being credited. Users, who appear to be retailers or agents, also suggest that the transaction history interface needs improvement to be more user-friendly.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.payworld.phoneapp",
@@ -222,7 +234,10 @@
    ],
    "newest": "2026-12-05T14:13:52Z",
    "oldest": "2021-09-23T12:40:34Z"
-  }
+  },
+  "aiSummary": "Users who enjoy the app appreciate its user-friendly interface and the convenience of accessing services like bill payments and mobile recharges on the go. However, the app suffers from a polarized rating distribution, with a significant number of one-star reviews highlighting severe dissatisfaction. The primary complaints focus on unresponsive customer support, issues with wallet funds not activating services, and technical glitches related to AEPS and IRCTC bookings. Many users appear to be small business owners or agents who rely on the platform for professional services, and they frequently report frustration over lost money, deactivated accounts, and uncompetitive pricing for flight tickets compared to other providers.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.aebas.aebas_client",
@@ -267,7 +282,10 @@
    ],
    "newest": "2026-12-12T10:38:13Z",
    "oldest": "2026-07-14T05:20:04Z"
-  }
+  },
+  "aiSummary": "Users primarily rely on the AadhaarBAS app to mark their daily work attendance, but the experience is overwhelmingly negative, as evidenced by a low average rating of 1.928 stars in the sampled reviews. The most frequent complaints involve persistent technical errors, such as Error Code 330, failure to detect GPS locations, and recurring messages falsely claiming the app was not downloaded from an authentic source. Users report that the app is unreliable, frequently stops working after updates, and requires complex troubleshooting or reinstallation to function. While some users manage to use the app for government or institutional attendance tracking, many others find it too glitchy and unstable for consistent daily use.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "in.bankitagent",
@@ -312,7 +330,10 @@
    ],
    "newest": "2026-12-11T13:30:57Z",
    "oldest": "2022-01-03T05:48:47Z"
-  }
+  },
+  "aiSummary": "The FindiBANKIT Agent app holds a polarized rating distribution, with a high volume of five-star reviews contrasted by a significant number of one-star complaints. Satisfied users praise the app for its ease of use, lack of lagging, and attractive transaction commissions. Conversely, many users report severe issues with customer support responsiveness, failed physical verification processes, and instances of money remaining stuck in their wallets. These complaints often involve retailers struggling with AEPS services, settlement delays, and unresolved transaction disputes that persist for months.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "in.biznext.app",
@@ -357,7 +378,10 @@
    ],
    "newest": "2026-12-12T02:43:49Z",
    "oldest": "2023-03-11T11:50:25Z"
-  }
+  },
+  "aiSummary": "Users who rate the app highly appreciate its smooth, user-friendly interface and the efficiency of its digital transaction services like AePS. However, the app has a polarized rating pattern, with a significant number of one-star reviews highlighting serious concerns regarding unresponsive customer support and allegations of fraudulent practices by distributors. Common complaints include technical errors during recharges, difficulties with wallet loading, and dissatisfaction with commission structures or missing service features. The app is primarily used by retailers and agents for financial services, bill payments, and mobile recharges, though many report that promised features are either unavailable or fail to function as advertised.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.wts.redmilapp",
@@ -402,7 +426,10 @@
    ],
    "newest": "2026-11-24T07:07:31Z",
    "oldest": "2023-12-02T11:59:03Z"
-  }
+  },
+  "aiSummary": "Users who rate the app highly appreciate its intuitive interface and find it useful for managing various financial services like bill payments, recharges, and banking transactions. However, the app has a polarized rating distribution, with a significant number of one-star reviews highlighting serious issues with unresponsive customer support and funds becoming stuck or inaccessible. Users, primarily retailers, frequently report frustration over failed transactions, account blocks, and missing commissions. Some also note that the app's reliability is inconsistent, with occasional technical errors during processes like PAN card corrections or login attempts.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.bankofbaroda.merchant.tcs.bob",
@@ -447,7 +474,10 @@
    ],
    "newest": "2026-10-08T02:43:24Z",
    "oldest": "2018-01-24T16:30:20Z"
-  }
+  },
+  "aiSummary": "Users of the BHIM Aadhaar Baroda Pay app, primarily merchants attempting to process transactions, report a highly polarized experience reflected in a split rating distribution between high and low scores. While some users find the app functional for its intended purpose, many others struggle with persistent technical issues, including slow performance, frequent server downtime, and error messages that prevent successful transactions. A recurring point of frustration involves the onboarding process, as users frequently report difficulty obtaining merchant IDs or finding bank staff who are trained to assist with registration. Additionally, users cite specific functional failures such as unresponsive password recovery, missing SMS notifications for customers, and device compatibility errors.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.religare_digipay",
@@ -492,7 +522,10 @@
    ],
    "newest": "2026-12-03T05:03:22Z",
    "oldest": "2021-09-09T04:24:00Z"
-  }
+  },
+  "aiSummary": "Users utilize Religare Digipay primarily as agents for financial services such as AEPS, money transfers, and MATM. Positive reviews highlight the app as a user-friendly and reliable tool that facilitates smooth transactions for their businesses. However, the app holds a polarized rating distribution, with a significant number of one-star reviews citing unresponsive customer support and failures to activate paid services or accounts. Other common complaints involve technical glitches, such as money failing to reach accounts after withdrawals and the app requiring high-speed internet to function properly.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.dgs.digitalgraminseva",
@@ -537,7 +570,10 @@
    ],
    "newest": "2026-12-08T16:24:06Z",
    "oldest": "2022-11-10T09:18:27Z"
-  }
+  },
+  "aiSummary": "Users who provide positive feedback appreciate the variety of digital financial services offered, such as AEPS, mobile recharges, and money transfers, often describing the interface as user-friendly and efficient. Conversely, a significant portion of negative reviews centers on unresponsive customer support and technical instability, with users reporting frequent service outages, transaction failures, and difficulties with bank settlements. Some users have raised serious security concerns, alleging unauthorized wallet access, account blocking, and fraudulent activity. The app is primarily used by agents seeking to provide banking and digital services to others, and while the average rating is 4.14, the distribution is polarized between a large number of five-star ratings and a notable volume of one-star complaints.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "integra.indianbank.aadhaarpay",
@@ -574,7 +610,10 @@
    ],
    "newest": "2026-11-21T17:12:43Z",
    "oldest": "2021-06-30T23:39:40Z"
-  }
+  },
+  "aiSummary": "The Bhim Aadhaar - Indian Bank app receives a polarized reception, reflected in a notable split between high praise and a large volume of one-star ratings. Users who appreciate the app describe it as a useful tool for Aadhaar-based payments, though some positive reviews appear to be placeholders or unrelated to actual functionality. The primary complaints center on technical failures, specifically persistent permission errors regarding storage, login difficulties, and update loops that prevent users from accessing the service. Merchants also report issues with registration, such as being unable to fetch category lists or retrieve lost merchant IDs. Overall, the feedback suggests that many users are unable to successfully sign up or complete transactions due to these recurring software bugs.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "integra.ubi.aadhaarpay",
@@ -619,7 +658,10 @@
    ],
    "newest": "2025-10-21T05:08:47Z",
    "oldest": "2017-12-31T14:37:07Z"
-  }
+  },
+  "aiSummary": "The app holds a low overall store rating of 3.33 out of 5 stars based on 765 ratings, reflected in a polarized review sample that leans heavily toward five-star praise and one-star complaints. Users who leave positive feedback appreciate that Aadhaar payments work very well and offer instant settlement. The primary complaints focus on persistent login errors such as password formatting issues and device IMEI updating failures, along with a lack of customer support and missing features like balance checking. The reviewers appear to be merchants or business users who process customer payments and require functionalities such as account switching, higher transaction limits, and bank selection options.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "integra.canara.aadhaarpay",
@@ -664,7 +706,10 @@
    ],
    "newest": "2026-07-22T12:52:38Z",
    "oldest": "2018-01-19T02:44:12Z"
-  }
+  },
+  "aiSummary": "The app holds a store rating of 3.18 out of 5 stars from 722 ratings, showing a polarized sentiment with a significant number of both five-star and one-star reviews. Users who praise the app describe it as a simple, safe, and effective tool for merchants to accept payments with real-time settlement and no MDR charges. Conversely, the main complaints center around severe connection and login issues, including server time-outs, database query failures, device mapping exceptions, and an inability to sign up as a new merchant or open the app at all. Customers also report lacking support from bank branches regarding merchant IDs and account activation, as well as missing features like a customer balance checking option. The reviewers primarily appear to be merchants or operators using the application for business payment transactions through Canara Bank.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "www.paymonk.com.paymonk",
@@ -709,7 +754,10 @@
    ],
    "newest": "2026-11-11T05:04:14Z",
    "oldest": "2018-06-15T08:28:28Z"
-  }
+  },
+  "aiSummary": "Users who praise the app highlight its ease of use, low DMT charges, and competitive commission rates for AEPS and recharge services. However, the app suffers from a polarized rating distribution, with a significant number of one-star reviews citing serious financial issues such as failed transactions, money deducted from wallets without reaching bank accounts, and funds becoming trapped. Users frequently report that customer support is unresponsive or unhelpful when these settlement problems occur. The app appears to be used by retailers and agents for financial services like cash withdrawals, balance inquiries, and mobile recharges, but many report that these core functions are unreliable.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.UsetoPay",
@@ -746,7 +794,10 @@
    ],
    "newest": "2026-12-07T09:57:28Z",
    "oldest": "2023-05-27T16:23:21Z"
-  }
+  },
+  "aiSummary": "Based on the provided review sample, the store rating averages about 4.47 out of 5 stars with a polarized distribution, as the vast majority of ratings are five stars alongside a smaller group of one-star reviews. Users who leave positive feedback praise the app for its business utility, noting that it brings together digital banking services like AEPS, money transfers, recharges, and bill payments under one roof while offering good commissions. On the other hand, negative reviews and complaints highlight severe issues with customer support being unresponsive, rude, or unreachable by call and WhatsApp, alongside transactional failures such as money getting stuck in the wallet, accounts being deactivated or labeled as fraudulent, and unexpected activation charges. Reviewers appear to be business agents or merchants using the platform for digital financial services and retail banking operations, though some point out usability hurdles like a confusing user interface for adding funds and unclear separate charges for different services.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.virtualwalletsystems.imwallet",
@@ -783,7 +834,10 @@
    ],
    "newest": "2026-11-29T20:01:11Z",
    "oldest": "2021-09-24T18:28:21Z"
-  }
+  },
+  "aiSummary": "Users praise the application for its nice user interface, smooth operation, and helpful customer support from specific team members for money transfers and other services. The main complaints and failure modes include unresponsive email support, arrogant salesman behavior, unverified mobile numbers, failed transactions despite having wallet balances, slow server performance causing delayed recharges and bill payments, and unavailable pin codes for PPI money transfers. Users also request features like thermal printer receipt printing, UPI receipt sharing with UTR numbers, and direct wallet-to-QR updates. The app is used by agents or retailers for financial and business services like money transfers, recharges, and bill payments, with some users trying to create accounts or obtain retailer IDs. The overall rating pattern is notable for having a high average of over 4.5 stars and predominantly 5-star ratings among the samples, contrasted with a smaller group of 1-star reviews citing service and support failures.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.solution.rupenetpaymentbox",
@@ -824,7 +878,10 @@
    ],
    "newest": "2026-11-11T07:22:30Z",
    "oldest": "2018-11-22T10:21:20Z"
-  }
+  },
+  "aiSummary": "Users who praise the app highlight its fast payout service, smooth platform operation, and easy process for applying for retailer or distributor IDs. The primary complaints center around severe distrust, with several reviewers calling the app fake, a scam, or suspicious, alongside issues like blocked wallets holding large sums of money, unresponsive customer support, and login authentication failures. Reviewers also request features such as an option to change mobile numbers within the retailer app. The app is used by agents, retailers, and distributors for business management and digital payments. The rating pattern is notably polarized, consisting mostly of high five-star ratings alongside a cluster of one-star reviews.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 10
  },
  {
   "appId": "com.NitsPay",
@@ -869,7 +926,10 @@
    ],
    "newest": "2026-12-11T09:37:08Z",
    "oldest": "2020-11-22T09:32:12Z"
-  }
+  },
+  "aiSummary": "NitsPay users primarily utilize the app for financial services such as Aadhaar-enabled payment systems, money transfers, bill payments, and recharges. While some users praise the platform for its fast AEPS services and instant commissions, the app has a polarized rating pattern with a significant number of one-star reviews. The most frequent complaints involve unresponsive customer support, difficulty with the \"move to bank\" feature, and instances where funds remain stuck or uncredited for extended periods. Additionally, some users report technical barriers, including login errors, registration failures, and conflicting instructions regarding KYC requirements.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.tcs.merchant.cags.iob",
@@ -914,7 +974,10 @@
    ],
    "newest": "2026-02-09T15:46:41Z",
    "oldest": "2018-06-04T10:20:22Z"
-  }
+  },
+  "aiSummary": "The BHIM Aadhaar IOB app holds a polarized rating, with a notable divide between satisfied users and a large group of frustrated reviewers. Those who praise the app appreciate the ability to perform merchant cash withdrawals using an Aadhaar number with a transaction limit of 10,000 rupees. Conversely, many users report significant technical failures, including installation errors, login timeouts, and persistent issues where the app claims to be expired without providing an update option. Common complaints also highlight unresponsive support and concerns regarding unexpected bank charges, with some users noting that the app fails to function on specific mobile devices.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.finance.dmt",
@@ -959,7 +1022,10 @@
    ],
    "newest": "2026-12-10T09:33:55Z",
    "oldest": "2020-03-16T06:39:09Z"
-  }
+  },
+  "aiSummary": "Users who rate the app highly praise it as a reliable and useful platform for digital services, specifically highlighting its utility for Aadhaar-based payments, ATM services, bill payments, and travel bookings. Conversely, negative reviews frequently cite serious financial issues, including failed transactions where money is debited but not credited, as well as reports of inactive accounts and difficulties retrieving funds. Many dissatisfied users express frustration with unresponsive customer support and a lack of physical assistance for their business operations. The app appears to be primarily used by retailers and distributors who rely on it for fintech and travel-related income opportunities. While the overall rating remains high, the significant number of one-star reviews points to a notable divide between satisfied users and those experiencing critical service failures.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "fpay.net.in",
@@ -1000,7 +1066,10 @@
    ],
    "newest": "2026-06-23T14:00:00Z",
    "oldest": "2024-01-06T03:48:38Z"
-  }
+  },
+  "aiSummary": "Users who praise the app highlight its service quality and commission rates, though some note that transaction charges are high. The primary complaints center on significant technical barriers, specifically the inability to create new accounts or log in to existing ones. Users also expressed frustration over inactivity fees and perceived low commission earnings compared to other platforms. The feedback suggests the app is used by business owners or agents for financial services, yet the rating pattern is notably polarized, with a high volume of five-star ratings contrasted by a significant number of one-star reviews.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.paymitro.app",
@@ -1037,7 +1106,10 @@
    ],
    "newest": "2026-12-12T12:22:03Z",
    "oldest": "2026-03-13T15:01:34Z"
-  }
+  },
+  "aiSummary": "The app holds an overall store rating of 4.72 from 246 ratings, though the sampled reviews show a polarized pattern including several 1-star ratings alongside 5-star reviews. Users who left positive feedback praise the banking services, noting features like ATM, Aadhaar, UPI, money transfer, recharges, and obtaining a Kotak Mahindra Bank BC ID. Conversely, dissatisfied users complain that the app is a scam or fraud, reporting that they paid a registration fee for a retailer ID, submitted documents and OTPs, and subsequently received no service, access, or response. The users appear to be individuals or agents trying to set up retailer accounts to offer banking and recharge services to customers.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 11
  },
  {
   "appId": "in.ind.sinthaservices",
@@ -1069,7 +1141,10 @@
    "themes": [],
    "newest": "2026-03-12T14:16:22Z",
    "oldest": "2021-07-06T14:00:47Z"
-  }
+  },
+  "aiSummary": "Users generally view the app positively, as evidenced by a high concentration of five-star ratings, with many praising the service for providing a reliable way to earn commissions and generate side income. Customers appreciate the convenience of features like AEPS, payouts, and recharge services, specifically noting the benefit of auto-filling details for utility payments. However, some users report significant technical barriers, including difficulties with account sign-ups, login failures, and problems receiving OTPs. Additionally, a few users noted that the app fails to open on certain devices and occasionally experiences unsuccessful recharge attempts for specific providers.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 11
  },
  {
   "appId": "com.starmoneyapp",
@@ -1110,7 +1185,10 @@
    ],
    "newest": "2026-10-15T10:24:15Z",
    "oldest": "2023-09-03T16:28:42Z"
-  }
+  },
+  "aiSummary": "Users who praise the app highlight it as an easy and fast service provider with a good support team and best working conditions. Conversely, negative reviewers heavily criticize the app as a fake or fraudulent application, specifically complaining about unresponsive customer service, money getting stuck in the AePS balance with transfer issues, and being charged 299 for what they describe as fraudulent KYC. The rating pattern is notably polarized, consisting almost entirely of top five-star reviews alongside a small cluster of one-star complaints. Reviewers appear to use the platform as agents for financial transactions like AePS and money transfers, while also expressing serious privacy concerns over providing personal information such as Aadhaar cards.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 10
  },
  {
   "appId": "com.netwin.mobilebanking.aadhaar",
@@ -1142,7 +1220,10 @@
    "themes": [],
    "newest": "2026-11-30T05:22:49Z",
    "oldest": "2017-09-12T15:26:48Z"
-  }
+  },
+  "aiSummary": "Based on the provided review sample, the app holds a high average rating of 4.75 stars out of 5, though the overall store rating is lower at 4.12. Users who left positive feedback praise the app for offering very useful and fast mobile banking services, easy",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 5
  },
  {
   "appId": "com.tharpay",
@@ -1187,7 +1268,10 @@
    ],
    "newest": "2026-11-01T06:16:24Z",
    "oldest": "2024-02-12T12:12:29Z"
-  }
+  },
+  "aiSummary": "Based on the sampled reviews, users who left positive feedback praise the app for its quick and updated AEPS services, good commission rates, and useful face scan feature. Conversely, users who left negative reviews accuse the application of being fraudulent and allege that large sums of money have been blocked, held, or lost for months or years without being returned. Complainants also state that customer support is unresponsive and calls go unanswered. The users appear to act as agents or business operators utilizing the platform for digital financial services like AEPS. The rating pattern is notable for being polarized, featuring a high number of five-star ratings alongside a significant portion of one-star reviews.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 11
  },
  {
   "appId": "com.Sammadhan",
@@ -1232,7 +1316,10 @@
    ],
    "newest": "2026-12-06T10:34:15Z",
    "oldest": "2023-03-26T08:17:39Z"
-  }
+  },
+  "aiSummary": "Users have polarized experiences with Sammadhan, resulting in a notable rating split where a large majority of reviewers give 5 stars while a significant minority leave 1-star ratings. Those who praise the app highlight the professional web development services provided by the company, describing the team as skilled and responsive. Conversely, dissatisfied users report serious issues including missing funds from their wallets, failed mobile recharges, and disappearing transaction histories. These negative reviews frequently cite unresponsive customer support and accuse the company of fraudulent practices regarding balance deductions. The app appears to be used by agents or retailers for financial services like AEPS and mobile recharges, though some users express frustration over the inability to resolve technical errors or delete their personal data.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "in.revopay",
@@ -1269,7 +1356,10 @@
    ],
    "newest": "2026-11-11T04:51:06Z",
    "oldest": "2025-04-24T16:36:20Z"
-  }
+  },
+  "aiSummary": "Users who have a positive experience with the app praise its smooth performance, fast transaction processing, and high commission rates. Conversely, the most significant complaints involve unresponsive customer support and concerns regarding money getting stuck in pending transactions without resolution. The app is primarily used by retailers for financial services like AEPS and money transfers, though some users find the interface layout lacking and suggest improvements for account management. The overall rating pattern is polarized, featuring a high number of five-star reviews alongside a notable cluster of one-star ratings from dissatisfied users.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 10
  },
  {
   "appId": "com.kitzone",
@@ -1314,7 +1404,10 @@
    ],
    "newest": "2026-01-17T13:57:40Z",
    "oldest": "2021-08-09T03:04:20Z"
-  }
+  },
+  "aiSummary": "Users who praise the app highlight its fast UPI and money transfers, virtual debit card, real-time digital banking experience, and the ability to check if a recipient account is valid or fraudulent. The main complaints and failure modes center on technical issues such as login errors from incorrect OTPs, app startup errors, document upload troubles, and serious financial failures where money was debited from a card or wallet but never credited to the wallet or the intended recipient. Reviewers use the app for digital payments, money transfers, and managing finances. The store rating is 3.78 out of 5 based on 965 ratings, while the sampled reviews show a polarized pattern with a high number of five-star ratings alongside a notable share of one-star complaints.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.payment.bankingmitra",
@@ -1359,7 +1452,10 @@
    ],
    "newest": "2026-11-25T16:38:56Z",
    "oldest": "2021-07-27T07:30:50Z"
-  }
+  },
+  "aiSummary": "Users who rate the app highly praise it for providing helpful banking services, specifically mentioning AEPS functionality and high commission rates. Conversely, negative feedback highlights significant technical barriers, such as an inability to log in due to missing password fields and failures to receive OTPs during registration. A recurring complaint involves financial transactions where money is debited from the wallet but fails to reach the user's bank account. The app exhibits a polarized rating pattern, with a high number of five-star reviews contrasted by a notable cluster of one-star ratings, often driven by unresponsive customer support and failed communication attempts.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 10
  },
  {
   "appId": "com.bharatpayseva",
@@ -1391,7 +1487,10 @@
    "themes": [],
    "newest": "2024-01-28T20:59:39Z",
    "oldest": "2022-12-18T05:44:22Z"
-  }
+  },
+  "aiSummary": "Users have expressed highly polarized opinions about BharatPay, resulting in a notable discrepancy between the store's overall rating and the recent sample of reviews. While one user praised the app as amazing, the majority of the sampled feedback consists of one-star ratings. Common technical complaints include the failure to receive necessary OTPs and the frustration of being forced to re-enter login credentials every time the app is opened. Additionally, some users have labeled the service as fake, though no specific context regarding the app's intended use for recharge or financial services was provided in the feedback.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 4
  },
  {
   "appId": "com.PayOnClick",
@@ -1423,7 +1522,10 @@
    "themes": [],
    "newest": "2026-11-12T09:53:58Z",
    "oldest": "2023-01-09T15:25:34Z"
-  }
+  },
+  "aiSummary": "Users primarily praise the app as a convenient tool for retailers to offer services like AEPS, M-ATM cash withdrawals, money transfers, and bill payments to their customers. Positive feedback highlights the efficiency of these financial services and the responsiveness of the customer support team. Conversely, the few negative reviews report serious issues with account functionality, specifically regarding KYC verification, the inability to add money to wallets, and missing funds that were not refunded. The app maintains a high rating pattern, with the vast majority of the 111 sampled reviews awarding it five stars despite the isolated reports of technical and financial failures.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 6
  },
  {
   "appId": "ichamati.ind",
@@ -1455,7 +1557,10 @@
    "themes": [],
    "newest": "2026-05-26T14:17:56Z",
    "oldest": "2025-08-29T03:19:03Z"
-  }
+  },
+  "aiSummary": "Users praise the application as a reliable and easy-to-use platform for digital services, highlighting its fast recharges, bill payments, money transfers, Aadhaar services, and ATM features. Reviewers also appreciate the good commissions, attractive plans, and offers provided to agents. The app is primarily used by retailers and agents to serve customers in villages and towns. Notably, the sampled reviews show a perfect five-star rating with no complaints or failure modes mentioned.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 4
  },
  {
   "appId": "com.srtech.srimoney",
@@ -1487,7 +1592,10 @@
    "themes": [],
    "newest": "2026-11-18T10:29:00Z",
    "oldest": "2019-09-11T15:02:44Z"
-  }
+  },
+  "aiSummary": "Users praise the app for its smooth performance, lack of crashes, and useful daily transaction features including the CIR and Demat account creation options. The main complaint mentioned by users is that settlements do not use IMPS mode, which makes money settling very slow. Users appear to utilize the app for daily financial transactions and managing services and reports directly from their mobile devices. The rating pattern is notably high, with an overwhelmingly positive distribution dominated by five-star ratings and very few negative reviews.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 5
  },
  {
   "appId": "in.payspeed.payspeedapps",
@@ -1519,7 +1627,10 @@
    "themes": [],
    "newest": "2025-11-11T07:25:28Z",
    "oldest": "2022-09-12T02:02:03Z"
-  }
+  },
+  "aiSummary": "Users generally praise the application as a nice multi-service app that provides very fast AEPS and recharge services, along with being user friendly. The rating pattern is notably high, with the vast majority of the twenty-six store ratings being five stars. The primary complaint mentioned in the sample relates to a login problem where the user is unable to log in, alongside a brief remark calling the app a waste of time. The reviewers appear to be agents or merchants utilizing the platform for multi-service transactions like Aadhaar ATM and mobile recharges.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 5
  },
  {
   "appId": "com.dhanushop.client",
@@ -1551,7 +1662,10 @@
    "themes": [],
    "newest": "2026-08-14T14:58:53Z",
    "oldest": "2025-12-04T08:14:31Z"
-  }
+  },
+  "aiSummary": "Based on the sampled Google Play reviews, the app holds a strong average rating of 4.75 stars driven overwhelmingly by five-star reviews. Users praise the application for its good and user-friendly interface, helpful services, and overall ease of use. The sampled reviews show no specific complaints or failure modes, with only one user describing it as not very special. The reviewers identify themselves as retailers and long-term agents who have been using the platform for two to four years for their business needs.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 5
  },
  {
   "appId": "com.nearpoint.app",
@@ -1592,7 +1706,10 @@
    ],
    "newest": "2026-12-08T10:47:01Z",
    "oldest": "2025-11-08T09:34:20Z"
-  }
+  },
+  "aiSummary": "Users who praise the app highlight its reliable and easy-to-use digital business services like AEPS, DMT, payouts, bill payments, and recharges, describing it as smooth and convenient for daily operations. Conversely, the main complaints and failure modes center on slow performance, transaction PIN reset issues, stuck pending verifications or incomplete KYC, and an unresponsive customer support team that reportedly fails to reply to emails or calls. The recurring context shows that users rely on the application as agents or business operators for multiple financial and utility services. The rating pattern is notable for being overwhelmingly positive with an average of about 4.5 stars and a large majority of five-star reviews, contrasted by a small minority of one-star ratings detailing unresolved service and support issues.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 9
  },
  {
   "appId": "ganaseva.jkbmerchant.pay",
@@ -1624,7 +1741,10 @@
    "themes": [],
    "newest": "2026-10-31T03:17:46Z",
    "oldest": "2025-03-30T15:03:39Z"
-  }
+  },
+  "aiSummary": "Users generally praise the app for its user-friendly interface and the security of its transactions. While the vast majority of reviewers awarded the app five stars, a single negative review characterizes the experience as neither easy nor secure. The feedback suggests the app is valued for its straightforward technology and ease of use. Overall, the rating pattern is highly positive, with five out of six sampled users expressing complete satisfaction.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 5
  },
  {
   "appId": "com.app.paywise",
@@ -1656,7 +1776,10 @@
    "themes": [],
    "newest": "2026-10-21T08:55:12Z",
    "oldest": "2026-04-06T07:57:45Z"
-  }
+  },
+  "aiSummary": "Based on the sampled data, users who praise the app highlight its usefulness for daily transactions, money transfers, fast AEPS and Aadhaar payments, and bank account opening. Conversely, the main complaints involve serious trust issues and financial failures, specifically users reporting that money does not reach their bank accounts after a settlement shows as successful, leading them to call the app fraudulent. The reviewers appear to be agents or merchants using the platform for financial services and fintech operations. The rating pattern is notable for being polarized, consisting almost entirely of top five-star ratings alongside a few one-star reviews alleging fraud.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 6
  },
  {
   "appId": "com.tipaymitra.tipaymitra",
@@ -1693,7 +1816,10 @@
    ],
    "newest": "2026-04-30T12:27:33Z",
    "oldest": "2024-10-25T08:27:10Z"
-  }
+  },
+  "aiSummary": "Users primarily praise TiPay Mitra for its efficient and easy-to-use AEPS and mATM services, with many long-term users describing it as a helpful tool for their business operations. While the app maintains a high average rating with a strong majority of five-star reviews, a small subset of users expresses significant frustration, labeling the platform as fraudulent and complaining about unresponsive customer support. Some new users are still in the process of onboarding, specifically waiting for KYC approval to begin using the services. Overall, the feedback is polarized between satisfied customers who rely on the app for daily transactions and those who have had negative experiences with support and service reliability.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 9
  },
  {
   "appId": "in.sancharpay.partner.app",
@@ -1725,7 +1851,10 @@
    "themes": [],
    "newest": "2026-10-09T13:24:03Z",
    "oldest": "2026-03-04T06:36:28Z"
-  }
+  },
+  "aiSummary": "Users praise Sanchar Pay as a very good fintech application that makes AEPS transactions, cash withdrawals, balance checks, mini statements, and bill recharges easy while offering good commissions. The users praising the app appear to be retailers or agents using it for micro ATM services and money transfers. The only noted failure mode is that an OTP failed to arrive. The rating pattern is notably positive, featuring six five-star reviews and only one one-star review out of the sampled feedback.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 5
  },
  {
   "appId": "in.pspdigital",
@@ -1757,7 +1886,10 @@
    "themes": [],
    "newest": "2025-10-06T20:43:45Z",
    "oldest": "2024-11-22T15:27:08Z"
-  }
+  },
+  "aiSummary": "Users generally rate the app positively with an average of four stars out of seven total ratings, heavily skewed by three five-star reviews against a single one-star review. Those who praise the software describe it as secure and easy to use, while a critical reviewer briefly labels it bad. The sampled reviews lack details on who uses the app or for what specific purpose, other than a single mention of UPI.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 4
  },
  {
   "appId": "com.partners.neomoney",
@@ -1794,7 +1926,10 @@
    ],
    "newest": "2026-12-08T10:41:28Z",
    "oldest": "2026-05-08T08:16:44Z"
-  }
+  },
+  "aiSummary": "Users who like the app praise its smooth and clean user interface, fast and secure transactions, and reliable banking and AEPS services such as cash withdrawals, balance inquiries, and mini-statements using an Aadhaar number and fingerprint. Conversely, dissatisfied users complain that the app frequently lags, displays multi-device connection errors, and features unresponsive customer support that fails to resolve issues. Negative reviewers also report being unable to complete the KYC process, having settlements blocked with funds stuck, and labeling the service as fraudulent. The app is primarily used by retailers and business partners for digital financial services. The review distribution is notably polarized, split between positive five-star ratings and negative one-star ratings.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 11
  },
  {
   "appId": "com.aepsxproapp",
@@ -1835,7 +1970,10 @@
    ],
    "newest": "2026-05-11T10:32:35Z",
    "oldest": "2025-06-07T13:44:51Z"
-  }
+  },
+  "aiSummary": "Users who praise the app highlight its smooth and reliable Aadhaar Enabled Payment System for withdrawals and balance checks, along with positive remarks for PAN card services, bill payments, recharges, and money transfers. Reviewers also appreciate the wide range of available services and higher commissions compared to similar platforms. Conversely, dissatisfied users strongly label the app a scam and fraud, reporting issues with blocked or deactivated IDs, repeated demands for extra money after registration fees, unresponsive support, and stolen funds or data. The rating pattern is notably polarized, split entirely between high five-star ratings and lowest one-star reviews with no intermediate scores. The users appear to be agents or merchants utilizing the platform for digital financial services and business operations.",
+  "aiSummaryProvider": "gemini:gemini-2.5-flash",
+  "aiSummaryReviews": 9
  },
  {
   "appId": "com.fin.mpaid",
@@ -1867,7 +2005,10 @@
    "themes": [],
    "newest": "2026-01-27T00:24:57Z",
    "oldest": "2025-04-20T13:45:32Z"
-  }
+  },
+  "aiSummary": "Users appreciate the MPaid app for its seamless, user-friendly interface and helpful customer service. Despite these positive remarks, the overall experience is mixed, as evidenced by a three-star review citing bad service. While the app holds a high average rating of 4.67 based on six store ratings, the small sample of feedback highlights a divide between those satisfied with the platform's usability and those dissatisfied with the service quality. The limited data does not specify the professional context of the users, though the app's title suggests it is used for financial services like AEPS, DMT, and recharges.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 2
  },
  {
   "appId": "com.inremit.rapayments",
@@ -1899,6 +2040,9 @@
    "themes": [],
    "newest": "2026-11-19T17:54:09Z",
    "oldest": "2026-07-03T13:36:33Z"
-  }
+  },
+  "aiSummary": "Based on the sampled reviews and a low store rating of 2.6 out of 5 stars, users are evenly divided between total satisfaction and complete failure. Reviewers who praise the app are retail agents who appreciate the nice services and supportive customer team for AEPS agent tasks. Conversely, the main complaints involve technical failure modes, specifically that the app is simply not working and suffers from frequent server downtime.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 4
  }
 ]

@@ -42,7 +42,10 @@
    ],
    "newest": "2026-12-12T12:33:18Z",
    "oldest": "2026-12-06T01:31:28Z"
-  }
+  },
+  "aiSummary": "Users generally praise the app for providing convenient, fast, and reliable digital payment services, including bill payments, mobile recharges, and daily UPI transactions. Despite a high average rating, dissatisfied users frequently report significant issues with unresponsive customer support and a lack of direct contact options for resolving financial disputes. Common failure modes include transaction delays, money being deducted without successful completion, and concerns regarding the transparency of bank transfer details. The app is widely used for everyday financial management, though some users have experienced frustrating technical glitches such as missing transaction histories and accessibility barriers for screen reader users.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.google.android.apps.nbu.paisa.user",
@@ -87,7 +90,10 @@
    ],
    "newest": "2026-12-12T12:34:08Z",
    "oldest": "2026-12-10T15:19:54Z"
-  }
+  },
+  "aiSummary": "Users generally praise Google Pay for its speed and simple interface, frequently relying on it for daily tasks like store payments and sending money to friends. However, the app faces significant criticism regarding technical glitches, such as frozen screens during transactions and failures to process balance checks or money transfers. Negative feedback also highlights frustration with unresponsive customer support, the introduction of convenience fees for bill payments, and concerns over unnecessary location tracking. While the app maintains a high average rating, some users express disappointment over outdated recharge plans, a lack of meaningful cashback rewards, and unresolved issues with failed transactions from the past.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "net.one97.paytm",
@@ -132,7 +138,10 @@
    ],
    "newest": "2026-12-12T12:33:39Z",
    "oldest": "2026-12-07T17:20:15Z"
-  }
+  },
+  "aiSummary": "Users generally view the app as a convenient and effective tool for daily financial transactions, reflected in a high average rating of 4.64 stars. However, significant dissatisfaction arises from unresponsive customer support, difficulties with refund policies for travel bookings, and perceived issues with cashback reliability. Some users report technical frustrations, including app freezes, startup glitches, and inconsistent UPI verification displays. While many rely on the platform for payments and insurance, others express concerns regarding the handling of personal identification data and the transparency of promotional offers.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.whizdm.moneyview.loans",
@@ -177,7 +186,10 @@
    ],
    "newest": "2026-12-12T12:33:20Z",
    "oldest": "2026-12-06T21:25:37Z"
-  }
+  },
+  "aiSummary": "Users generally praise the app for providing financial support and quick loan disbursals, particularly for individuals with lower credit scores. However, the experience is polarized, as evidenced by a high volume of five-star ratings contrasted with a significant number of one-star reviews citing poor service. Common complaints include unresponsive customer support, delays in loan disbursement or credit updates, and technical failures like app crashes or issues with selfie verification and screen overlays. Users frequently turn to the app during financial emergencies, but many express frustration over high interest rates, hidden fees, and difficulties in navigating the loan application and repayment processes.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "org.altruist.BajajExperia",
@@ -222,7 +234,10 @@
    ],
    "newest": "2026-12-12T12:32:48Z",
    "oldest": "2026-12-05T04:30:24Z"
-  }
+  },
+  "aiSummary": "The Bajaj Finance app maintains a high average rating of 4.55 stars, with the vast majority of users providing 5-star reviews, likely reflecting satisfaction with loan approvals and long-term financial support. However, a notable segment of users reports significant frustration with the app's performance, frequently citing slow loading times, freezing screens, and an inability to access loan details. Common complaints also include unresponsive customer support, unexpected hidden charges, and discrepancies in EMI payment processing. Users primarily rely on the platform to manage personal loans, check EMI statuses, and access financial services, though many express dissatisfaction when these core functions fail to operate reliably.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.kreditbee.android",
@@ -267,7 +282,10 @@
    ],
    "newest": "2026-12-12T12:31:32Z",
    "oldest": "2026-12-04T07:09:56Z"
-  }
+  },
+  "aiSummary": "KreditBee maintains a high overall rating of 4.63 stars, with the vast majority of users praising the app for its user-friendly interface, fast loan approval process, and smooth disbursement of funds. Conversely, negative feedback centers on unprofessional collection practices, including reports of rude behavior and harassment by recovery agents, as well as unresponsive customer support. Some users express frustration regarding opaque lending policies, issues with credit limit eligibility after loan repayment, and difficulties with account or wallet access. The app is primarily used by individuals seeking personal loans, with some long-term customers noting inconsistencies in service quality despite a history of timely repayments.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.naviapp",
@@ -312,7 +330,10 @@
    ],
    "newest": "2026-12-12T12:34:22Z",
    "oldest": "2026-12-10T09:28:28Z"
-  }
+  },
+  "aiSummary": "Users generally appreciate the app for its functional UPI payment services, ease of use, and opportunities to earn rewards or cashback. However, a significant number of users express frustration with the referral program, frequently describing the advertised rewards as misleading or lower than expected. Other common complaints involve high interest rates on personal loans, difficulties in reaching customer support, and technical issues such as security warnings or problems with investment portfolio tracking. The app is primarily used for financial transactions, personal loans, and investments, and despite a high average rating, some users report dissatisfaction with rigid account settings and unresponsive support channels.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "in.org.npci.upiapp",
@@ -357,7 +378,10 @@
    ],
    "newest": "2026-12-12T11:43:38Z",
    "oldest": "2026-10-28T13:01:07Z"
-  }
+  },
+  "aiSummary": "Users are divided on the BHIM app, with a notable rating polarization where 5-star reviews praise its efficiency, ease of use, and convenient features like password-free payments and biometric login. Conversely, many users report significant frustration with slow performance, frequent glitches, and failed transactions, particularly regarding UPI Lite wallet credits and login issues. Common complaints highlight unresponsive customer support, intrusive promotional banners, and a lack of competitive cashback offers compared to rival apps. While some users rely on the app for daily payments and train ticket purchases, others find the frequent logout errors and technical instability to be a major barrier to reliable use.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.mobikwik_new",
@@ -402,7 +426,10 @@
    ],
    "newest": "2026-12-12T12:33:04Z",
    "oldest": "2026-11-23T18:27:55Z"
-  }
+  },
+  "aiSummary": "Users appreciate the app for its user-friendly interface and the ability to maintain a digital wallet without a traditional bank account. However, the overall sentiment is polarized, with a significant number of one-star reviews contributing to a lower average rating than the store-wide score. Common complaints include unresponsive customer support, issues with wallet activation and account blocking, and dissatisfaction with the SuperCash reward system, which users find difficult to utilize. Some users also report technical frustrations regarding verification failures, security alerts that flag legitimate software, and missing features like UPI fingerprint authentication. The app is primarily used for daily payments and financial services, though some users express concerns regarding the reliability of investment returns and referral programs.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.phonepe.app.business",
@@ -447,7 +474,10 @@
    ],
    "newest": "2026-12-11T09:34:24Z",
    "oldest": "2026-05-31T08:52:45Z"
-  }
+  },
+  "aiSummary": "Users primarily utilize the PhonePe Business app for merchant payment collections and accessing financial services like loans. While some appreciate the platform for its ease of money collection and transaction transparency, the app suffers from a significantly low average rating of 2.45 stars in the sampled data, with over half of all reviews being one-star. The most frequent complaints center on unresponsive customer support, hidden or unexpected monthly charges for hardware like smart speakers and POS machines, and persistent glitches during the KYC onboarding process. Additionally, merchants report frustration with loan application failures that negatively impact their credit scores and frequent delays in payment settlements.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.axis.mobile",
@@ -492,7 +522,10 @@
    ],
    "newest": "2026-12-12T12:23:08Z",
    "oldest": "2026-11-16T07:20:50Z"
-  }
+  },
+  "aiSummary": "Users generally appreciate the app for its convenience, noting that it allows them to manage account details like contact information and branch locations from home. However, the app suffers from a polarized rating distribution, with a significant number of one-star reviews citing poor customer service, hidden charges, and difficulties with account opening or video KYC processes. Frequent technical complaints include persistent error messages, unreliable performance, and a recurring security warning that incorrectly flags the app as being installed from an unauthorized source. Some users also find the interface cluttered and difficult to navigate, while others report frustrating login issues related to SIM verification.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.dreamplug.androidapp",
@@ -537,7 +570,10 @@
    ],
    "newest": "2026-12-12T12:13:04Z",
    "oldest": "2026-09-26T13:33:27Z"
-  }
+  },
+  "aiSummary": "Users primarily utilize the app to manage and pay credit card bills, with some praising its convenience and accessibility improvements. However, the app faces significant criticism regarding unresponsive customer support, high platform fees, and difficulties in canceling auto-pay features. Users also express frustration over aggressive loan recovery calls and a perceived decline in the value of rewards. The rating distribution is notably polarized, featuring a high volume of both five-star and one-star reviews, resulting in an average rating significantly lower than the store's overall score.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.balancehero.truebalance",
@@ -582,7 +618,10 @@
    ],
    "newest": "2026-12-12T12:27:41Z",
    "oldest": "2026-12-03T13:54:14Z"
-  }
+  },
+  "aiSummary": "Users generally appreciate the app for its quick and seamless repayment process, with many long-term customers initially valuing it as a helpful resource during financial peaks. However, the experience is polarized, as evidenced by a significant number of one-star reviews despite a high overall average rating. The primary complaints involve the refusal to grant new loans despite a history of timely EMI payments, high interest rates, and unresponsive customer support when issues like unauthorized deductions or payment errors occur. Users frequently express frustration that the promised benefits of maintaining a good repayment record, such as increased loan limits, are not being honored.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "money.super.payments",
@@ -627,7 +666,10 @@
    ],
    "newest": "2026-12-12T12:33:55Z",
    "oldest": "2026-12-04T17:36:37Z"
-  }
+  },
+  "aiSummary": "Users generally praise the app for its user-friendly interface, smooth navigation, and generous cashback rewards compared to other UPI platforms. However, the app faces significant criticism regarding failed transactions where money is deducted from bank accounts but not credited to the intended recipients, leading to frustration over a lack of accountability. Many negative reviews highlight unresponsive customer support and an ineffective AI chatbot when users attempt to resolve these payment failures or login issues. Users primarily rely on the app for daily UPI transactions, credit card bill payments, and reward accumulation, though some express disappointment over the reduction of cashback offers and the removal of specific gift card options. Despite these issues, the app maintains a high overall rating, with a large majority of users providing 5-star reviews.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.fampay.in",
@@ -672,7 +714,10 @@
    ],
    "newest": "2026-12-12T12:33:57Z",
    "oldest": "2026-12-07T17:33:27Z"
-  }
+  },
+  "aiSummary": "Users generally view FamApp as a helpful financial tool for students and minors, reflected in a strong overall rating of 4.395 stars from the sampled reviews. However, significant frustration exists regarding unresponsive customer support and technical failures, specifically involving stuck transactions and blocked accounts. Users frequently report that money remains trapped in the app due to processing errors or security locks, with many unable to reach a resolution through existing support channels. The app is primarily used by younger individuals for digital payments, though some users express dissatisfaction with fees associated with KYC verification and recurring transaction failures.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.freecharge.android",
@@ -717,7 +762,10 @@
    ],
    "newest": "2026-12-12T10:22:04Z",
    "oldest": "2026-03-20T11:01:21Z"
-  }
+  },
+  "aiSummary": "Users are divided on the app, as evidenced by a polarized rating distribution that includes a high volume of both five-star and one-star reviews. Those who praise the app highlight its speed and smooth performance for UPI transactions. Conversely, many users report significant frustration regarding unresponsive customer support, difficulty accessing or withdrawing funds from their wallets, and unexpected auto-debit charges. Long-term users have also noted that recent security updates cause the app to crash or close unexpectedly on certain devices. Overall, the app is primarily used for digital payments and wallet management, though reliability issues remain a major concern for a large portion of the user base.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.google.android.apps.nbu.paisa.merchant",
@@ -762,7 +810,10 @@
    ],
    "newest": "2026-12-12T09:31:12Z",
    "oldest": "2026-04-02T16:47:20Z"
-  }
+  },
+  "aiSummary": "Users who appreciate the app describe it as a trusted and simple tool for managing business payments and brand visibility. However, the overall sentiment is polarized, with a significant number of one-star ratings contributing to an average of 3.59 stars in the sample. The primary complaints center on unresponsive customer support, unreliable settlement processes where funds remain stuck, and difficulties with the verification or KYC process. Merchants, such as shop owners, frequently use the app for payment collection and express a desire for better features to track transactions across multiple staff members or QR codes.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.tatadigital.tcp",
@@ -807,7 +858,10 @@
    ],
    "newest": "2026-12-12T11:35:25Z",
    "oldest": "2026-04-17T08:58:05Z"
-  }
+  },
+  "aiSummary": "Users praise the app as a convenient all-in-one platform that successfully integrates shopping, travel, groceries, and financial services with attractive rewards. However, the app suffers from a significant disparity between its store rating and the sampled reviews, which show a high volume of one-star feedback. The primary complaints focus on persistent technical glitches, particularly regarding UPI registration failures and slow performance, compounded by reports of unresponsive customer support. Users frequently attempt to use the app for credit card management, UPI transactions, and retail shopping, but often encounter errors that prevent them from completing these tasks or resolving account-related issues.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.indiaBulls",
@@ -852,7 +906,10 @@
    ],
    "newest": "2026-12-12T07:53:42Z",
    "oldest": "2024-07-31T08:32:03Z"
-  }
+  },
+  "aiSummary": "The overall store rating of 3.28 is heavily dragged down by a much worse sampled average of 1.74 stars, driven overwhelmingly by 1-star reviews. Users frequently complain about unhelpful customer support, issues with login and card activation, blocked accounts, and unexpected upfront charges like processing fees or subscription costs despite unfulfilled loans. Others report serious grievances including loans applied for in their name without consent, damaged credit scores, and failure to disburse approved funds. Customers primarily use or attempt to use the application to apply for loans, manage credit or freedom cards, make repayments, and complete video KYC verifications.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "indwin.c3.shareapp",
@@ -897,7 +954,10 @@
    ],
    "newest": "2026-12-12T12:30:07Z",
    "oldest": "2026-11-27T17:49:13Z"
-  }
+  },
+  "aiSummary": "Users generally appreciate the app for its polished UI/UX, transparent banking facilities, and seamless UPI payment experience. However, the platform faces significant criticism regarding unresponsive customer support and sudden, unexplained account or credit card suspensions. Many users express frustration over rigid internal policies, difficulties with KYC registration, and technical glitches during UPI setup. While some enjoy the EMI features and weekly offers, others find the gamified reward systems like the meteor game disappointing and difficult to navigate. Despite a high overall rating, the negative feedback highlights a recurring pattern of users feeling abandoned by the backend service when they encounter account-related issues.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.popclub.android",
@@ -942,7 +1002,10 @@
    ],
    "newest": "2026-12-12T12:27:34Z",
    "oldest": "2026-09-27T05:52:10Z"
-  }
+  },
+  "aiSummary": "Users appreciate the app for its aesthetic user interface and specific features like personalized QR codes, with some long-term users noting significant growth over the past year. However, the overall sentiment is polarized, as evidenced by a high volume of one-star reviews that contrast with the majority of five-star ratings. The primary complaints center on unreliable delivery timelines for shop orders and unresponsive customer support when issues arise. Users also report technical frustrations, such as slow transaction history updates and a lack of intuitive search functionality within the shopping section. The app is primarily used for UPI transactions and integrated shopping, though some users find the experience glitchy during urgent financial needs.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.hdfcbank.payzapp",
@@ -987,7 +1050,10 @@
    ],
    "newest": "2026-12-12T11:26:54Z",
    "oldest": "2026-11-12T06:03:15Z"
-  }
+  },
+  "aiSummary": "Users praise the app for its simple, user-friendly interface that handles insurance premiums, mobile recharges, and bill payments efficiently. However, the overall store rating of 4.5 is contrasted by a mixed sampled average and numerous negative reviews citing technical errors, slow performance, endless loading screens, and forced updates that cause failed transactions. Main complaints include issues with wallet payments, credit card management, auto SMS verification failures, and unresponsive customer support. Users frequently rely on the application for day-to-day transactions, managing HDFC Pixel credit cards, and making UPI payments.",
+  "aiSummaryProvider": "gemini:gemini-2.5-flash",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "cards.uni.app.credit",
@@ -1032,7 +1098,10 @@
    ],
    "newest": "2026-12-12T09:54:47Z",
    "oldest": "2026-08-12T12:12:08Z"
-  }
+  },
+  "aiSummary": "The app holds a store rating of 4.47 stars out of nearly 200,000 total ratings, and the sampled reviews reflect a split between positive feedback and a high volume of one-star ratings. Users who leave positive feedback praise the app as a good combination of credit and RuPay for day-to-day spending, noting that it earns them",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "in.hanafintech",
@@ -1077,7 +1146,10 @@
    ],
    "newest": "2026-12-12T12:31:35Z",
    "oldest": "2026-11-30T15:21:36Z"
-  }
+  },
+  "aiSummary": "Based on the sampled Google Play reviews, the app holds a store rating of 4.5 and an average sample rating of 4.2 stars, indicating a generally positive reception alongside notable dissatisfaction. Users who praise the app highlight its usefulness for financial emergencies, fast processing, instant disbursal, and multilingual customer support. Conversely, main complaints focus on aggressive harassment and threatening calls before EMI due dates, high interest rates, unexpected hidden charges, and sudden loan rejections or paused applications despite timely or early repayments. The recurring context shows that customers primarily use the app to secure quick personal loans during urgent financial situations.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.postpe.app",
@@ -1122,7 +1194,10 @@
    ],
    "newest": "2026-12-12T12:30:33Z",
    "oldest": "2026-10-23T11:10:43Z"
-  }
+  },
+  "aiSummary": "Users use the BharatPe app for digital transactions, receiving loans, and managing rewards. Praise is mixed, with some noting good transaction execution and overall improvements, while the store rating of 4.62 out of 5 is tempered by a notable volume of one-star reviews complaining about poor service. Main complaints center on unresponsive customer support, unexpected money deductions like loan processing fees or unexplained charges, slow interface performance, login and OTP detection failures, and blocked accounts. Other recurring issues include missing reward points, transaction settlement delays, and being forced repeatedly to grant location permissions.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.creditcard.onecard",
@@ -1167,7 +1242,10 @@
    ],
    "newest": "2026-12-12T12:11:40Z",
    "oldest": "2026-06-01T10:51:58Z"
-  }
+  },
+  "aiSummary": "Users who have a positive experience praise an easy application process and physical verification, noting that the app can sometimes work well and be fast. However, the overall rating pattern shows notable negativity, with a high volume of low one-star ratings and a low average among the sampled reviews. The main complaints center around severe login and sign-in errors like automatic logouts, white screens, and invalid email prompts, along with unhelpful customer support and unresponsive chat bots that fail to resolve issues. Users also report problems with fixed deposit-backed card applications remaining stuck on waitlists or blocked, transaction declines with slow refunds, and a recent UI update that made the app harder to use and blocked VPN access. Based on the reviews, users interact with the app for fixed deposit-backed credit cards, tracking rewards, and managing everyday card transactions.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.shriram.one",
@@ -1212,7 +1290,10 @@
    ],
    "newest": "2026-12-12T09:15:19Z",
    "oldest": "2026-04-17T07:53:37Z"
-  }
+  },
+  "aiSummary": "Users of the Shriram One app praise its simplicity, fast performance for managing financial needs, and ability to handle UPI payments, bill payments, loans, and fixed deposits in one place, along with cashback offers. However, the app has a polarized rating pattern with many 1-star reviews alongside 5-star ones, reflecting significant dissatisfaction. Main complaints and failure modes include unresponsive customer support, failed recharges where money is deducted, slow and glitchy UI performance, unupdated vehicle loan or EMI details, and unexpected loan accounts or charges. Users primarily rely on the platform for personal finance management, including loans, recharges, and daily digital transactions.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "money.jupiter",
@@ -1257,7 +1338,10 @@
    ],
    "newest": "2026-12-12T07:42:36Z",
    "oldest": "2026-05-13T10:22:38Z"
-  }
+  },
+  "aiSummary": "Users praise specific app features like Pots and Xtraboost, while noting a severe polarization in store ratings with over a thousand 1-star reviews sitting alongside hundreds of 5-star ratings. The primary complaints focus on unresponsive customer support, difficulty closing accounts or getting refunds, stuck money, and reduced value or changing rules for rewards like jewels and vouchers. Customers use the app for digital banking and financial management, including salary accounts and credit card bill payments, though many express deep frustration over app interface limitations, unhelpful chat bots, and version compatibility errors.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "in.gokiwi.kiwitpap",
@@ -1302,7 +1386,10 @@
    ],
    "newest": "2026-12-12T12:32:05Z",
    "oldest": "2026-12-07T09:04:57Z"
-  }
+  },
+  "aiSummary": "Users generally rate the app very highly, with the vast majority of the sampled reviews awarding five stars, though a small minority left one-star ratings. Users praise the clean, clutter-free user interface, the cashback on small spends, and promotional campaigns. The main complaints and failure modes include technical issues like apps getting stuck on loading screens or running on GIFs after initial registration, long or delayed application approval statuses, failed transactions with delayed reversals, billing and payment issues, and a reduction in rewards or incorrect coin deductions. Users utilize the app for managing their Rupay UPI credit cards, making transactions, and earning rewards or cashbacks.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.alertbox.app",
@@ -1347,7 +1434,10 @@
    ],
    "newest": "2026-12-12T10:53:49Z",
    "oldest": "2026-09-18T08:28:15Z"
-  }
+  },
+  "aiSummary": "The app maintains a generally positive average rating of 4.33 stars, with a significant majority of users providing 5-star reviews. While some users praise the app for being easy to use and functioning smoothly, a notable portion of negative feedback centers on unauthorized financial transactions. Specifically, users report that the app initiates recurring AutoPay charges after an initial small payment, leading to unexpected deductions of several hundred rupees. These complaints frequently mention difficulties in obtaining refunds and dissatisfaction with the subscription model, which some users describe as misleading or unwanted.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.moneytap.bnpl.app",
@@ -1392,7 +1482,10 @@
    ],
    "newest": "2026-12-12T11:09:26Z",
    "oldest": "2026-04-11T11:35:33Z"
-  }
+  },
+  "aiSummary": "Users who have had positive experiences with Freo describe it as a functional tool for obtaining loans and credit that has worked reliably for them over long periods. However, the app suffers from a highly polarized rating distribution, with nearly half of the sampled reviews awarding only one star. The primary complaints involve significant delays or failures in loan disbursement, payments being debited from user accounts without being reflected in the app, and a lack of responsive customer support to resolve these issues. Users frequently report frustration with technical glitches, such as account lockouts or frozen screens, which prevent them from managing their repayments or accessing their credit limits.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.novio.customer",
@@ -1437,7 +1530,10 @@
    ],
    "newest": "2026-12-12T10:08:07Z",
    "oldest": "2026-09-01T14:37:44Z"
-  }
+  },
+  "aiSummary": "The app holds a generally positive store rating of 4.7 with a significant cluster of 1-star reviews totaling 316 out of the sampled feedback. Users who praise the app highlight its clean and user-friendly interface, quick virtual card approval, smooth RuPay credit card access linked to a Fixed Deposit without needing income proof, and features like cashback, rewards, and card management tools. On the other hand, the main complaints focus on unresponsive or pathetic customer support, sudden changes to terms like increased FD maturity dates and added annual or cancellation charges, predatory fee traps, unexpected fines wiping out FD interest, and failed transactions. Reviewers typically use the app for UPI payments and managing FD-backed credit cards, while experiencing friction around technical issues like PIN generation and unexpected updates to terms and conditions.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.kiranaapps.app",
@@ -1482,7 +1578,10 @@
    ],
    "newest": "2026-12-11T18:06:32Z",
    "oldest": "2026-02-12T12:11:32Z"
-  }
+  },
+  "aiSummary": "Users who praise the app, particularly small shop owners and delivery workers, value the convenience of receiving instant voice alerts for UPI payments, which eliminates the need to manually check their phones during busy periods. Conversely, a significant number of negative reviews describe a subscription trap where users are charged monthly fees, such as 199 rupees, after being led to believe they were only paying a small, refundable trial fee. These dissatisfied users frequently report that these charges occur without clear consent and that the app continues to deduct money even after deletion. While the overall store rating is high at 4.5, the sampled reviews show a polarized experience with a notable cluster of one-star ratings centered on these billing concerns and unresponsive support.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.eroute.omnicard",
@@ -1527,7 +1626,10 @@
    ],
    "newest": "2026-12-12T11:22:08Z",
    "oldest": "2025-11-02T08:45:49Z"
-  }
+  },
+  "aiSummary": "Users of OmniCard appreciate its smooth performance for payments, scanning, and tracking, noting it is especially useful for teenagers and minors to learn independent spending while allowing parents to monitor activity. However, the app holds a notable 1-star count among its 38,998 total ratings alongside an overall average of about 4.1 stars. The most frequent complaints center on mandatory paid plans and subscriptions priced around 249 or 599 rupees required just to use the wallet, perform KYC, or order cards. Users also report failed KYC processing, undelivered physical cards, an inability to withdraw added funds without paying for a plan, sudden wallet restrictions or blocks, and unresponsive customer support.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.kreditpe.android.app",
@@ -1572,7 +1674,10 @@
    ],
    "newest": "2026-12-12T12:12:26Z",
    "oldest": "2026-03-04T05:56:09Z"
-  }
+  },
+  "aiSummary": "Users primarily use Kredit.Pe for credit cards, checking credit scores, redeeming vouchers, and making deposits, reflecting its role as a fintech application. Reviewers praise helpful support staff who resolve login or account flagging issues quickly, while the overall store rating sits high at roughly 4.5 stars out of over 9,000 ratings. However, major complaints center on unresponsive customer service, uncredited or mishashed transactions, failures regarding voucher redemption and refunds going to old bank accounts, and severe privacy concerns due to spam calls and messages after submitting personal identification details like PAN and Aadhaar.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.herofincorp.diyjourneys",
@@ -1617,7 +1722,10 @@
    ],
    "newest": "2026-12-12T08:24:46Z",
    "oldest": "2026-09-02T10:37:53Z"
-  }
+  },
+  "aiSummary": "Users generally praise the app for offering a paperless, quick digital loan application and approval process alongside UPI money transfers, with many noting it as a genuine and trusted service. However, negative reviews highlight significant issues such as unresponsive customer support, technical glitches like apps not working for EMI payments or updates hiding loan details, and problems with loan foreclosure payments, refunds, and sudden application rejections. The app is used by individuals seeking personal loans and daily banking or financial needs. Notably, despite having a high overall store rating of about 4.3 stars with a large majority of five-star ratings, there is a notable cluster of one-star complaints regarding failed transactions and poor support.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.trackmyphones.upipaymentannouncer",
@@ -1662,7 +1770,10 @@
    ],
    "newest": "2026-12-12T10:36:53Z",
    "oldest": "2026-04-17T08:47:48Z"
-  }
+  },
+  "aiSummary": "Users who leave positive reviews praise the app for being free and effective at announcing UPI payments immediately upon arrival, making it a wonderful tool for their needs. However, negative reviews highlight significant technical issues, including the app failing to announce payments unless kept open, closing automatically in the background despite battery optimization adjustments, and occasionally causing unexpected financial charges or unauthorized deductions. Some users also report missed announcements that force them to manually check their bank accounts, alongside requests to add support for more UPI applications. Despite these complaints, the overall reception is generally positive, reflected in a high store rating of roughly 4.4 stars backed by over seventy-six thousand ratings where five-star reviews vastly outnumber one-star ratings.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.canarabhim.upiapp.mobility",
@@ -1707,7 +1818,10 @@
    ],
    "newest": "2026-12-12T08:32:12Z",
    "oldest": "2026-01-20T05:34:59Z"
-  }
+  },
+  "aiSummary": "Users generally appreciate the Canara ai1Pe app for its convenience in managing digital payments and its role as a dedicated banking tool. However, the app receives a polarized reception, with a significant number of one-star reviews highlighting technical failures such as registration blocks, transaction delays, and system glitches on certain Android versions. Common complaints focus on the app being slow to open, restrictive regarding phone OS requirements, and lacking flexibility in managing UPI IDs. Users primarily rely on the app for everyday financial transactions and mobile recharges, though some report frustration with unresolved payment issues and account access errors.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "xyz.multipl.multipl",
@@ -1752,7 +1866,10 @@
    ],
    "newest": "2026-12-12T10:39:02Z",
    "oldest": "2021-01-05T13:10:51Z"
-  }
+  },
+  "aiSummary": "Based on the provided review data, the app holds an overall store rating of 4.15 from over 5,000 ratings, though the sampled reviews average 3.69 stars with a notable polarization between high ratings and 1-star complaints. Users who praise the app like its unique goal-oriented savings concept, partnerships with lifestyle brands, and sleek, smooth user interface. Conversely, the main complaints focus on unresponsive or poor customer support, slow refund times upon canceling goals, and opaque investment information. Users also report issues with misleading promotional offers, such as brand vouchers tied to specific partner goals, and a complicated process for redeeming earnings. People appear to use the app for small savings goals, lifestyle purchases, and investments tailored to personal interests.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.salaryse.android",
@@ -1797,7 +1914,10 @@
    ],
    "newest": "2026-12-12T12:34:49Z",
    "oldest": "2026-08-24T14:44:12Z"
-  }
+  },
+  "aiSummary": "Users praise SalarySe for its clean, lightning-fast interface, smooth navigation, and useful features like salary-linked UPI, credit cards, and SCoins rewards. Salaried professionals primarily use the app to manage monthly finances, access funds, and handle credit-related transactions. However, major complaints center around poor app performance over time, unresponsive customer support that fails to acknowledge tickets or emails, blocked or locked wallets, and difficulties with OTP verification, video KYC processes, and sudden credit application rejections. The store rating is 4.53 out of 5 stars with a total of 5,856 ratings, while the sampled reviews average 4.08 stars and reveal a polarized distribution driven by a substantial minority of one-star ratings alongside a large majority of five-star reviews.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.usfb.roarbank",
@@ -1842,7 +1962,10 @@
    ],
    "newest": "2026-12-12T09:51:45Z",
    "oldest": "2026-04-08T04:04:33Z"
-  }
+  },
+  "aiSummary": "The store rating stands at 3.9 out of 5 stars based on over ten thousand ratings, though the sampled reviews average a lower 2.9 stars with a polarized distribution split heavily between five-star and one-star marks. Users who praise the app highlight its clean, user-friendly, and smooth interface, noting it helps beginners start their credit journey. Conversely, the main complaints center on unresponsive customer support, application rejections for users without traditional last names or despite high CIBIL scores, low credit limits such as one thousand rupees, and high interest or late payment charges. Customers primarily use the app for managing credit cards, checking transactions, viewing statements, and making payments.",
+  "aiSummaryProvider": "gemini:gemini-2.5-flash",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.lcode.smartz",
@@ -1887,7 +2010,10 @@
    ],
    "newest": "2026-11-30T09:31:54Z",
    "oldest": "2017-02-01T14:39:31Z"
-  }
+  },
+  "aiSummary": "The BHIM KBL UPI app holds a polarized rating distribution, with a significant divide between highly satisfied users and those reporting critical failures. Positive reviews highlight the app's clean, lightweight interface and its ability to manage accounts from different banks effectively. Conversely, the most frequent complaints involve failed transactions where money is deducted without completion, unresponsive customer support, and persistent issues with UPI PIN recovery and device binding. Users often struggle with technical glitches like error codes, SIM verification loops, and restrictive security features that prevent them from completing essential financial tasks.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.euronet.iobupi",
@@ -1932,7 +2058,10 @@
    ],
    "newest": "2026-12-07T12:23:04Z",
    "oldest": "2024-10-19T04:53:45Z"
-  }
+  },
+  "aiSummary": "Users who praise the app highlight its good interface and mention that certain previous issues have been rectified in recent updates. However, the overall store rating reflects a mixed reception, backed by a notable number of one-star ratings complaining that the app is slow, clunky, and fails during critical transactions. The main failure modes include transaction failures with delayed or missing refunds, issues with the forgot password and UPI PIN features, and problems specifically concerning UPI Lite where added balances disappear. Customers primarily use the app for financial transactions, money transfers, and managing bank accounts, but they frequently encounter server errors, unresponsive customer support, and forced updates that hinder urgent usage.",
+  "aiSummaryProvider": "gemini:gemini-2.5-flash",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.lcode.ucoupi",
@@ -1977,7 +2106,10 @@
    ],
    "newest": "2026-11-16T15:11:49Z",
    "oldest": "2016-08-29T16:43:06Z"
-  }
+  },
+  "aiSummary": "Users of the BHIM UCO UPI app express mixed opinions, reflected in a store rating average of about 3.3 stars alongside a polarized rating distribution featuring high counts of both five-star and one-star reviews. Those who leave positive feedback praise smooth registration processes and hassle-free operation. Conversely, main complaints focus on persistent network and server errors, failed transactions, blocked or locked user IDs and wallets that cannot be easily reset or deregistered, and limitations regarding virtual IDs and account management. Users also suggest various improvements such as dark mode, biometric authentication, UI updates, and consolidating multiple bank services into a single app.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.yesbank.yespaynext",
@@ -2022,7 +2154,10 @@
    ],
    "newest": "2026-12-12T10:38:44Z",
    "oldest": "2023-10-28T13:52:51Z"
-  }
+  },
+  "aiSummary": "Users who enjoy the app praise its user-friendly interface and its efficiency for managing financial transactions and payments. However, the app has a polarized rating distribution, with a significant number of one-star reviews highlighting critical technical failures such as persistent login loops, registration errors, and issues with Android 15 compatibility. Many users report frustration with unresponsive customer support, unresolved bugs, and difficulties accessing funds, specifically regarding UPI Lite balances and account holds. While some appreciate the quick transaction capabilities, others are dissatisfied with the rewards system and the presence of features labeled as coming soon.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "omnicash.rio.app",
@@ -2067,7 +2202,10 @@
    ],
    "newest": "2026-12-12T12:25:37Z",
    "oldest": "2025-09-05T14:34:04Z"
-  }
+  },
+  "aiSummary": "Users use the app for UPI transactions, managing credit cards, and earning rewards or cashback. Positive reviewers praise recent updates for making the app faster, more stable, and more responsive with fewer delays during syncing. However, a notable number of one-star reviews pull down the overall store rating, pointing to a stark divide in user experiences. The main complaints involve blocked UPI device verification, unfulfilled or withheld cashback and gift card rewards, unresponsive customer support, and app glitches that slow down transactions or prevent cashback redemption. Some users also report deceptive campaign promises and frustrations with loan or card features.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.canarabank.voucher",
@@ -2104,7 +2242,10 @@
    ],
    "newest": "2026-11-13T14:45:10Z",
    "oldest": "2021-11-28T14:54:24Z"
-  }
+  },
+  "aiSummary": "Users who left positive feedback describe the app as good and amazing, while the average store rating of 3.87 reflects a mix of very high and very low scores. The primary complaints focus on the app failing to work, not opening after installation, issues with downloading even on Wi-Fi, and OTP generation failures. Some users express frustration over wasting time and question the app's functionality compared to standard payment services like Google Pay. The sampled reviews do not provide enough context to determine who uses the app or for what specific purpose, other than general mobile banking needs.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "in.jodo.collect.collect",
@@ -2149,7 +2290,10 @@
    ],
    "newest": "2026-12-12T11:40:07Z",
    "oldest": "2025-08-19T12:08:16Z"
-  }
+  },
+  "aiSummary": "The app maintains a high average rating of 4.77 stars, with the vast majority of users providing 5-star reviews. Business owners, including those in retail, finance, and service sectors, praise the app for simplifying payment collection and managing customer mandates. However, negative feedback highlights significant frustrations regarding unresponsive customer support and delays in the KYC verification process. Some users also report technical glitches, such as non-functional contact buttons and slow settlement times, leading to concerns about the reliability of the payment process.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.sib.mpos",
@@ -2194,7 +2338,10 @@
    ],
    "newest": "2026-10-20T15:29:28Z",
    "oldest": "2017-03-17T14:13:08Z"
-  }
+  },
+  "aiSummary": "Users who reviewed the app describe using it as merchants or businesses for handling digital payments and tracking transactions. Positive reviewers praise the app as handy and beneficial for corporate use, with some offering feature suggestions like static QR code downloads. However, the app has a polarized rating pattern with a high number of one-star reviews alongside five-star ratings, bringing the sample average down. Main complaints include missing voice notification sounds, unexpected automatic logouts that disrupt notifications, apps closing when viewing transaction lists, delayed or missing POS receipts, and the inability to accept funds from credit cards linked through UPI IDs. Users also report poor customer service, noting they are forced to visit the bank for basic tasks like activation, and face issues with device security error messages or constant authentication requirements.",
+  "aiSummaryProvider": "gemini:gemini-2.5-flash",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.livquik.app",
@@ -2239,6 +2386,9 @@
    ],
    "newest": "2026-12-09T12:47:43Z",
    "oldest": "2023-06-09T10:43:34Z"
-  }
+  },
+  "aiSummary": "Users primarily use the app for managing Fastag accounts, mobile recharges, and wallet payments, with some business users utilizing it for vehicles like trucks. While a small number of reviews praise the app for helpful customer support and useful features, the overall rating pattern is notably poor, leaning heavily toward 1-star reviews. The most frequent complaints center on completely unresponsive or rude customer service, long delays and missing updates for recharges and account closures, and severe technical issues like slow performance, timeouts, and unaddressed Fastag deductions. Additional user feedback requests missing features such as statement download options and video KYC enablement in certain regions.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  }
 ]

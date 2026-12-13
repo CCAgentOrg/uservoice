@@ -1,8 +1,9 @@
 import { StrictMode } from 'react'
-import { HashRouter, Routes, Route, Navigate } from 'react-router-dom'
+import { HashRouter, Routes, Route } from 'react-router-dom'
 import { createRoot } from 'react-dom/client'
 import './index.css'
 import Lists from './pages/Lists'
+import InstanceDashboard from './pages/InstanceDashboard'
 import Dashboard from './pages/Dashboard'
 import ReviewsList from './pages/ReviewsList'
 import Reviews from './pages/Reviews'
@@ -23,7 +24,7 @@ createRoot(document.getElementById('root')).render(
   <StrictMode>
     <HashRouter>
       <Routes>
-        <Route path="/" element={<Navigate to="/lists" replace />} />
+        <Route path="/" element={<InstanceDashboard />} />
         <Route path="/lists" element={<Lists />} />
         <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/reviews-list" element={<ReviewsList />} />

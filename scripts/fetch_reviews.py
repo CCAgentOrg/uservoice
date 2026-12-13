@@ -52,6 +52,7 @@ Exit code is non-zero only if the config is unreadable or no app succeeds.
 """
 
 import argparse
+import html
 import json
 import sys
 import urllib.error
@@ -319,8 +320,27 @@ def write_dashboard_outputs(apps, stem, public_dir):
     via WASM codecs; per-app files so static gzip hosting needs no
     byte-range reads). Without pyarrow, falls back to a single JSON file.
     Returns (apps_data_rel, parquet_rel_or_None) relative to public/."""
-    apps_meta = [{k: v for k, v in a.items() if k != "reviews"}
-                 | {"summary": app_summary(a)} for a in apps]
+    # Preserve AI summaries from a previous publish of this dashboard
+    # (scripts/generate_summaries.py owns them; refetch must not wipe them).
+    prior_ai = {}
+    prior_path = stem.with_name(stem.name + "-apps.json")
+    if prior_path.exists():
+        try:
+            for old in json.loads(prior_path.read_text()):
+                if old.get("aiSummary"):
+                    prior_ai[old["appId"]] = old
+        except Exception:
+            prior_ai = {}
+    apps_meta = []
+    for a in apps:
+        meta = {k: v for k, v in a.items() if k != "reviews"}
+        meta["summary"] = app_summary(a)
+        old = prior_ai.get(a["appId"])
+        if old:
+            for k in ("aiSummary", "aiSummaryProvider", "aiSummaryReviews"):
+                if old.get(k):
+                    meta[k] = old[k]
+        apps_meta.append(meta)
     apps_data_path = stem.with_name(stem.name + "-apps.json")
     apps_data_path.parent.mkdir(parents=True, exist_ok=True)
     apps_data_path.write_text(json.dumps(apps_meta, ensure_ascii=False, indent=1))
@@ -370,6 +390,150 @@ def write_dashboard_outputs(apps, stem, public_dir):
                        compression="snappy", use_dictionary=True,
                        write_statistics=True)
     return apps_rel, str(out_dir.relative_to(public_dir))
+
+
+def _manifest_entries(doc):
+    """Manifest may be the current object form or a legacy bare array."""
+    if isinstance(doc, dict):
+        return doc.get("dashboards") or []
+    return doc if isinstance(doc, list) else []
+
+
+def write_seo_files(entries, instance_cfg, public_dir, unique_app_count):
+    """Write crawlers/AEO-GEO files for the instance: llms.txt, sitemap.xml,
+    robots.txt, and one static SEO shell page per list (<id>/index.html)
+    linking into the SPA hash routes. Absolute URLs come from the instance
+    config's siteUrl when set; otherwise links stay relative."""
+    site = (instance_cfg.get("siteUrl") or "").strip()
+    base = site.rstrip("/") + "/" if site else ""
+    instance_name = instance_cfg.get("instance") or "UserVoice"
+
+    def U(p):
+        return f"{base}{p.lstrip('/')}" if base else p
+
+    total_reviews = sum(e.get("reviewCount") or 0 for e in entries)
+    total_listings = sum(e.get("appCount") or 0 for e in entries)
+
+    # --- llms.txt -----------------------------------------------------------
+    lines = [
+        f"# UserVoice · {instance_name}",
+        "",
+        f"> UserVoice is an open, static dashboard over Google Play reviews. "
+        f"This {instance_name} instance covers {len(entries)} review lists, "
+        f"{unique_app_count} unique apps ({total_listings} app-listings) and "
+        f"{total_reviews:,} fetched reviews of Indian fintech apps, in users' "
+        f"own words, verbatim from Google Play.",
+        "",
+        "## Lists",
+        "",
+    ]
+    for e in entries:
+        lines.append(
+            f"- [{e['title']}]({U(e['id'] + '/')}): {e.get('subtitle', '')} "
+            f"— {e.get('appCount', 0)} apps, {e.get('reviewCount', 0):,} fetched reviews. "
+            f"[Apps]({base}#/{e['id']}/dashboard) · "
+            f"[Reviews list]({base}#/{e['id']}/reviews) · "
+            f"[Watch (TV)]({base}#/{e['id']}/watch)")
+    lines += [
+        "",
+        "## Data",
+        "",
+        f"- [Instance overall dashboard]({base}#/)",
+        f"- [Lists index]({base}#/lists)",
+        f"- [Manifest (all lists + summaries)]({U('dashboards.json')})",
+    ]
+    for e in entries:
+        lines.append(
+            f"- {e['title']} data: [apps metadata]({U(e.get('appsData', ''))})"
+            + (f" · [reviews Parquet dir]({U(e['parquetDir'] + '/')})" if e.get("parquetDir") else ""))
+    lines += [
+        "",
+        "## Method",
+        "",
+        "- Review text is verbatim as posted on Google Play; counts labelled "
+        "'fetched reviews' are a fetched sample (per-app caps apply, see manifest), "
+        "while store rating totals come from app metadata.",
+        "- Per-app AI summaries in apps metadata are generated from sampled "
+        "reviews + rating distributions (see scripts/generate_summaries.py).",
+        "- Built with the open UserVoice engine; data refreshes via "
+        "scripts/fetch_reviews.py --instance.",
+        "",
+    ]
+    (public_dir / "llms.txt").write_text("\n".join(lines))
+
+    # --- robots.txt + sitemap.xml -------------------------------------------
+    robots = "User-agent: *\nAllow: /\n"
+    if base:
+        robots += f"Sitemap: {base}sitemap.xml\n"
+    (public_dir / "robots.txt").write_text(robots)
+    if base:
+        urls = [base] + [f"{base}{e['id']}/" for e in entries]
+        items = "\n".join(
+            f"  <url><loc>{html.escape(u)}</loc></url>" for u in urls)
+        (public_dir / "sitemap.xml").write_text(
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            f"{items}\n</urlset>\n")
+
+    # --- Per-list SEO shell pages --------------------------------------------
+    for e in entries:
+        summary = e.get("summary") or {}
+        desc = (f"{e['title']} — {e.get('subtitle', '')} "
+                f"{e.get('appCount', 0)} apps, {e.get('reviewCount', 0):,} fetched "
+                f"Google Play reviews in users' own words. UserVoice · {instance_name}.")
+        canonical = f'<link rel="canonical" href="{html.escape(base + e["id"] + "/")}" />\n' if base else ""
+        og_url = f'<meta property="og:url" content="{html.escape(base + e["id"] + "/")}" />\n' if base else ""
+        ld = {
+            "@context": "https://schema.org",
+            "@type": "Dataset",
+            "name": f"{e['title']} — UserVoice · {instance_name}",
+            "description": desc,
+            "inLanguage": "en-IN",
+            "creator": {"@type": "Organization", "name": instance_name},
+            **({"url": base + e["id"] + "/"} if base else {}),
+            "distribution": [
+                {"@type": "DataDownload", "encodingFormat": "application/json",
+                 "contentUrl": (base + e["appsData"]) if base else e.get("appsData", "")},
+            ] if e.get("appsData") else [],
+        }
+        ld_json = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
+        themes = summary.get("themes") or []
+        themes_txt = (", ".join(f"{t['label']} ({t['count']})" for t in themes)
+                      if themes else "—")
+        page = f"""<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{html.escape(e['title'])} — UserVoice · {html.escape(instance_name)}</title>
+    <meta name="description" content="{html.escape(desc, quote=True)}" />
+    {canonical}<meta property="og:type" content="website" />
+    <meta property="og:title" content="{html.escape(e['title'] + ' — UserVoice', quote=True)}" />
+    <meta property="og:description" content="{html.escape(desc, quote=True)}" />
+    {og_url}<meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">{ld_json}</script>
+  </head>
+  <body>
+    <h1>{html.escape(e['title'])}</h1>
+    <p>{html.escape(e.get('subtitle', ''))}</p>
+    <p>{e.get('appCount', 0)} apps · {e.get('reviewCount', 0):,} fetched Google Play reviews
+    {f"· weighted rating {summary.get('weightedScore')}★ ({summary.get('totalRatings', 0):,} store ratings)" if summary.get('weightedScore') else ""}
+    {f"· newest review {summary.get('newest')}" if summary.get('newest') else ""}</p>
+    <p>Top 1–2★ complaint themes: {html.escape(themes_txt)}</p>
+    <ul>
+      <li><a href="../#/{e['id']}/dashboard">Apps dashboard (with summaries)</a></li>
+      <li><a href="../#/{e['id']}/reviews">Reviews list</a></li>
+      <li><a href="../#/{e['id']}/watch">Watch (TV rotator)</a></li>
+      <li><a href="../dashboards.json">Instance manifest (all lists)</a></li>
+    </ul>
+    <p>Reviews are verbatim as posted on Google Play. Built with UserVoice.</p>
+  </body>
+</html>
+"""
+        list_dir = public_dir / e["id"]
+        list_dir.mkdir(parents=True, exist_ok=True)
+        (list_dir / "index.html").write_text(page)
+    print(f"wrote SEO files (llms.txt, robots.txt, sitemap, {len(entries)} list pages)")
 
 
 class FetchConfigError(Exception):
@@ -432,6 +596,8 @@ def main(argv=None):
     p.add_argument("--out", default=str(ROOT / "public" / "apps.json"))
     p.add_argument("--instance", help="instance file (multi-dashboard mode; overrides --config/--out)")
     p.add_argument("--dashboard", help="instance mode: fetch only this dashboard id")
+    p.add_argument("--seo-only", action="store_true",
+                   help="instance mode: regenerate manifest/SEO files from existing published data, no fetching")
     p.add_argument("--count", type=int, default=200, help="reviews per app (default 200)")
     p.add_argument("--all-reviews", action="store_true",
                    help="paginate to exhaustion instead of --count (see docstring for backend caps)")
@@ -465,8 +631,33 @@ def main(argv=None):
             if not dashboards:
                 print(f"error: dashboard {args.dashboard!r} not in instance file", file=sys.stderr)
                 return 2
-        manifest = []
         public_dir = ROOT / "public"
+        manifest_path = public_dir / "dashboards.json"
+        if args.seo_only:
+            # Regenerate manifest (object form) + SEO files from already
+            # published per-list data — no fetching.
+            if not manifest_path.exists():
+                print("error: no existing dashboards.json to regenerate from", file=sys.stderr)
+                return 1
+            existing = {e["id"]: e for e in _manifest_entries(json.loads(manifest_path.read_text()))}
+            ordered = [existing[d["id"]] for d in dashboards_all if d["id"] in existing]
+            if not ordered:
+                print("error: existing manifest has no dashboards from this instance", file=sys.stderr)
+                return 1
+            union_ids = set()
+            for e in ordered:
+                apps_file = public_dir / (e.get("appsData") or e.get("data") or "")
+                if apps_file.exists():
+                    union_ids.update(a["appId"] for a in json.loads(apps_file.read_text()))
+            unique = len(union_ids) or sum(e.get("appCount", 0) for e in ordered)
+            doc = {"instance": instance.get("instance"), "uniqueAppCount": unique,
+                   "dashboards": ordered}
+            manifest_path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n")
+            write_seo_files(ordered, instance, public_dir, unique)
+            print(f"wrote manifest + SEO from existing data ({len(ordered)} dashboards, {unique} unique apps)")
+            return 0
+        manifest = []
+        union_ids = set()
         for d in dashboards:
             print(f"\n=== dashboard {d.get('id')}: {d.get('title', '')} ===")
             preset_path = _resolve(d["preset"], instance_path.parent)
@@ -496,6 +687,7 @@ def main(argv=None):
             stem_name = rel.stem[:-5] if rel.stem.endswith("-apps") else rel.stem
             stem = public_dir / rel.parent / stem_name
             apps_rel, parquet_rel = write_dashboard_outputs(apps, stem, public_dir)
+            union_ids.update(a["appId"] for a in apps)
             summary = list_summary(apps)
             manifest.append({
                 "id": d["id"],
@@ -518,17 +710,24 @@ def main(argv=None):
         if not manifest:
             print("error: no dashboards fetched; leaving output untouched", file=sys.stderr)
             return 1
-        manifest_path = ROOT / "public/dashboards.json"
         if args.dashboard and manifest_path.exists():
             # Merge the refreshed dashboard into the existing manifest
             # instead of replacing the whole instance with one entry.
-            existing = {e["id"]: e for e in json.loads(manifest_path.read_text())}
+            existing_doc = json.loads(manifest_path.read_text())
+            existing = {e["id"]: e for e in _manifest_entries(existing_doc)}
             fetched = {e["id"]: e for e in manifest}
             manifest = [fetched.get(d["id"]) or existing.get(d["id"])
                         for d in dashboards_all]
             manifest = [e for e in manifest if e]
-        manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n")
-        print(f"\nwrote manifest -> {manifest_path} ({len(manifest)} dashboards)")
+            unique = (existing_doc.get("uniqueAppCount") if isinstance(existing_doc, dict)
+                      else None) or sum(e.get("appCount", 0) for e in manifest)
+        else:
+            unique = len(union_ids)
+        doc = {"instance": instance.get("instance"), "uniqueAppCount": unique,
+               "dashboards": manifest}
+        manifest_path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n")
+        write_seo_files(manifest, instance, public_dir, unique)
+        print(f"\nwrote manifest -> {manifest_path} ({len(manifest)} dashboards, {unique} unique apps)")
         return 0
 
     # --- Single-preset mode (original behaviour) ----------------------------

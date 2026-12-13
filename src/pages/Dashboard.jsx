@@ -77,7 +77,7 @@ export default function Dashboard() {
   const [manifestEntries, setManifestEntries] = useState(null);
   useEffect(() => {
     let alive = true;
-    fetchManifest().then((m) => { if (alive) setManifestEntries(m || []); });
+    fetchManifest().then((m) => { if (alive) setManifestEntries(m?.entries || []); });
     return () => { alive = false; };
   }, []);
   const dashboards = manifestEntries?.length ? manifestEntries : [];
@@ -185,9 +185,14 @@ export default function Dashboard() {
               ▶ Watch (TV)
             </Link>
             {dashboards.length > 1 && (
-              <Link to="/lists" className="text-xs hover:underline px-3 py-1 rounded-full" style={{ background: theme.card, color: theme.muted, border: "1px solid rgba(255,255,255,0.06)" }}>
-                All lists
-              </Link>
+              <>
+                <Link to="/lists" className="text-xs hover:underline px-3 py-1 rounded-full" style={{ background: theme.card, color: theme.muted, border: "1px solid rgba(255,255,255,0.06)" }}>
+                  All lists
+                </Link>
+                <Link to="/" className="text-xs hover:underline px-3 py-1 rounded-full" style={{ background: theme.card, color: theme.muted, border: "1px solid rgba(255,255,255,0.06)" }}>
+                  Overall dashboard
+                </Link>
+              </>
             )}
           </p>
           <p className="mt-2 text-[11px]" style={{ color: theme.muted }}>
@@ -352,6 +357,14 @@ export default function Dashboard() {
                                 <span>{app.contentRating || "—"}</span>
                               </div>
                               <div className="col-span-2 md:col-span-2">
+                                {app.aiSummary && (
+                                  <span className="block mb-3">
+                                    <span className="block uppercase tracking-wider text-[10px] mb-1" style={{ color: theme.muted }}>
+                                      AI summary{app.aiSummaryProvider ? ` · ${app.aiSummaryProvider}` : ""}{app.aiSummaryReviews ? ` · from ${app.aiSummaryReviews} sampled reviews` : ""}
+                                    </span>
+                                    <span className="text-sm leading-relaxed" style={{ color: theme.fg }}>{app.aiSummary}</span>
+                                  </span>
+                                )}
                                 <span className="block uppercase tracking-wider text-[10px] mb-1" style={{ color: theme.muted }}>Fetched reviews summary</span>
                                 <span>
                                   {appSummary.reviewCount.toLocaleString()} reviews · avg {appSummary.avgScore ? appSummary.avgScore.toFixed(1) + "★" : "—"}

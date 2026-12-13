@@ -1,6 +1,7 @@
 {
   "_comment": "UserVoice instance: one deployment (CashlessConsumer) hosting multiple discrete fintech lists (dashboards). Each list = a preset (config/presets/<id>.json, top 50 apps by installs for its theme) fetched by `fetch_reviews.py --instance config/instance.json` to public/<appsData> (app metadata + per-app summary, no reviews) and public/<parquet> (flattened reviews, snappy Parquet, one row group per app, read client-side via WASM codecs). maxReviewsPerApp caps --all-reviews fetching per app (scraper continuation past the deployed gplayapi 500/app ceiling). The site header is the instance title (VITE_APP_TITLE at deploy); each list carries its own title/subtitle here. Single-preset deploys can ignore this file and keep using config/apps.json + public/apps.json.",
   "instance": "CashlessConsumer",
+  "siteUrl": "https://ccagentorg.github.io/uservoice/",
   "dashboards": [
     {
       "id": "erupee",

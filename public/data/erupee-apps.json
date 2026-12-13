@@ -42,7 +42,10 @@
    ],
    "newest": "2026-12-12T12:32:45Z",
    "oldest": "2026-05-13T07:35:15Z"
-  }
+  },
+  "aiSummary": "Users generally appreciate the app for providing a legitimate, RBI-backed platform for digital currency transactions with zero fees and a simple interface that supports multiple languages. However, the app suffers from significant reliability issues, with many users reporting failed transactions where money is deducted from their bank accounts but never reaches their digital wallet. The most frequent complaints center on unresponsive customer support and the frustration of having wallets blocked or locked for security reasons. While some users find the basic functionality useful for managing payments, others are discouraged by technical glitches, slow loading times, and restrictive security protocols like mandatory password resets upon reinstallation. Despite a high overall rating, the significant volume of one-star reviews highlights a recurring pattern of dissatisfaction regarding the app's stability and the difficulty of resolving financial discrepancies.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "org.npci.token.hdfc",
@@ -87,7 +90,10 @@
    ],
    "newest": "2026-12-12T10:42:31Z",
    "oldest": "2025-09-24T11:22:27Z"
-  }
+  },
+  "aiSummary": "Users who enjoy the HDFC Bank Digital Rupee app praise its clean, user-friendly interface and report that transactions are generally fast and smooth. Conversely, dissatisfied users frequently cite critical failures such as the inability to log in, transactions getting stuck, and funds remaining trapped in a pending redemption state. A significant portion of negative feedback highlights a lack of responsive customer support when these technical issues arise, alongside specific frustrations regarding unresponsive PIN entry keypads and missing transaction IDs. While the app holds a high overall store rating, the review distribution is polarized, with a notable volume of one-star ratings indicating that many users experience severe reliability problems despite the positive experiences of others.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "org.npci.token.bob",
@@ -132,7 +138,10 @@
    ],
    "newest": "2026-12-11T10:19:31Z",
    "oldest": "2023-10-24T10:20:24Z"
-  }
+  },
+  "aiSummary": "The bob World Digital Rupee app holds a polarized rating distribution, with a significant number of both five-star and one-star reviews. Users who praise the app highlight its user-friendly interface, simple sign-up process, and the convenience of the digital currency initiative. Conversely, the primary complaints involve severe technical failures, including frozen wallets, missing funds, and failed transactions when moving money between the app and bank accounts. Many users report frustration with unresponsive customer support and persistent error messages regarding screen overlays that prevent the app from opening. These issues suggest that while some find the platform useful for digital payments, others struggle with reliability and the inability to access their funds.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "org.npci.erupeeCANARA",
@@ -177,7 +186,10 @@
    ],
    "newest": "2026-12-12T09:40:08Z",
    "oldest": "2026-05-05T02:36:19Z"
-  }
+  },
+  "aiSummary": "The app holds an overall store rating of about 4.3 stars with a polarized distribution, as the vast majority of sampled reviews are five-star ratings while a notable minority consists of one-star complaints. Users who praise the app describe it as fast and easy for digital rupee and UPI-style payments, noting it can even work on low data and offers features like auto top-up and pinless transactions. Conversely, the primary complaints focus on sluggish performance, slow transaction speeds, lagging login and logout times, and registration issues such as getting stuck on the app PIN setup screen. Other reported failure modes include payments getting stuck under process without crediting the vendor, bugs preventing users from logging in after initial registration, and error messages demanding updates when none exist. Users primarily rely on the application for conducting digital wallet payments and managing funds, while occasionally voicing frustrations about missing transaction remarks and unresponsive support.",
+  "aiSummaryProvider": "gemini:gemini-2.5-flash",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "org.npci.erupeeUBI",
@@ -222,7 +234,10 @@
    ],
    "newest": "2026-12-12T01:48:25Z",
    "oldest": "2023-03-30T11:53:54Z"
-  }
+  },
+  "aiSummary": "Users who left positive feedback praise the clean interface, smooth payments, fast transactions, and the overall convenience of using digital currency for daily payments. However, the app has a notable polarization in its ratings, with a large volume of one-star reviews alongside the five-star ones. The primary complaints center around the app failing to open due to force-closing, persistent login and registration errors that lock users out of their money, and issues with the QR code scanner not recognizing certain codes. Users also report that customer support is unresponsive or unhelpful, and note limitations such as payments only working on merchant UPI QRs rather than person-to-person QRs.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.axisbank.cbdc",
@@ -267,7 +282,10 @@
    ],
    "newest": "2026-12-09T08:30:32Z",
    "oldest": "2023-05-03T07:16:02Z"
-  }
+  },
+  "aiSummary": "Users who enjoy the Axis Mobile Digital Rupee app praise its clean, intuitive interface and report that it provides a secure and seamless way to manage digital currency transactions. Conversely, a significant portion of users express frustration with the app being slow, prone to crashing, and difficult to re-register after updates. Common technical complaints include issues with UPI interoperability, such as incorrect rounding of decimal values, and mandatory contact permissions that prevent the app from functioning if denied. The rating distribution is notably polarized, with a high volume of both five-star and one-star reviews, reflecting a divide between those who find the service reliable and those who struggle with unresponsive customer support and persistent technical errors.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.icici.digitalrupee",
@@ -312,7 +330,10 @@
    ],
    "newest": "2026-12-11T09:38:34Z",
    "oldest": "2023-12-23T04:15:40Z"
-  }
+  },
+  "aiSummary": "Users who enjoy the app praise its seamless onboarding process and the convenience of instant digital settlements for payments. However, the app suffers from a polarized rating distribution, with a high volume of one-star reviews highlighting significant technical instability, including login failures, app crashes, and issues with VPN or developer settings. A recurring complaint involves money being deducted from bank accounts without being credited to the digital wallet or the intended recipient, leading to frustration over unresolved transaction disputes. Users also report dissatisfaction with the app's inability to correctly manage specific denominations of currency notes and note that the service is currently limited by low adoption among vendors.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "org.npci.erupeeKOTAK",
@@ -357,7 +378,10 @@
    ],
    "newest": "2026-12-10T15:42:41Z",
    "oldest": "2023-12-22T14:32:02Z"
-  }
+  },
+  "aiSummary": "Users praise the app for the potential of the digital rupee, scanning QRs to pay everywhere, and transferring funds to friends and family. The notable rating pattern shows a predominantly poor reception with over half of the sampled reviews giving 1 star and an average of 2.417 stars, heavily driven by top complaints about money getting stuck, technical errors wiping wallet balances, transactions remaining stuck in pending states, and unresponsive customer support. Users also criticize the app for complex note-tracking features, rigid currency denominations, and failing transactions that take up to 48 hours to resolve instead of working simply like UPI. Customers seem to use the app as a digital wallet for retail purchases and peer-to-peer transfers by loading money and scanning QR codes.",
+  "aiSummaryProvider": "gemini:gemini-2.5-flash",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.boi.erupee.prod",
@@ -402,7 +426,10 @@
    ],
    "newest": "2026-12-11T11:07:51Z",
    "oldest": "2025-06-03T04:40:43Z"
-  }
+  },
+  "aiSummary": "Users are divided on the Bank of India Digital Rupee app, reflected in a polarized rating distribution where 1-star reviews significantly outnumber 5-star ratings, resulting in a low average of 2.52 stars in the sample. While some users appreciate the convenience of a digital wallet and features like auto-loading funds, many report severe technical failures including stuck transactions, inability to scan QR codes, and persistent loading errors. A primary source of frustration is the unresponsive support team, which leaves customers unable to resolve issues when money becomes trapped in the wallet or KYC status fails to update. Users also noted a lack of language support for regional speakers and missing usability features, such as a repeat payment option, compared to other digital payment platforms.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.pnb.cbdc",
@@ -447,7 +474,10 @@
    ],
    "newest": "2026-12-11T06:18:33Z",
    "oldest": "2023-06-29T19:37:09Z"
-  }
+  },
+  "aiSummary": "Users have mixed experiences with the PNB Digital Rupee app, reflected in a polarized rating distribution where high praise for a smooth, flawless interface contrasts sharply with a high volume of one-star reviews. The primary complaints center on persistent technical failures, specifically regarding SIM verification, login loops, and transactions getting stuck in a processing state without resolution. Users frequently express frustration over the inability to access their funds and a lack of responsive customer support when these issues occur. While some users find the app functional for digital wallet transactions, others report significant difficulties with basic setup and reliability, leading to concerns about the accessibility of their money.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "org.npci.erupeeINDIAN",
@@ -492,7 +522,10 @@
    ],
    "newest": "2026-12-11T09:38:31Z",
    "oldest": "2024-08-02T07:50:19Z"
-  }
+  },
+  "aiSummary": "Users who rate the app highly appreciate its utility as a reliable alternative to UPI, particularly in low-network areas or crowded locations where standard transactions might fail. Conversely, a significant portion of users report severe technical failures, most notably instances where money is debited from their bank accounts but never credited to their digital wallets. Other common complaints involve login difficulties, the cumbersome requirement to pre-load the wallet, and a lack of seamless integration with existing banking apps. While the store maintains a solid overall rating, the review distribution is polarized, with a high volume of one-star ratings highlighting frustration over lost funds and poor customer support.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.uco.cbdc",
@@ -537,7 +570,10 @@
    ],
    "newest": "2026-12-11T05:56:27Z",
    "oldest": "2025-07-30T09:23:21Z"
-  }
+  },
+  "aiSummary": "Users who enjoy the UCO Digital Rupee app praise its simple, user-friendly interface and appreciate the convenience of performing quick, secure digital transactions and QR code payments. Conversely, dissatisfied users frequently report significant issues with transactions getting stuck in an in-progress status, leading to money being deducted from their accounts without reaching the recipient or being refunded. These negative experiences are compounded by complaints regarding unresponsive customer support and technical barriers, such as installation errors on certain devices. While the app maintains a positive overall rating of 4.03 stars from the sampled reviews, the high volume of one-star ratings highlights a notable divide between those who find the app functional and those who face persistent reliability and service failures.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "in.sarvatra.erupeeINDUSIND",
@@ -582,7 +618,10 @@
    ],
    "newest": "2026-12-03T11:37:38Z",
    "oldest": "2023-05-09T05:35:53Z"
-  }
+  },
+  "aiSummary": "The store rating of 2.2 stars and the sampled average of 1.77 stars reflect overwhelmingly negative sentiment, with nearly a thousand one-star reviews compared to a couple hundred five-star ratings. Users who praise the application highlight a clean interface, smooth QR code payments, and a quick setup and redemption process when things work properly. Conversely, the main complaints center around stuck funds, missing money that does not reflect in balances, and unresponsive customer support that fails to resolve issues. Users attempting to use the digital rupee wallet also report technical failures such as force-closing after security checks, registration errors, and issues with SIM card slots.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "org.npci.erupeeIDFC",
@@ -627,7 +666,10 @@
    ],
    "newest": "2026-12-06T06:32:48Z",
    "oldest": "2022-12-05T10:02:12Z"
-  }
+  },
+  "aiSummary": "Users who enjoy the IDFC FIRST Bank Digital Rupee app praise its user-friendly design, simple interface, and the ease of loading and spending digital currency via QR codes. However, the app faces significant criticism regarding technical reliability, with negative reviews highlighting issues like slow performance, high background data usage, and difficulties with SIM verification or wallet recovery. A recurring complaint involves financial frustration, specifically regarding transactions getting stuck, money becoming inaccessible after updates, or unexpected debit limit errors. While some users appreciate the app as a modern payment solution, others question its necessity given the existing functionality of UPI, and the rating distribution reflects this divide with a high number of both five-star and one-star reviews.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "org.npci.erupeeFEDERAL",
@@ -672,7 +714,10 @@
    ],
    "newest": "2026-11-25T11:26:18Z",
    "oldest": "2023-06-16T12:48:53Z"
-  }
+  },
+  "aiSummary": "Users who enjoy the Federal Bank Digital Rupee app praise its clean design, user-friendly interface, and the convenience of a secure, bank-backed digital currency solution. Conversely, many users report significant frustration with stuck transactions where money is deducted but not credited, alongside complaints about unresponsive customer support and poor app performance, such as slow loading times and frequent logouts. Some users also struggle with technical errors where the app fails to recognize their existing bank accounts despite valid credentials. The rating pattern is notably polarized, with a high volume of both five-star and one-star reviews, resulting in a low average rating of 2.87 stars despite the higher store-wide rating.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.ktkbank.digitalrupee",
@@ -717,7 +762,10 @@
    ],
    "newest": "2026-12-07T08:04:45Z",
    "oldest": "2024-06-04T12:02:25Z"
-  }
+  },
+  "aiSummary": "The Karnataka Bank Digital Rupee app receives a polarized reception, reflected in its 3.61 store rating and a distribution heavily split between five-star and one-star reviews. Satisfied users praise the app for its intuitive, user-friendly interface and the convenience of its digital currency features. Conversely, many users report severe technical failures, including locked wallets, missing funds, and an inability to complete transactions for extended periods. Common complaints highlight frustration with unresponsive customer support and mandatory GPS requirements, while some users struggle with installation errors and transaction limits. Overall, the experience is inconsistent, with some finding the service innovative while others face significant barriers to accessing their deposited money.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.mahabank.digitalrupee",
@@ -758,7 +806,10 @@
    ],
    "newest": "2026-11-27T09:26:53Z",
    "oldest": "2025-09-15T12:45:54Z"
-  }
+  },
+  "aiSummary": "Users who praise the app highlight its simple and fast onboarding process, secure RBI-backed digital currency, and smooth interface that makes daily transactions and redeeming very easy. In contrast, negative reviews—which account for a notable cluster of 1-star ratings—frequently cite crashing issues, security warnings regarding insecure devices, and errors blocking access due to third-party or accessibility apps like Link to Windows. Users also complain about server issues, a lack of clear information regarding transaction limits, and frustrating prompts telling them to visit the bank branch instead of resolving issues digitally. Some reviewers specifically allege that the high volume of 5-star ratings is driven by bank staff being made to rate the app.",
+  "aiSummaryProvider": "gemini:gemini-2.5-flash",
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.olive.canaramerchant",
@@ -795,7 +846,10 @@
    ],
    "newest": "2026-11-27T01:50:28Z",
    "oldest": "2023-11-11T18:15:51Z"
-  }
+  },
+  "aiSummary": "Users who enjoy the Canara Digital Rupee Merchant app praise it for providing good service and general ease of use. However, the app has a polarized rating pattern, with a significant number of one-star reviews contrasting with its five-star feedback. Common complaints include technical failures such as broken QR codes, registration difficulties, incorrect username errors, and server glitches. Users also reported functional limitations, specifically noting that transaction amounts over 1000 rupees fail and that payee names are sometimes missing from transaction records.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 11
  },
  {
   "appId": "com.olive.axismerchant",
@@ -836,7 +890,10 @@
    ],
    "newest": "2026-07-02T17:14:27Z",
    "oldest": "2023-06-25T12:59:26Z"
-  }
+  },
+  "aiSummary": "Users who enjoy the application praise its user-friendly interface and smooth functionality. However, the app suffers from a polarized rating pattern, with a significant number of one-star reviews highlighting technical failures. The primary complaints involve the app failing to load beyond the initial screen, persistent loading loops, and false prompts to update the software. These issues prevent users from accessing the login page, leading to frustration regarding the overall reliability of the bank's digital services.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 10
  },
  {
   "appId": "org.erupeeUBI.merchant",
@@ -873,7 +930,10 @@
    ],
    "newest": "2026-11-21T14:28:31Z",
    "oldest": "2025-09-23T07:45:42Z"
-  }
+  },
+  "aiSummary": "Users are divided in their experience with the Digital Rupee by UBI-Merchant app, resulting in a polarized rating pattern with a high number of both five-star and one-star reviews. Those who praise the app highlight its speed and note that it experiences less downtime compared to other UPI applications. Conversely, the primary complaints involve persistent login failures and error messages stating that the merchant cannot be found. Some users also expressed frustration regarding unresponsive customer support and difficulties accessing funds within the app.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 10
  },
  {
   "appId": "org.npci.indianbank.erupeeMERCHANT",
@@ -905,7 +965,10 @@
    "themes": [],
    "newest": "2026-09-21T10:03:02Z",
    "oldest": "2026-09-21T10:03:02Z"
-  }
+  },
+  "aiSummary": "The Indian Bank CBDC Merchant app currently holds a low average rating based on the limited sample provided. The single user review explicitly states that the application is not working. There is no information available regarding praised features or specific user contexts, as the only feedback consists of a general report of technical failure.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 1
  },
  {
   "appId": "com.federal.erupee",
@@ -937,7 +1000,10 @@
    "themes": [],
    "newest": "2026-05-23T02:11:46Z",
    "oldest": "2024-08-16T06:56:40Z"
-  }
+  },
+  "aiSummary": "The Fed Merchant Digital Rupee app currently holds a low average rating of 1.8 stars based on the sampled reviews, with a polarized distribution where most users leave one-star ratings. The primary and recurring complaint is a failure to receive the necessary OTP during the registration or login process, which prevents users from accessing the app entirely. While a small minority of users report a good experience, the vast majority of feedback indicates that the app is currently non-functional for new signups. There is no specific context provided in these reviews regarding the professional background of the merchants or the specific nature of their transactions.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 8
  },
  {
   "appId": "com.pnb.cbdcmerchant",
@@ -969,7 +1035,10 @@
    "themes": [],
    "newest": null,
    "oldest": null
-  }
+  },
+  "aiSummary": "There is currently no data available to summarize user sentiment regarding the PNB Digital Rupee Merchant app. The application has received zero ratings and zero reviews on the Google Play store. Consequently, there is no information to report concerning user praise, common complaints, or the specific context in which the app is utilized.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 0
  },
  {
   "appId": "org.olive.cbdcloan",
@@ -1014,6 +1083,9 @@
    ],
    "newest": "2026-12-11T08:00:13Z",
    "oldest": "2025-02-18T10:20:36Z"
-  }
+  },
+  "aiSummary": "The PM Vidyalaxmi Digital Rupee app has a polarized rating distribution, with a significant number of both five-star and one-star reviews. Users who praise the app highlight its utility for students managing education loans, specifically noting the value of real-time status updates and the convenience of tracking subsidy claims. Conversely, the primary complaints center on technical failures, such as the app freezing during registration, login errors, and persistent error messages that prevent users from processing requests. Many users report being directed to the app by their banks to claim subsidies, yet they struggle with unresponsive support and glitches that hinder their ability to access their loan accounts.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  }
 ]

@@ -6,19 +6,34 @@
 // old deploys (and the video script's default --data) keep working.
 import { APP_TITLE, BASE_URL, DATA_URL, MANIFEST_URL } from "./config";
 
+// Manifest forms: current object {instance, uniqueAppCount, dashboards:[...]}
+// or legacy bare array. Normalised to {entries, uniqueAppCount, instance}.
 export async function fetchManifest() {
   try {
     const r = await fetch(MANIFEST_URL);
     if (!r.ok) return null;
     const d = await r.json();
-    return Array.isArray(d) && d.length ? d : null;
+    if (Array.isArray(d)) {
+      return d.length ? { entries: d, uniqueAppCount: null, instance: null } : null;
+    }
+    if (d && Array.isArray(d.dashboards) && d.dashboards.length) {
+      return {
+        entries: d.dashboards,
+        uniqueAppCount: d.uniqueAppCount ?? null,
+        instance: d.instance || null,
+      };
+    }
+    return null;
   } catch {
     return null;
   }
 }
 
-export function pickDashboard(entries, listId) {
-  if (!entries?.length) return { id: "default", title: APP_TITLE, subtitle: "" };
+export function pickDashboard(manifestOrEntries, listId) {
+  const entries = Array.isArray(manifestOrEntries)
+    ? manifestOrEntries
+    : manifestOrEntries?.entries || [];
+  if (!entries.length) return { id: "default", title: APP_TITLE, subtitle: "" };
   return entries.find((e) => e.id === listId) || entries[0];
 }
 

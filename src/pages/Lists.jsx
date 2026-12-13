@@ -17,7 +17,7 @@ export default function Lists() {
 
   useEffect(() => {
     let alive = true;
-    fetchManifest().then((m) => { if (alive) setEntries(m || []); });
+    fetchManifest().then((m) => { if (alive) setEntries(m?.entries || []); });
     return () => { alive = false; };
   }, []);
 
@@ -38,7 +38,8 @@ export default function Lists() {
       <div className="max-w-7xl mx-auto px-4 py-10">
         <h1 className="text-3xl font-bold tracking-tight" style={{ color: theme.fg }}>{APP_TITLE}</h1>
         <p className="mt-2 text-sm" style={{ color: theme.muted }}>
-          Choose a list — apps and reviews are kept per list, in users&apos; own words.
+          Choose a list — apps and reviews are kept per list, in users&apos; own words.{" "}
+          <Link to="/" className="hover:underline" style={{ color: theme.accent }}>Overall dashboard →</Link>
         </p>
 
         <div className="mt-8 grid gap-4 md:grid-cols-2">
