@@ -1,0 +1,2199 @@
+[
+ {
+  "appId": "com.sbi.lotusintouch",
+  "name": "YONO SBI: Banking, UPI & Pay",
+  "state": null,
+  "category": "Payments / UPI",
+  "installs": "100,000,000+",
+  "minInstalls": 100000000,
+  "maxInstalls": null,
+  "score": 4.189639,
+  "ratingsCount": 3082763,
+  "developerEmail": "appfeedback.yono@sbi.co.in",
+  "icon": "https://play-lh.googleusercontent.com/S7fFzuIKI7cFtClNrKuCrwNTZ9WpJEPP3dx2CAn44_1qA4g88QL3_nnQvM82fqLfdvFKITVWvPisYFl-NeA5",
+  "url": "https://play.google.com/store/apps/details?id=com.sbi.lotusintouch&hl=en&gl=in",
+  "updated": "2026-11-20T14:16:11Z",
+  "version": "2.30.02",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.onlinesbi.sbi/sbijava/Privacy_Statement.html",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.583,
+   "dist": {
+    "1": 558,
+    "2": 84,
+    "3": 84,
+    "4": 182,
+    "5": 1092
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 118
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 62
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 17
+    }
+   ],
+   "newest": "2026-12-12T15:15:21Z",
+   "oldest": "2026-11-30T10:46:21Z"
+  },
+  "aiSummary": "Users who enjoy the YONO SBI app praise it as a convenient and useful tool for managing accounts, checking balances, and performing digital transactions from home. However, the app suffers from a polarized reception, with a significant number of one-star reviews contributing to a lower average rating in the sample compared to the store's overall score. Common complaints focus on frequent crashes, slow performance, and persistent server errors that prevent users from accessing their money when needed. Users also report frustration with forced app updates, intrusive marketing clutter, and technical restrictions that block access on certain devices or interfere with browser-based banking. Overall, while some customers find the app reliable for daily banking, many others find the experience hindered by technical instability and poor usability.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge",
+  "name": "Kotak Bank: 811 Mobile App",
+  "state": null,
+  "category": "Payments / UPI",
+  "installs": "50,000,000+",
+  "minInstalls": 50000000,
+  "maxInstalls": null,
+  "score": 4.698894,
+  "ratingsCount": 2009171,
+  "developerEmail": "social.experts@kotak.com",
+  "icon": "https://play-lh.googleusercontent.com/ahM5OEztZTFqZqF551fQQZo-bei1AfhSz8uRicuC_Toh0-5mEiL5zDrS4VXQ69ApSoCHa23u8NWQxK3qFrBwXQ8",
+  "url": "https://play.google.com/store/apps/details?id=com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge&hl=en&gl=in",
+  "updated": "2026-12-10T16:32:08Z",
+  "version": "5.7.6",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.kotak.com/en/privacy-policy.html",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.393,
+   "dist": {
+    "1": 215,
+    "2": 32,
+    "3": 55,
+    "4": 149,
+    "5": 1549
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 26
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 20
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 14
+    }
+   ],
+   "newest": "2026-12-12T15:10:39Z",
+   "oldest": "2026-11-30T10:16:37Z"
+  },
+  "aiSummary": "The Kotak Bank 811 app maintains a high overall rating of 4.69, though the sampled reviews show a more polarized experience with a significant number of one-star ratings. Users who provide positive feedback generally find the app functional for daily banking, though some suggest specific improvements like adding UPI cash withdrawal or displaying balances more clearly within transaction histories. Conversely, the primary complaints center on unresponsive customer support, unexpected account charges, and difficulties resolving issues like frozen accounts or debit blocks. Technical instability is also a recurring theme, with some users reporting glitches following app updates or errors related to device security settings.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.canarabank.mobility",
+  "name": "Canara ai1- Mobile Banking App",
+  "state": null,
+  "category": "Bank",
+  "installs": "50,000,000+",
+  "minInstalls": 50000000,
+  "maxInstalls": null,
+  "score": 4.4069424,
+  "ratingsCount": 1734120,
+  "developerEmail": "hoditmb@canarabank.com",
+  "icon": "https://play-lh.googleusercontent.com/B-5J_cjTSG0wHM6S1XvOSSI12n6OCeKA6QsICTeAEjhb7Xusf7b5VCzGTDBOdHwQJkRpdUCOEZdUytAcJxy0LQ",
+  "url": "https://play.google.com/store/apps/details?id=com.canarabank.mobility&hl=en&gl=in",
+  "updated": "2026-12-09T12:10:27Z",
+  "version": "3.7.6",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://canarabank.bank.in/pages/privacy-policy%20of-canara-ai1-mobile-banking-app",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.945,
+   "dist": {
+    "1": 397,
+    "2": 43,
+    "3": 80,
+    "4": 233,
+    "5": 1247
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 78
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 35
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 32
+    }
+   ],
+   "newest": "2026-12-12T15:06:39Z",
+   "oldest": "2026-11-19T14:10:00Z"
+  },
+  "aiSummary": "Users generally appreciate the Canara ai1 app for its wide range of features, including UPI payments, fund transfers, and the ability to manage banking services like fixed deposits and statements conveniently. However, the app faces significant criticism regarding its login process, with many users frustrated by persistent issues with SIM binding, OTP verification, and overly complex security requirements. A notable failure mode involves the app's compatibility, as users report that it unexpectedly requires Android 13 or higher, rendering it unusable on older devices. While the overall store rating remains high at 4.4, the sampled reviews show a polarized experience with a substantial number of one-star ratings centered on technical glitches and unresponsive support.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.bankofbaroda.mconnect",
+  "name": "bob World:Banking & Experience",
+  "state": null,
+  "category": "Bank",
+  "installs": "50,000,000+",
+  "minInstalls": 50000000,
+  "maxInstalls": null,
+  "score": 4.2632422,
+  "ratingsCount": 1284078,
+  "developerEmail": "mconnect@bankofbaroda.com",
+  "icon": "https://play-lh.googleusercontent.com/AgRPafhxXf-YK68pu0f5HAYpeYJNGwQYvxjsQEwVxcGuprGGNAuJPALiOxblSj7ypMcI5fiNVjnArH7Jh6-XRRQ",
+  "url": "https://play.google.com/store/apps/details?id=com.bankofbaroda.mconnect&hl=en&gl=in",
+  "updated": "2026-08-28T10:32:36Z",
+  "version": "3.9.1",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.bobworld.com/privacy-policy",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.28,
+   "dist": {
+    "1": 1252,
+    "2": 82,
+    "3": 49,
+    "4": 88,
+    "5": 529
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 342
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 62
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 36
+    }
+   ],
+   "newest": "2026-12-12T15:16:05Z",
+   "oldest": "2026-09-24T08:52:09Z"
+  },
+  "aiSummary": "While the app maintains a high store rating of over 4.2, the sampled reviews show a stark contrast with a low average of 2.28 stars and a high volume of one-star ratings. Users who enjoy the app praise its smooth, advertisement-free interface and overall visual experience. However, the vast majority of negative feedback focuses on severe technical failures, specifically regarding login difficulties, account activation errors, and frequent error messages that prevent users from accessing their banking services. Many customers express frustration with the transition to a new platform, noting that the app is often glitchy or unresponsive when they attempt to manage their accounts. Some users also suggest that the app's design, particularly the small font size, makes it difficult for senior citizens or those with vision impairments to navigate their transaction details.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.infrasoft.uboi",
+  "name": "Union ease - Mobile Banking",
+  "state": null,
+  "category": "Bank",
+  "installs": "50,000,000+",
+  "minInstalls": 50000000,
+  "maxInstalls": null,
+  "score": 3.842278,
+  "ratingsCount": 874671,
+  "developerEmail": "mbteam@unionbankofindia.bank",
+  "icon": "https://play-lh.googleusercontent.com/pH69DoogXyzHVcGVKanlBfIBVCvX8WMQ1MZpqKM1_OHva4YTPchbq9n-ANXlEigGVst8657dp7iMmSWwVlB_",
+  "url": "https://play.google.com/store/apps/details?id=com.infrasoft.uboi&hl=en&gl=in",
+  "updated": "2026-11-17T16:23:17Z",
+  "version": "8.3.1",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.unionbankofindia.bank.in/en/common/privacypolicy",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.184,
+   "dist": {
+    "1": 781,
+    "2": 68,
+    "3": 79,
+    "4": 145,
+    "5": 927
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 188
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 95
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 23
+    }
+   ],
+   "newest": "2026-12-12T15:14:34Z",
+   "oldest": "2026-10-31T14:55:03Z"
+  },
+  "aiSummary": "Users who enjoy the app appreciate its sleek, modern interface and visual design, which they describe as a refreshing standard for a banking portal. However, the app suffers from a polarized rating distribution, with a high volume of one-star reviews highlighting significant technical failures such as frequent crashes, login errors, and persistent lagging. Customers frequently report being unable to complete basic banking tasks like money transfers or balance checks, often citing unresponsive support when they seek help. These frustrations are compounded by update loops and connectivity issues that prevent users from accessing their accounts, leading some to consider switching banks entirely.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.idfcfirstbank.optimus",
+  "name": "IDFC FIRST Bank: MobileBanking",
+  "state": null,
+  "category": "Bank",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.887266,
+  "ratingsCount": 3017716,
+  "developerEmail": "appsupport@idfcfirstbank.com",
+  "icon": "https://play-lh.googleusercontent.com/EGfbND3j5evMTXZ6POwdi5RR4ZWbPd9za-FTv28eOBOZapfBpl23PrGmogCF60-XNYc8noTzP9U87FZRnBAiHQ",
+  "url": "https://play.google.com/store/apps/details?id=com.idfcfirstbank.optimus&hl=en&gl=in",
+  "updated": "2026-11-22T14:41:45Z",
+  "version": "2.79",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.my.idfcfirstbank.com/PrivacyPolicy",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.334,
+   "dist": {
+    "1": 260,
+    "2": 26,
+    "3": 52,
+    "4": 110,
+    "5": 1552
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 49
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 26
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 18
+    }
+   ],
+   "newest": "2026-12-12T14:09:30Z",
+   "oldest": "2026-11-08T01:20:41Z"
+  },
+  "aiSummary": "Users generally praise the app for its clean, clutter-free user interface, fast performance, and a smooth digital account opening process that includes video KYC. However, the app maintains a polarized rating pattern, with a significant number of one-star reviews highlighting frustrations with unresponsive customer support, technical glitches, and issues regarding loan disbursements and credit reporting. Common complaints involve failed AutoPay transactions, unexpected changes to security features like Safe Mode, and difficulties in resolving discrepancies between app data and official records. The app is primarily used for comprehensive banking needs, including managing savings accounts, loans, credit cards, and UPI transactions, though some users report that the experience is hindered by aggressive pop-ups or lack of optimization for specific devices.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.lcode.ucomobilebanking",
+  "name": "UCO mBanking Plus",
+  "state": null,
+  "category": "Bank",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.686398,
+  "ratingsCount": 362861,
+  "developerEmail": "hosp.cscell@uco.bank.in",
+  "icon": "https://play-lh.googleusercontent.com/TFMx3xpfdoBzhSm-rpyNHuxfMZR8XFQYGxDVr_Vw2PSxtqtLkfZD2ZacLzTMWHJgoEW3oi3I6-M-Bb9xQl8g9w",
+  "url": "https://play.google.com/store/apps/details?id=com.lcode.ucomobilebanking&hl=en&gl=in",
+  "updated": "2026-11-03T13:58:54Z",
+  "version": "2.1.2",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://uco.bank.in/privacy-policy-for-uco-mbanking-plus-app",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.488,
+   "dist": {
+    "1": 171,
+    "2": 28,
+    "3": 52,
+    "4": 152,
+    "5": 1597
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 30
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 9
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 9
+    }
+   ],
+   "newest": "2026-12-12T11:06:34Z",
+   "oldest": "2026-09-11T06:59:52Z"
+  },
+  "aiSummary": "Users who enjoy the UCO mBanking Plus app praise its intuitive interface, clean design, and convenience for tasks like checking balances, downloading statements, and managing fund transfers. Conversely, negative feedback frequently highlights significant technical failures, including persistent OTP errors, slow performance, unexpected logouts, and issues with registration or card management features. Some users express frustration with unresponsive support and glitches that prevent them from completing basic transactions or accessing their accounts. The reviews indicate that the app is used for essential personal banking, though the high volume of five-star ratings contrasts sharply with a notable cluster of one-star reviews citing severe usability problems.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.hdfcbank.android.now",
+  "name": "HDFC Bank App: Banking & Cards",
+  "state": null,
+  "category": "Bank",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.537649,
+  "ratingsCount": 1409325,
+  "developerEmail": "support@hdfc.bank.in",
+  "icon": "https://play-lh.googleusercontent.com/xj4AYs3IX_hcELMoicEJj2B4MpbpGQP2TW8klh6b9Ipv6ljNsrlROwpQS_seqQ74oT9HxtKrOiTsKHLPseYx",
+  "url": "https://play.google.com/store/apps/details?id=com.hdfcbank.android.now&hl=en&gl=in",
+  "updated": "2026-09-07T13:55:55Z",
+  "version": "11.1.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "http://www.hdfcbank.com/aboutus/terms_conditions/privacy.htm",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.262,
+   "dist": {
+    "1": 1204,
+    "2": 138,
+    "3": 86,
+    "4": 74,
+    "5": 498
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 421
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 276
+    },
+    {
+     "label": "Uninstalled",
+     "count": 53
+    }
+   ],
+   "newest": "2026-12-12T15:12:25Z",
+   "oldest": "2026-10-31T11:47:10Z"
+  },
+  "aiSummary": "While the store displays a high overall rating, the sampled reviews show a significantly lower average of 2.26 stars, driven by a high volume of one-star feedback. Users who are satisfied praise the app for its convenience, specifically highlighting the Secure Lock feature and two-step verification for banking and UPI transactions. However, the majority of negative feedback focuses on technical instability, including slow loading times, freezing login screens, and persistent errors that incorrectly flag devices as insecure or risky. Many users report being locked out of their accounts due to these glitches, and some express frustration with the customer support process when attempting to resolve unauthorized transactions or verification issues.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.ge.capital.konysbiapp",
+  "name": "SBI Card: Manage Credit Card",
+  "state": null,
+  "category": "Fintech",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.5586877,
+  "ratingsCount": 1554764,
+  "developerEmail": "customercare@sbicard.com",
+  "icon": "https://play-lh.googleusercontent.com/4VtKycdp5bNN7InRkpAvmSnFFxIGc_f77TP-Kk8ovyh9KJo6OCBge2QSLQ4GZb_lUWl9cX0iDAwCH3yjWYMe0Q",
+  "url": "https://play.google.com/store/apps/details?id=com.ge.capital.konysbiapp&hl=en&gl=in",
+  "updated": "2026-11-11T04:18:59Z",
+  "version": "7.5.13",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://sbicard.com/sbi-card-en/assets/docs/html/personal/privacy-policy/index.html",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.183,
+   "dist": {
+    "1": 297,
+    "2": 36,
+    "3": 47,
+    "4": 245,
+    "5": 1375
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 62
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 28
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 25
+    }
+   ],
+   "newest": "2026-12-12T14:15:20Z",
+   "oldest": "2026-10-12T00:50:46Z"
+  },
+  "aiSummary": "Users generally appreciate the app for its long-term reliability and smooth card application process, though the overall rating is pulled down by a significant number of one-star reviews. The primary complaints center on technical instability, including frequent app crashes, login errors, and delays in reflecting transactions or refunds. Customers also express frustration with unresponsive customer support, unexpected charges, and a lack of clarity regarding reward points and payment statuses. The app is used by credit card holders to manage their accounts, pay bills, and track statements, but many find the interface confusing and the service quality inconsistent.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.indusind.indie",
+  "name": "IndusInd Bank: Savings A/C, FD",
+  "state": null,
+  "category": "Bank",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.5508337,
+  "ratingsCount": 884118,
+  "developerEmail": "reachus@indusind.com",
+  "icon": "https://play-lh.googleusercontent.com/Cn6cS0OECBsXmC09JCFCx3P1hvojKsKsowbul7YJTD4FV48zFnB50uB5mc83oLXpVAQYBaJznwT0R8dCv8bGWbg",
+  "url": "https://play.google.com/store/apps/details?id=com.indusind.indie&hl=en&gl=in",
+  "updated": "2026-11-25T06:33:01Z",
+  "version": "2.8.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.indusind.bank.in/in/en/personal/privacy-policy.html",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.86,
+   "dist": {
+    "1": 454,
+    "2": 45,
+    "3": 88,
+    "4": 154,
+    "5": 1259
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 104
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 80
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 32
+    }
+   ],
+   "newest": "2026-12-12T15:12:45Z",
+   "oldest": "2026-11-19T10:24:32Z"
+  },
+  "aiSummary": "Users who praise the app highlight the convenience of the digital banking experience, the ease of opening accounts, and the lack of unnecessary fees. Conversely, the most frequent complaints focus on the app being slow, glitchy, or failing to load entirely, with many users reporting significant difficulties during the login process. A recurring theme in negative feedback is the lack of responsive customer support, as users often struggle to resolve issues with credit card access or unexplained account deductions. While some customers appreciate the bank's services, the significant number of one-star reviews compared to five-star reviews suggests a polarized experience where technical instability and poor service recovery are major pain points.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.rbl.rblmycard",
+  "name": "RBL MyCard",
+  "state": null,
+  "category": "Bank",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.5349464,
+  "ratingsCount": 320999,
+  "developerEmail": "isd@rbl.bank.in",
+  "icon": "https://play-lh.googleusercontent.com/DNejbiN3GjdaQUbrrl4YzSAY8wvqQ84U9sFcGddNnHsTFqfMs1imVzwHQfiQm2jvq5hJf3y4Soxx3BGrYa1vaA",
+  "url": "https://play.google.com/store/apps/details?id=com.rbl.rblmycard&hl=en&gl=in",
+  "updated": "2026-10-08T08:25:02Z",
+  "version": "3.160",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.rbl.bank.in/static-pages/privacy-commitment",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.913,
+   "dist": {
+    "1": 484,
+    "2": 32,
+    "3": 27,
+    "4": 87,
+    "5": 1370
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 121
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 65
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 15
+    }
+   ],
+   "newest": "2026-12-10T09:01:16Z",
+   "oldest": "2026-03-09T09:41:32Z"
+  },
+  "aiSummary": "Users who enjoy the RBL MyCard app report a smooth onboarding process and appreciate the reward points earned on daily spending and dining. Conversely, a significant number of negative reviews highlight frustration with unresponsive customer support, unexpected fees, and issues regarding the transparency of reward points and billing. Some users report technical glitches, such as delays in reflecting payment details or difficulties registering the app on new devices. While the app maintains a high overall store rating of 4.5, the sampled reviews show a polarized experience with a notable cluster of one-star ratings centered on service and billing disputes.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.fedmobile",
+  "name": "Federal Bank - FedMobile",
+  "state": null,
+  "category": "Bank",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.480381,
+  "ratingsCount": 213671,
+  "developerEmail": "contact@federalbank.co.in",
+  "icon": "https://play-lh.googleusercontent.com/MHKCzOYgL0m0wH1jmy6Bf1K-vEqyuItzlWT_D4xallv88WwqpueZXNAYvCTIC-wfJLnHw3Uj5Q4YZU25swwS",
+  "url": "https://play.google.com/store/apps/details?id=com.fedmobile&hl=en&gl=in",
+  "updated": "2026-10-28T07:47:41Z",
+  "version": "7.7.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.federalbank.co.in/privacy-policy",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.066,
+   "dist": {
+    "1": 383,
+    "2": 41,
+    "3": 40,
+    "4": 134,
+    "5": 1402
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 76
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 61
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 42
+    }
+   ],
+   "newest": "2026-12-12T04:51:51Z",
+   "oldest": "2026-08-27T09:42:56Z"
+  },
+  "aiSummary": "Users generally praise the FedMobile app for its simple, user-friendly interface and the convenience of having various banking and investment services accessible in one place. However, the app faces significant criticism regarding technical stability, with many users reporting login errors, transaction display issues, and difficulties with SMS authentication. A major point of contention is the app's restrictive compatibility, as users are frustrated by the requirement for Android 12 and above, which prevents those with older devices from accessing their accounts. These technical failures are compounded by reports of unresponsive customer support and ineffective grievance resolution processes. While the overall store rating remains high at 4.48, the recent sample shows a polarized experience with a notable volume of one-star reviews highlighting these persistent functional barriers.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.dbs.in.digitalbank",
+  "name": "digibank by DBS India",
+  "state": null,
+  "category": "Bank",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.426151,
+  "ratingsCount": 179733,
+  "developerEmail": "androidappindia@dbs.com",
+  "icon": "https://play-lh.googleusercontent.com/WPgnEXP9Y6K6V-7Lq_uH-0fk9gGBo_8TIS8sT0Bu6X6sffVbNXLyappMUNXW_oPYy9d5HLSp3REkMW6mZZLW6wY",
+  "url": "https://play.google.com/store/apps/details?id=com.dbs.in.digitalbank&hl=en&gl=in",
+  "updated": "2026-12-02T16:15:48Z",
+  "version": "6.1.3",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.dbs.com/digibank/in/privacy-policy.html",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.921,
+   "dist": {
+    "1": 455,
+    "2": 45,
+    "3": 46,
+    "4": 111,
+    "5": 1343
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 99
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 38
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 22
+    }
+   ],
+   "newest": "2026-12-12T13:32:02Z",
+   "oldest": "2026-02-03T08:38:37Z"
+  },
+  "aiSummary": "Users generally appreciate the app for its intuitive user interface, ease of navigation, and reliable performance that avoids common network-related hang-ups. However, the app faces significant criticism regarding technical glitches, such as failed SIM registration, issues with QR code scanning, and persistent login errors that lock users out of their accounts. Many negative reviews highlight frustration with unresponsive customer support and the requirement for manual branch visits to resolve minor account or address changes. While the app maintains a high overall store rating, the review distribution is polarized, with a notable volume of one-star ratings citing poor service and rigid banking policies regarding loan eligibility and high minimum balance requirements.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.iexceed.ib.digitalbankingprod",
+  "name": "IndSMART IndianBank Mobile App",
+  "state": null,
+  "category": "Bank",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.295861,
+  "ratingsCount": 777003,
+  "developerEmail": "omnichannel@indianbank.bank.in",
+  "icon": "https://play-lh.googleusercontent.com/Ag3Ew6teoDxmaESUTGfZ2DedarASJuU2nVqIEoFTchszD9e8KTtDzxR8tvMVkWoRomCM_EERZfb7gpR9IklSqDk",
+  "url": "https://play.google.com/store/apps/details?id=com.iexceed.ib.digitalbankingprod&hl=en&gl=in",
+  "updated": "2026-12-05T14:26:14Z",
+  "version": "1.0.62",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.indianbank.bank.in/departments/privacy-policy-mobilebanking/",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.958,
+   "dist": {
+    "1": 340,
+    "2": 85,
+    "3": 94,
+    "4": 281,
+    "5": 1200
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 93
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 90
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 10
+    }
+   ],
+   "newest": "2026-12-12T15:19:58Z",
+   "oldest": "2026-11-25T00:32:40Z"
+  },
+  "aiSummary": "Users generally appreciate the app for its convenience, ease of use, and helpful digital banking features like seamless credit card payments. However, the app suffers from significant performance issues, with many users reporting slow speeds, frequent crashes, and persistent login difficulties that often require reinstalling the software. A major point of frustration is the mandatory and frequent requirement to change security PINs, alongside unreliable OTP delivery and failed attempts to download account statements. While some customers find it a useful digital companion, the high volume of one-star reviews compared to five-star ratings highlights a polarized experience where technical instability frequently hinders basic banking tasks.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.sbi.sbiquick",
+  "name": "SBI Quick",
+  "state": null,
+  "category": "Fintech",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 3.8946984,
+  "ratingsCount": 54106,
+  "developerEmail": "sbimobilitysupport@sbi.co.in",
+  "icon": "https://play-lh.googleusercontent.com/Sp7W1Ggy5uXfQjzmbyyKvuSEkg6zlAZt6eSeqkDT4RV_Tayoo54d-uJrf2fSNNdubGbwpFkZrj41JHEJStnYpw",
+  "url": "https://play.google.com/store/apps/details?id=com.sbi.sbiquick&hl=en&gl=in",
+  "updated": "2026-11-09T11:39:02Z",
+  "version": "9.3.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://onlinesbi.sbi/sbijava/Privacy_Statement.html",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.39,
+   "dist": {
+    "1": 667,
+    "2": 77,
+    "3": 81,
+    "4": 158,
+    "5": 1017
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 87
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 34
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 19
+    }
+   ],
+   "newest": "2026-12-11T10:37:09Z",
+   "oldest": "2023-02-10T07:37:58Z"
+  },
+  "aiSummary": "Users appreciate the app for providing quick access to essential banking information like balance inquiries and mini statements through SMS or missed calls without needing login credentials. However, the app suffers from a polarized rating distribution, with a significant number of one-star reviews citing failed transactions, unresponsive customer support, and unreliable service availability. Common complaints include technical glitches with SMS banking, slow performance, and difficulty finding specific branch contact information. Users often rely on the app for basic account management, though some suggest it is becoming less accessible for those unfamiliar with complex online banking systems.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.finopaymentbank.mobile",
+  "name": "FinoPay",
+  "state": null,
+  "category": "Payments / UPI",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 3.7097096,
+  "ratingsCount": 70012,
+  "developerEmail": "fino.payments@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/svOVfSDDyxbIVLbWV17uSaT4yH1JYfsAd9DQ0g3QLb__lpYonWnFSPF9xLCFGfSl1oZ0PSk-bWyASDym96ID",
+  "url": "https://play.google.com/store/apps/details?id=com.finopaymentbank.mobile&hl=en&gl=in",
+  "updated": "2026-11-04T13:11:01Z",
+  "version": "3.4.8",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://web4.finobank.com/regulatory/privacy-policy-for-finopay-application",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.477,
+   "dist": {
+    "1": 1193,
+    "2": 42,
+    "3": 43,
+    "4": 62,
+    "5": 660
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 206
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 194
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 31
+    }
+   ],
+   "newest": "2026-12-12T13:18:45Z",
+   "oldest": "2026-03-31T14:38:57Z"
+  },
+  "aiSummary": "Users primarily praise the app for its ability to facilitate money transfers, recharges, and utility bill payments. However, the app suffers from a significantly low average rating of 2.48 in the sampled data, driven by a high volume of one-star reviews. The most frequent complaints involve unresponsive customer support, delays or failures in completing video KYC, and unauthorized or unexplained deductions from user accounts. Many users report frustration with funds being debited without being reflected in their balances or reaching the intended recipient, often during urgent financial situations. The reviews suggest the app is used by individuals for personal banking and domestic money transfers, though many report losing trust due to these persistent service and technical issues.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.boi.ua.android",
+  "name": "BOI Mobile",
+  "state": null,
+  "category": "Bank",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 3.6784024,
+  "ratingsCount": 113847,
+  "developerEmail": "BOIMobileSupport@bankofindia.co.in",
+  "icon": "https://play-lh.googleusercontent.com/FMyWuhR0JCl_hRC_SZn0Zb6DdUPIqEJd8mlY-yCrJLfWXGuzGmGARFPLouy_PBw86sH70UN3XhG3TZwyfPHbfA",
+  "url": "https://play.google.com/store/apps/details?id=com.boi.ua.android&hl=en&gl=in",
+  "updated": "2026-11-06T13:48:32Z",
+  "version": "3.11.5",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://bankofindia.bank.in/privacy-policy-information",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.179,
+   "dist": {
+    "1": 791,
+    "2": 75,
+    "3": 63,
+    "4": 128,
+    "5": 943
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 162
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 87
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 63
+    }
+   ],
+   "newest": "2026-12-12T15:05:23Z",
+   "oldest": "2026-09-24T04:23:06Z"
+  },
+  "aiSummary": "Users are divided on the BOI Mobile app, reflected in a polarized rating distribution where nearly half of the sampled reviews are one-star ratings. While some users appreciate the app's range of options, they frequently encounter technical errors, slow performance, and update-related issues that hinder usability. The primary complaints involve persistent login failures, the app freezing during registration, and accounts being easily locked, which often forces users to visit a bank branch for assistance. Customers also report frustration with unresponsive support and a lack of expected features like biometric UPI payments. The reviews suggest that users rely on the app for essential account management and transaction monitoring, but find the experience unreliable and difficult to navigate.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "src.com.dop",
+  "name": "India Post Mobile Banking",
+  "state": null,
+  "category": "Government",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 3.2857144,
+  "ratingsCount": 15162,
+  "developerEmail": "dopebanking@indiapost.gov.in",
+  "icon": "https://play-lh.googleusercontent.com/mOpnvwy3-htV2a4P6C69f_fVJkPNck9dYLs9DsTQui2uj6l6lwEsRY1lMl6nkY4DM_oWhhjymRB5IWRZxD05",
+  "url": "https://play.google.com/store/apps/details?id=src.com.dop&hl=en&gl=in",
+  "updated": "2026-11-04T12:18:25Z",
+  "version": "1.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.indiapost.gov.in/website-policy",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.6,
+   "dist": {
+    "1": 1006,
+    "2": 134,
+    "3": 129,
+    "4": 115,
+    "5": 616
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 186
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 44
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 35
+    }
+   ],
+   "newest": "2026-12-12T08:42:12Z",
+   "oldest": "2023-05-26T08:29:25Z"
+  },
+  "aiSummary": "Users who have a positive experience with the India Post Mobile Banking app appreciate the convenience of checking account balances and performing money transfers without having to visit crowded post office branches. However, the app suffers from a very poor reputation, with over half of the sampled reviews awarding it only one star. Common complaints include persistent login failures, technical glitches following updates, and significant difficulty in activating mobile banking services. Users frequently report that customer support is unresponsive or unable to resolve issues, often leaving them with no choice but to visit a branch where staff may also be unable to provide assistance.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.kotak.bank.mobile",
+  "name": "Kotak Bank",
+  "state": null,
+  "category": "Bank",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.656126,
+  "ratingsCount": 142935,
+  "developerEmail": "social.experts@kotak.com",
+  "icon": "https://play-lh.googleusercontent.com/-Rztz1G3LVAuCm3XhBOQej3-tcRYqeApXpZ-e_a_3A4HqTHi2MYXpclw5blMyH2xZmCkRVwfldC8JkIknMCOdw",
+  "url": "https://play.google.com/store/apps/details?id=com.kotak.bank.mobile&hl=en&gl=in",
+  "updated": "2026-12-01T13:53:13Z",
+  "version": "1.66",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.kotak.com/en/privacy-policy.html",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.221,
+   "dist": {
+    "1": 769,
+    "2": 67,
+    "3": 80,
+    "4": 121,
+    "5": 963
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 134
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 95
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 44
+    }
+   ],
+   "newest": "2026-12-12T14:56:27Z",
+   "oldest": "2026-09-15T13:45:13Z"
+  },
+  "aiSummary": "Users use the app for mobile banking services, but the overall store rating of 4.66 contrasts sharply with the sampled reviews average of 3.22, driven by a polarization between high and low ratings. Users praise helpful updates that resolve opening issues and prompt customer support responses. However, the main complaints focus heavily on the new app version being slow, glitchy, unreliable, and prone to opening failures, alongside criticism of excessive popup offers and unnecessary charges. Users also highlight serious security and usability concerns, such as the app failing to log out properly or prompt for password authentication upon reopening, as well as missing features like the previous call-back option.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "in.irisbyyes.app",
+  "name": "IRIS by YES BANK - Mobile App",
+  "state": null,
+  "category": "Bank",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.6747017,
+  "ratingsCount": 174147,
+  "developerEmail": "yestouch@yes.bank.in",
+  "icon": "https://play-lh.googleusercontent.com/ejSl4WbMN1fs2wbCHGQRW9utwiPzSrXYFgZ7-Ae0cdvsjCbLOWMlIEwBwYxvhbaK0if4o_CNDNRoTEdP7jyNAQ",
+  "url": "https://play.google.com/store/apps/details?id=in.irisbyyes.app&hl=en&gl=in",
+  "updated": "2026-10-29T16:49:28Z",
+  "version": "5.2.1",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.yesbank.in/privacy-policy",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.152,
+   "dist": {
+    "1": 324,
+    "2": 31,
+    "3": 57,
+    "4": 193,
+    "5": 1395
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 61
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 28
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 20
+    }
+   ],
+   "newest": "2026-12-12T14:47:28Z",
+   "oldest": "2026-08-20T12:39:50Z"
+  },
+  "aiSummary": "The app holds an overall store rating of 4.67 from over 174,000 ratings, with the sampled reviews averaging 4.15 stars, reflecting a mix of high praise alongside notable 1-star complaints. Users who leave positive feedback appreciate prompt problem-solving by support teams and find the application functional for managing accounts and credit cards. Conversely, the main complaints center on frustrating login and registration loops, frequent forced logouts, delayed OTP messages, persistent app errors such as rooting or SMS delivery failures, and slow handling of unauthorized transaction disputes. Customers primarily use the application as a mobile banking tool to manage their YES BANK accounts and credit cards, occasionally encountering friction with security mandates like frequent MPIN updates or repetitive citizenship verification prompts.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.centralbank.retail.omni",
+  "name": "Cent eeZ",
+  "state": null,
+  "category": "Bank",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 3.8716192,
+  "ratingsCount": 27806,
+  "developerEmail": "omni_support@centralbank.co.in",
+  "icon": "https://play-lh.googleusercontent.com/0fXMK0xBQSLAJNZ4MOYq891qKUWMPG-VP_dZx5hoRmu7SYvp7mV8eeS4TISgMD0dH3O1z4fYsjLG8NrqVA1Z9XY",
+  "url": "https://play.google.com/store/apps/details?id=com.centralbank.retail.omni&hl=en&gl=in",
+  "updated": "2026-11-06T07:43:54Z",
+  "version": "1.3.35",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.centralbank.bank.in/en/Privay_Policy",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.534,
+   "dist": {
+    "1": 619,
+    "2": 76,
+    "3": 70,
+    "4": 89,
+    "5": 1146
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 143
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 86
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 20
+    }
+   ],
+   "newest": "2026-12-12T12:34:13Z",
+   "oldest": "2026-07-11T16:57:17Z"
+  },
+  "aiSummary": "Based on the sampled reviews and rating statistics, the app holds an overall store rating of about 3.8 out of 5 stars from over 27,000 total ratings, though the sampled reviews show a polarized split with a large number of both 5-star and 1-star ratings. Users who leave positive feedback praise the clean, user-friendly interface, fast performance, and convenient features for everyday banking such as fund transfers, bill payments, account management, opening fixed or recurring deposits, and applying for IPOs. On the other hand, the primary complaints center around the app being slow, glitchy, and unreliable, with frequent login failures, crashes, unreceived payment authorization requests for online transactions, and unresponsive customer support regarding account holds and video KYC issues. Users also report functional gaps such as incomplete fund transfer options, a lack of options to manage Fixed Deposit maturity instructions or close loans against FDs digitally, and missing transaction remarks compared to older apps. Customers appear to use the application as a neo-banking platform for managing Central Bank of India accounts, performing digital transactions, and handling loans and deposits.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.rblbank.mobank",
+  "name": "RBL MyBank",
+  "state": null,
+  "category": "Bank",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.1681476,
+  "ratingsCount": 104970,
+  "developerEmail": "isd@rbl.bank.in",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYAzuAT-wOls-DjCIcvCnCEzwA_qaGOWCRUJK4gyhW_FebHBfXtm0MlHftGTSt-XQiwmSAwa4DH9I_3nY1DGDV6w9aFb4o",
+  "url": "https://play.google.com/store/apps/details?id=com.rblbank.mobank&hl=en&gl=in",
+  "updated": "2026-12-11T05:39:41Z",
+  "version": "9.1.32",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.rbl.bank.in/static-pages/privacy-commitment-digital-platforms",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.995,
+   "dist": {
+    "1": 906,
+    "2": 63,
+    "3": 53,
+    "4": 90,
+    "5": 888
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 202
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 81
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 59
+    }
+   ],
+   "newest": "2026-12-12T13:06:46Z",
+   "oldest": "2026-03-04T11:20:04Z"
+  },
+  "aiSummary": "Users are divided on the RBL MyBank app, as evidenced by a polarized rating distribution where 1-star and 5-star reviews account for the vast majority of feedback. While some users appreciate the app for being simple to use and occasionally praise the support team for resolving specific technical issues, many others describe the experience as frustrating and slow. Common complaints focus on the lack of essential card management features, unresponsive customer support, and technical glitches that hinder basic banking tasks. Users primarily rely on the app for managing credit cards, fixed deposits, and general account monitoring, though many express dissatisfaction with the bank's fee structures and communication regarding account charges.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.ausmallfinancebank.amb",
+  "name": "AU 0101: Mobile Banking App",
+  "state": null,
+  "category": "Bank",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.6950393,
+  "ratingsCount": 123569,
+  "developerEmail": "customercare@aubank.in",
+  "icon": "https://play-lh.googleusercontent.com/mpYLqsmM-Ff1sBNdQoiYJZTJqhq9qUngBCbY8xEAAAw9vqY5LSFXxE6atKxQ_DFT0zB9WjE6Yee6KbRu5SeHMw",
+  "url": "https://play.google.com/store/apps/details?id=com.ausmallfinancebank.amb&hl=en&gl=in",
+  "updated": "2026-12-09T04:57:38Z",
+  "version": "21.9.200",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.au.bank.in/privacy-policy",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.572,
+   "dist": {
+    "1": 172,
+    "2": 20,
+    "3": 28,
+    "4": 51,
+    "5": 1729
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 28
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 12
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 12
+    }
+   ],
+   "newest": "2026-12-12T14:16:25Z",
+   "oldest": "2026-11-02T04:39:38Z"
+  },
+  "aiSummary": "The app holds a strong overall store rating of 4.7 with a vast majority of five-star reviews, reflecting general satisfaction with its services. Users praise the application for its clean, simple, and modern interface that makes daily navigation and quick transactions smooth and effortless, even for non-tech-savvy individuals. Conversely, the main complaints and failure modes center around persistent technical errors, such as login difficulties due to server downtime, repeated transaction failures or duplicate processing during fixed deposits, and unresponsive customer support regarding credit cards, reward points, and billing issues. Customers use the app for everyday digital banking needs, managing accounts, and handling credit cards.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.SIBMobile",
+  "name": "SIB Mirror+: South Indian Bank",
+  "state": null,
+  "category": "Bank",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.2103167,
+  "ratingsCount": 55627,
+  "developerEmail": "customercare@sib.bank.in",
+  "icon": "https://play-lh.googleusercontent.com/dZ98nIDt6o3Qz9T7HDuyazSIyTceCesq0Ub4Xk7xe8lo-EGEyb3HXdUwl2cLkPp-kSjWfikZiqbqceOK7LyKQg",
+  "url": "https://play.google.com/store/apps/details?id=com.SIBMobile&hl=en&gl=in",
+  "updated": "2026-12-01T14:06:46Z",
+  "version": "10.0.18",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.southindianbank.bank.in/privacy-policy/mobile-banking-privacy-policy",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.352,
+   "dist": {
+    "1": 679,
+    "2": 78,
+    "3": 86,
+    "4": 175,
+    "5": 982
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 118
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 53
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 46
+    }
+   ],
+   "newest": "2026-12-12T05:07:36Z",
+   "oldest": "2024-01-01T15:15:06Z"
+  },
+  "aiSummary": "Users praise the SIB Mirror+ app for its user-friendly interface and its ability to handle essential banking tasks like balance checks, fund transfers, bill payments, and UPI transactions. However, the app suffers from significant technical instability, with many users reporting crashes, slow loading times, and failures to function on specific devices or mobile data networks. A notable trend in the data is the stark polarization of user sentiment, as the average rating of 3.35 stars is driven by a high volume of both five-star reviews and one-star complaints. Customers frequently express frustration with being forced to use the app for complex tasks like loan renewals or KYC updates, only to be redirected back to bank branches when the app fails or lacks necessary features.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.iob.iobconnect",
+  "name": "IOB Connect - Mobile Banking",
+  "state": null,
+  "category": "Bank",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.768718,
+  "ratingsCount": 138583,
+  "developerEmail": "mbconnect@iob.in",
+  "icon": "https://play-lh.googleusercontent.com/bKrP7bSfZGims2HieD_-pzGiPQKpl4fvaC4-UV_Cz_KcEW5_WHI-d4rXncNpnunSXekbRa9dVIhPwJxYfpLd",
+  "url": "https://play.google.com/store/apps/details?id=com.iob.iobconnect&hl=en&gl=in",
+  "updated": "2026-12-09T08:56:26Z",
+  "version": "1.0.51",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.iob.bank.in/en/Mobile-Banking-Privacy-Policy",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.76,
+   "dist": {
+    "1": 33,
+    "2": 5,
+    "3": 47,
+    "4": 240,
+    "5": 1675
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 6
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 1
+    }
+   ],
+   "newest": "2026-12-12T15:00:57Z",
+   "oldest": "2026-11-24T20:40:34Z"
+  },
+  "aiSummary": "The IOB Connect app maintains a high average rating of 4.76 stars, with the vast majority of users providing 5-star reviews. Satisfied customers praise the app for making daily banking tasks like fund transfers, bill payments, and statement downloads convenient and efficient. Conversely, negative feedback centers on technical frustrations, including issues with SIM card detection, mandatory location and contact permissions, and errors regarding UPI registration or account compatibility. Some users also express a desire for more features that would allow them to manage services like Aadhar-based transfers or account updates without needing to visit a bank branch. Overall, the app is used by customers for a broad range of financial activities, including savings, loans, and routine transactions.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.bandhan.mBandhan",
+  "name": "mBandhan",
+  "state": null,
+  "category": "Bank",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.016361,
+  "ratingsCount": 57616,
+  "developerEmail": "mobilebanking@bandhanbank.com",
+  "icon": "https://play-lh.googleusercontent.com/A-jnlycom7vmHnVoXaEJHKYH4DtqZR_XAUuZeVSY7aOzKGXDYZtyoMNxIwkvRh0csi78rryuel-hQELqoPUq",
+  "url": "https://play.google.com/store/apps/details?id=com.bandhan.mBandhan&hl=en&gl=in",
+  "updated": "2026-10-26T10:22:53Z",
+  "version": "6.0.1",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://bandhanbank.com/customer-privacy-policy",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.297,
+   "dist": {
+    "1": 717,
+    "2": 98,
+    "3": 61,
+    "4": 121,
+    "5": 1003
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 135
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 40
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 33
+    }
+   ],
+   "newest": "2026-12-12T07:35:56Z",
+   "oldest": "2025-03-21T11:10:47Z"
+  },
+  "aiSummary": "Users who praise the app highlight its useful and user-friendly platform offering a clean interface, instant access to account information, fund transfers, bill payments, digital passbooks, and special UPI-integrated features. Conversely, major complaints focus on severe technical issues such as frequent server downtime, blank white screens, persistent SIM binding errors, device registration failures, and the app failing to open or showing connection issues for users abroad. Reviewers also express extreme frustration with unresponsive customer care, unresolved account verification problems, unhelpful bank staff, and delayed claims or withdrawals. The overall feedback is sharply divided, reflected in an average sample rating of about 3.3 stars alongside a high volume of one-star ratings out of over fifty-seven thousand total store reviews. Customers typically use the application for everyday personal and digital banking needs tied to their Bandhan Bank accounts.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.lcode.jkbmpay",
+  "name": "JKB mPay Delight+",
+  "state": null,
+  "category": "Payments / UPI",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.0510206,
+  "ratingsCount": 21924,
+  "developerEmail": "mpay.feedback@jkbmail.com",
+  "icon": "https://play-lh.googleusercontent.com/qJ30sEx7-TFzEKo3umEDGGrfQgf-REkDVrMADpVGQQCLnRaEbh-REE49Y9osinMdCsUvgrIahXLtaap_idPtZQ",
+  "url": "https://play.google.com/store/apps/details?id=com.lcode.jkbmpay&hl=en&gl=in",
+  "updated": "2026-11-04T11:03:20Z",
+  "version": "1.3.5",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.jkbank.com/transactions/services/mpay_policy.html",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.989,
+   "dist": {
+    "1": 864,
+    "2": 94,
+    "3": 90,
+    "4": 104,
+    "5": 848
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 293
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 83
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 18
+    }
+   ],
+   "newest": "2026-12-12T14:18:01Z",
+   "oldest": "2025-09-03T11:23:13Z"
+  },
+  "aiSummary": "Users who enjoy the app praise its clean, user-friendly dashboard and the convenience it provides for routine tasks like checking balances and transferring funds without visiting a bank branch. Conversely, a significant portion of the user base reports severe technical instability, frequently citing app crashes, long loading times, and failures to open. Many negative reviews highlight frustration with unresponsive support and unresolved transaction errors, contributing to a polarized rating distribution where 1-star reviews are nearly as common as 5-star ones. Users also note specific functional limitations, such as the lack of privacy toggles for account balances, restrictions on devices running in debug mode, and requests for additional features like guarantor details and credit card support.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.ujjivanbank.voice",
+  "name": "Hello Ujjivan Mobile Banking",
+  "state": null,
+  "category": "Bank",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 3.6363637,
+  "ratingsCount": 2646,
+  "developerEmail": "digitalchannels@ujjivan.bank.in",
+  "icon": "https://play-lh.googleusercontent.com/YcQfps1RLwoVq5JX3L7vXFJ-Rddvr5WfDZ-QLI4rK1hIOK81VBMtMhmBZSAJSe_7-yMIj6ZKsD8CNidrLSRmZA",
+  "url": "https://play.google.com/store/apps/details?id=com.ujjivanbank.voice&hl=en&gl=in",
+  "updated": "2026-09-16T11:30:27Z",
+  "version": "1.0.3.8",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.ujjivansfb.bank.in/privacy-policy",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 648,
+   "avgScore": 3.611,
+   "dist": {
+    "1": 192,
+    "2": 17,
+    "3": 18,
+    "4": 45,
+    "5": 376
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 36
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 16
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 4
+    }
+   ],
+   "newest": "2026-12-12T10:23:22Z",
+   "oldest": "2022-10-31T09:08:08Z"
+  },
+  "aiSummary": "Users who leave positive reviews praise the app for making banking convenient, highlighting its user-friendly interface with voice assistance, visual guidance, and vernacular language support. On the other hand, the rating pattern shows a notable division with a large cluster of one-star reviews alongside many five-star ratings. Main complaints focus on the app being slow, glitchy, and unresponsive, with errors regarding device compatibility, internet connection failures, and issues where only basic functions like checking account or FD balances work properly. Users also frequently mention loan-related grievances, such as delays in loan disbursement, poor bank executive service, and issues with credit bureau reporting. The app is notably used by customers managing bank accounts, fixed deposits, and small loans.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.nsdlpb.jiffy",
+  "name": "NSDL Jiffy: Zero Balance A/C",
+  "state": null,
+  "category": "Bank",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 3.7205997,
+  "ratingsCount": 51659,
+  "developerEmail": "care@nsdlbank.co.in",
+  "icon": "https://play-lh.googleusercontent.com/WpCgimaXozz3wmEhGa4ItC7-bFD_-2W1z2KPz395kKfqEDQaeNUVGAE88fpDsrmc3S9UDkhMNgleuCE0HKq0",
+  "url": "https://play.google.com/store/apps/details?id=com.nsdlpb.jiffy&hl=en&gl=in",
+  "updated": "2026-10-31T13:52:01Z",
+  "version": "4.0.7",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.nsdlpayments.bank.in/privacy_policy.php",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.524,
+   "dist": {
+    "1": 1148,
+    "2": 67,
+    "3": 43,
+    "4": 73,
+    "5": 669
+   },
+   "themes": [
+    {
+     "label": "Support unresponsive",
+     "count": 311
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 183
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 140
+    }
+   ],
+   "newest": "2026-12-12T14:56:38Z",
+   "oldest": "2026-03-28T12:23:43Z"
+  },
+  "aiSummary": "The overall store rating stands at 3.7 out of 5 stars, but the sampled reviews skew much lower with an average of 2.5 stars, driven heavily by a large volume of one-star ratings. Users who offer positive or mixed feedback occasionally praise the app for its user friendly interface, smooth experience, and convenient banking features. However, the vast majority of complaints center on unresponsive customer service, failed transactions with money debited but not credited, and accounts or wallets being blocked or locked over KYC issues. Users rely on the app for daily banking and payments, but report being unable to reach support via phone or email, struggling to complete video KYC, and dealing with stuck funds and high or hidden service charges.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.icicibank.pockets",
+  "name": "Pockets by ICICI Bank",
+  "state": null,
+  "category": "Bank",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 2.865505,
+  "ratingsCount": 166504,
+  "developerEmail": "pockets@icicibank.com",
+  "icon": "https://play-lh.googleusercontent.com/zDsjAWfZtiVzIWoFT3MhcY_ivu5InlxdrmfyCPQhcKjaFtvIO0CGwJ2rzURrmV71F9Kt4-3n-p_GRHerXibVYA",
+  "url": "https://play.google.com/store/apps/details?id=com.icicibank.pockets&hl=en&gl=in",
+  "updated": "2026-12-05T07:26:59Z",
+  "version": "12.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.icicibank.com/privacy.page",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 1.881,
+   "dist": {
+    "1": 1460,
+    "2": 76,
+    "3": 50,
+    "4": 69,
+    "5": 345
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 423
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 329
+    },
+    {
+     "label": "Money stuck",
+     "count": 99
+    }
+   ],
+   "newest": "2026-12-12T07:31:19Z",
+   "oldest": "2025-04-09T09:31:32Z"
+  },
+  "aiSummary": "Users who leave positive reviews praise the app for offering a true digital wallet experience with easy account creation, interlinked savings accounts for speedy recharges, and the provision of digital and physical debit cards. Conversely, the vast majority of ratings are one-star reviews reflecting severe dissatisfaction with the application. Main complaints center on poor app performance, including frequent hanging, unexpected crashes, slow loading times, and persistent authentication failures during registration or at the MPIN entry stage. Users also report issues with failed QR code payments and unhelpful validation messages. The app is used by both customers and new users for managing multi-wallet cards, recharging FastTags, and handling basic digital transactions.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.lcode.kblmbank",
+  "name": "KBL Mobile Plus",
+  "state": null,
+  "category": "Bank",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.2346506,
+  "ratingsCount": 26659,
+  "developerEmail": "kblmobile@ktkbank.com",
+  "icon": "https://play-lh.googleusercontent.com/61ulqT6nGIifyBhix94OgY6n9CBu1J2I4KV45FB1i5McTwH3ffaphVNgetqWnmi_oMGZ9hT6U8kJoXE-GYc5yg",
+  "url": "https://play.google.com/store/apps/details?id=com.lcode.kblmbank&hl=en&gl=in",
+  "updated": "2026-12-02T05:20:59Z",
+  "version": "1.1.8",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://karnatakabank.com/privacy",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.037,
+   "dist": {
+    "1": 385,
+    "2": 45,
+    "3": 51,
+    "4": 150,
+    "5": 1369
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 53
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 45
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 17
+    }
+   ],
+   "newest": "2026-12-12T14:00:28Z",
+   "oldest": "2026-09-07T14:53:20Z"
+  },
+  "aiSummary": "The app holds an overall store rating of 4.2 out of 5 stars from over 26,000 ratings, with a sampled average of around 4.0 stars, showing that a significant portion of users are generally satisfied. Satisfied users praise the application for being simple, user-friendly, convenient, and well-designed for daily banking needs without requiring complicated setup processes. Conversely, the main complaints and failure modes center on recent updates that render the app incompatible with older Android versions, persistent server errors, infinite loading screens during login attempts, and unresponsive customer support. Additionally, users report functional limitations such as the inability to take screenshots or share transaction details via WhatsApp and Gmail, alongside calls for interface improvements. The feedback reflects a customer base using the platform for everyday personal banking tasks like fund transfers and payments.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.janabank.mtc",
+  "name": "Jana Bank Mobile Banking",
+  "state": null,
+  "category": "Bank",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.448003,
+  "ratingsCount": 26485,
+  "developerEmail": "mobile.apps@janabank.com",
+  "icon": "https://play-lh.googleusercontent.com/KNSDiKouKLhzOjnf7R6dYplhs_nIQKafxVE4gEamEzLiNeZbdO2RyUYjWcaiP3h0Atq-dbfNeZBzZNvecsAkXA",
+  "url": "https://play.google.com/store/apps/details?id=com.janabank.mtc&hl=en&gl=in",
+  "updated": "2026-11-30T12:16:25Z",
+  "version": "2.4.15",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.jana.bank.in/customer-privacy-policy/",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.373,
+   "dist": {
+    "1": 233,
+    "2": 22,
+    "3": 36,
+    "4": 184,
+    "5": 1525
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 41
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 14
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 8
+    }
+   ],
+   "newest": "2026-12-12T15:03:32Z",
+   "oldest": "2025-09-25T11:03:31Z"
+  },
+  "aiSummary": "Users who like the application praise its user-friendly interface and convenience for managing accounts, transferring funds, paying bills, and applying for loans. However, negative feedback highlights significant issues such as unresponsive customer support, frozen accounts, delayed loan updates, and troublesome app updates that cause transaction failures or compatibility problems with newer Android versions. Users also request missing features like a direct UPI QR scan option and easier loan management within the app. The overall store rating is relatively high at 4.4 out of 5 stars based on over 26,000 ratings, though the sampled reviews contain notable complaints regarding backend service and software reliability. Customers use the app for general retail banking, fixed deposits, and small business transactions with Jana Bank.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.dcb",
+  "name": "DCB Bank Mobile Banking",
+  "state": null,
+  "category": "Bank",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.509336,
+  "ratingsCount": 20507,
+  "developerEmail": "customercare@dcbbank.com",
+  "icon": "https://play-lh.googleusercontent.com/VHpXdyimRuT-PQ1i9Pj5uXzxBryugbkk39_NJyyjOprgF41H-RqH0ykxZuSkZ_akLW-crqwLo70ZAeGm_V-d",
+  "url": "https://play.google.com/store/apps/details?id=com.dcb&hl=en&gl=in",
+  "updated": "2026-12-01T14:05:06Z",
+  "version": "10.0.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://dcbbank.com/api/dcb/assets/2025-01/Mobile_Banking_Policy.html",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.34,
+   "dist": {
+    "1": 253,
+    "2": 27,
+    "3": 47,
+    "4": 132,
+    "5": 1541
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 35
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 25
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 17
+    }
+   ],
+   "newest": "2026-12-10T09:58:15Z",
+   "oldest": "2024-05-04T02:10:30Z"
+  },
+  "aiSummary": "Based on the sampled data, users who praise the application find it user-friendly, efficient for everyday banking, and reliable for quick fund transfers and account access. The main complaints and failure modes include app sluggishness, technical glitches such as statement generation errors and SIM verification failures, and strict security blocks that prevent logins when remote access tools are installed. Users also report frustrations with customer support responsiveness and difficulties with certain interface features like date selection and new app versions. The overall rating pattern is notable for being predominantly positive, with over 1,500 five-star ratings among the 2,000 sampled reviews despite a vocal minority of one-star complaints.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.equitas.elevate",
+  "name": "Equitas 2.0 Savings, FD & More",
+  "state": null,
+  "category": "Bank",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.385086,
+  "ratingsCount": 17978,
+  "developerEmail": "customerservice@equitas.bank.in",
+  "icon": "https://play-lh.googleusercontent.com/2LW5ZlBxwtPtPvQ9UKKNtbmczgUBfgfpr5KYhIHbEo_zpdqn07bKw35Ebkdl8vGdys3RyeNWKS9qZCgzZJC-ErE",
+  "url": "https://play.google.com/store/apps/details?id=com.equitas.elevate&hl=en&gl=in",
+  "updated": "2026-12-07T04:34:13Z",
+  "version": "3.12.4",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://equitasbank.com/policies/mobile-banking-privacy-policy/",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.615,
+   "dist": {
+    "1": 593,
+    "2": 37,
+    "3": 73,
+    "4": 142,
+    "5": 1155
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 113
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 69
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 26
+    }
+   ],
+   "newest": "2026-12-12T10:50:29Z",
+   "oldest": "2025-06-23T07:21:26Z"
+  },
+  "aiSummary": "Users who praise the app highlight features like zero-balance account opening, free platinum debit cards, and the convenience of performing banking services without visiting a branch. Conversely, the main complaints center around bugs during online account creation, accounts freezing unexpectedly with trapped funds, login errors after changing a SIM card, incorrect password prompts, and unresponsive customer support. Users also report issues regarding missing branch locations, loan foreclosure problems, and restrictions on debit or UPI transfers. The store rating of 4.38 out of 5 contrasts with a notable polarization in the sampled reviews, which include a significant number of one-star ratings alongside five-star feedback. Customers use the app for managing savings accounts, fixed deposits, home loans, and everyday mobile banking.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "in.hsbc.hsbcindia",
+  "name": "HSBC India",
+  "state": null,
+  "category": "Fintech",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.486998,
+  "ratingsCount": 69213,
+  "developerEmail": "hsbc.app.support@hsbc.com",
+  "icon": "https://play-lh.googleusercontent.com/LFygqw_VYL2rVhZ-ci-fDjim9XX0Z1Cs3nHvuK8POfHg2Y8gT3Qm2tsAUG9rJpwpD-J0cKn0uOtY6qP7m2ou9Q",
+  "url": "https://play.google.com/store/apps/details?id=in.hsbc.hsbcindia&hl=en&gl=in",
+  "updated": "2026-12-08T08:45:14Z",
+  "version": "3.77.6",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.hsbc.co.in/privacy-statement/",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.437,
+   "dist": {
+    "1": 1119,
+    "2": 120,
+    "3": 93,
+    "4": 105,
+    "5": 563
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 275
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 188
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 53
+    }
+   ],
+   "newest": "2026-12-12T07:22:40Z",
+   "oldest": "2025-07-16T11:24:02Z"
+  },
+  "aiSummary": "Users praise individual bank staff members for helpful customer service and occasionally describe the app as light, functioning minimally without major interruptions, or mind blowing. The main complaints focus on the app being outdated, slow, glitchy, and simplistic with Paleolithic UI, alongside missing features such as viewing active EMIs, loan balances, or managing recurring transfers. Users frequently report critical failure modes including device compatibility errors, maximum device limit lockouts, and persistent issues with UPI mandates, compounded by unresponsive support. The overall sentiment leans heavily negative despite the high store rating, with low star ratings vastly outnumbering positive ones in the sampled reviews from people trying to manage credit cards, loans, and everyday banking.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "air.app.scb.breeze.android.main.in.prod",
+  "name": "SC Mobile India",
+  "state": null,
+  "category": "Fintech",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.440329,
+  "ratingsCount": 122308,
+  "developerEmail": "breeze.admin@sc.com",
+  "icon": "https://play-lh.googleusercontent.com/RZ241NWPMduJQFfRBSHACXAtSokwtPDe8euVIQqZc3r9mF_HPEifTcwQQfnZJw-yhzlDpD-JyRD2tq66nV1a",
+  "url": "https://play.google.com/store/apps/details?id=air.app.scb.breeze.android.main.in.prod&hl=en&gl=in",
+  "updated": "2026-10-12T11:00:56Z",
+  "version": "9.6.0",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.sc.com/in/privacy-notice/",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.545,
+   "dist": {
+    "1": 1087,
+    "2": 95,
+    "3": 78,
+    "4": 121,
+    "5": 619
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 386
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 123
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 72
+    }
+   ],
+   "newest": "2026-12-12T15:17:53Z",
+   "oldest": "2024-12-08T14:36:09Z"
+  },
+  "aiSummary": "The sampled reviews show a stark contrast between a high overall store rating and a much lower average in the fetched sample, which is heavily skewed by a large volume of one-star ratings. Users who leave positive or moderate feedback praise specific features like lock-screen balance viewing, but request additional capabilities such as online fixed deposits. Main complaints focus on unresponsive support, unexpected account closures, severe login delays, and system failures like persistent error codes when resetting credentials or paying credit card bills. Customers use the app for standard digital banking tasks, checking account balances, and managing credit cards, though many report frustration with unexpected bank charges and technical glitches.",
+  "aiSummaryProvider": "gemini:gemini-2.5-flash",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.psb.omniretail",
+  "name": "PSB UnIC",
+  "state": null,
+  "category": "Bank",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.296726,
+  "ratingsCount": 24263,
+  "developerEmail": "omni_support@psb.bank.in",
+  "icon": "https://play-lh.googleusercontent.com/bwSyS9rafAWuUIMvvuR-WDYJh35dT-Qi0l_MI6D_E8VVh1KP7UIL-AHzMvXa3ZQONMPzwkvyI-n4BqDnPQL45E8",
+  "url": "https://play.google.com/store/apps/details?id=com.psb.omniretail&hl=en&gl=in",
+  "updated": "2026-11-02T14:29:39Z",
+  "version": "3.7.5",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://punjabandsind.bank.in/content/customers-rights-policy",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.217,
+   "dist": {
+    "1": 309,
+    "2": 27,
+    "3": 36,
+    "4": 177,
+    "5": 1451
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 51
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 36
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 11
+    }
+   ],
+   "newest": "2026-12-12T14:13:23Z",
+   "oldest": "2025-12-22T13:47:43Z"
+  },
+  "aiSummary": "Users generally appreciate the app for its user-friendly interface, fast UPI transactions, and the ability to quickly activate internet banking. However, a significant number of negative reviews highlight persistent issues with app stability, including frequent crashes, slow loading times, and errors during the registration or login process. Common complaints also involve difficulties with beneficiary management and unresponsive customer support when technical problems arise. While many users find the app convenient for everyday banking tasks, others report frustration with failed transactions and recurring software glitches that hinder their ability to manage accounts effectively. The rating distribution is notably polarized, with a large majority of five-star ratings contrasted by a substantial cluster of one-star reviews.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.iexceed.appzillon.ippbMB",
+  "name": "IPPB Mobile Banking",
+  "state": null,
+  "category": "Bank",
+  "installs": "100,000,000+",
+  "minInstalls": 100000000,
+  "maxInstalls": null,
+  "score": 4.039584,
+  "ratingsCount": 541668,
+  "developerEmail": "contact@ippbonline.in",
+  "icon": "https://play-lh.googleusercontent.com/415VGh0dqbpUCu-snd9aULD_RJHnwP9dzXQfZGtCZkeXWTRz2-FGRSHe-M4jv1cABw7euKmkVZCMojoYIl_R",
+  "url": "https://play.google.com/store/apps/details?id=com.iexceed.appzillon.ippbMB&hl=en&gl=in",
+  "updated": "2026-11-10T06:14:26Z",
+  "version": "1.26.8.8",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://ippbonline.bank.in/web/ippb/privacy-policy",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.128,
+   "dist": {
+    "1": 795,
+    "2": 90,
+    "3": 94,
+    "4": 105,
+    "5": 916
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 151
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 54
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 23
+    }
+   ],
+   "newest": "2026-12-12T15:18:18Z",
+   "oldest": "2026-10-08T16:23:37Z"
+  },
+  "aiSummary": "The IPPB Mobile Banking app holds an overall store rating of about 4.0, though the sampled reviews average a lower 3.13 stars with a polarized distribution between high and low ratings. Users who praise the app find it useful and convenient for checking balances, transferring money, viewing transactions, and promoting digital banking. However, negative feedback highlights severe frustration with accounts being frozen or locked unexpectedly due to sudden transaction restrictions without warning. Customers also complain about poor or unresponsive customer service, difficulties during registration and login due to server errors, OTP issues on first login, and the app not working outside of India. Additionally, users mention limitations such as the inability to use fingerprint login instead of an M-PIN and challenges with adding specific post office savings accounts to beneficiary lists.",
+  "aiSummaryProvider": "gemini:gemini-2.5-flash",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.apbl.merchant",
+  "name": "Airtel Payments Bank: Merchant",
+  "state": null,
+  "category": "Merchant / Agent",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 3.9525561,
+  "ratingsCount": 25625,
+  "developerEmail": "merchantcare@airtelbank.com",
+  "icon": "https://play-lh.googleusercontent.com/bIdd9fpybPHHWp6r4FAPv0LS0ygOmV0tJmhhOPOBZ7cqlcvYRGcRq971cMzYY2kpyBCBeuNrnLaQiMIxC5gEwA",
+  "url": "https://play.google.com/store/apps/details?id=com.apbl.merchant&hl=en&gl=in",
+  "updated": "2026-11-16T14:59:18Z",
+  "version": "26.10.22",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.airtel.in/bank/static/privacy-policy",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.59,
+   "dist": {
+    "1": 1072,
+    "2": 96,
+    "3": 78,
+    "4": 88,
+    "5": 666
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 131
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 63
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 59
+    }
+   ],
+   "newest": "2026-12-11T14:33:24Z",
+   "oldest": "2022-06-07T05:43:05Z"
+  },
+  "aiSummary": "Based on the provided review data, the store rating of 3.95 contrasts sharply with the sampled reviews average of 2.59, driven heavily by over a thousand 1-star ratings. Users employ the app as business owners and merchants to accept and track customer payments. Praise is minimal and mostly conditional, though a few users mention improvements to previous bugs or express general satisfaction when the app works. The primary complaints center around severe technical failures, including constant forced logouts, frequent payment delays, missing sound notifications, slow loading times, and difficulties receiving physical QR codes or getting help from unresponsive customer support.",
+  "aiSummaryProvider": "gemini:gemini-2.5-flash",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.sbi.pensionseva",
+  "name": "PensionSeva",
+  "state": null,
+  "category": "Fintech",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 3.6754718,
+  "ratingsCount": 5324,
+  "developerEmail": "support.pensionseva@sbi.co.in",
+  "icon": "https://play-lh.googleusercontent.com/2AOQmeo0vkCwisMincxIdbPxxIFcqV83lBsjuPRDYSTSTpSndf_Tkbyw9xYpOp6b9JGjBf6ZP1nKzT8IuqrCpjE",
+  "url": "https://play.google.com/store/apps/details?id=com.sbi.pensionseva&hl=en&gl=in",
+  "updated": "2026-10-30T11:06:58Z",
+  "version": "1.3.18",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://pensionseva.sbi.bank.in/privacy_statement",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.358,
+   "dist": {
+    "1": 652,
+    "2": 93,
+    "3": 104,
+    "4": 189,
+    "5": 962
+   },
+   "themes": [
+    {
+     "label": "Slow / glitchy",
+     "count": 61
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 40
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 26
+    }
+   ],
+   "newest": "2026-12-11T07:37:52Z",
+   "oldest": "2022-12-31T17:00:19Z"
+  },
+  "aiSummary": "Users praise the app for making pension details easily accessible, allowing users to track information, and facilitating video life certificate submissions. Conversely, the main complaints involve severe login and registration failures, apps failing to open or crashing after updates, device compatibility errors, and unresponsive support. The user base primarily consists of pensioners, including senior citizens and central or state government retirees, who use it to manage their pension details and documents like Form 16 without visiting bank branches. The rating pattern is notably polarized, featuring a high volume of both five star reviews and one star reviews alongside a moderate overall store rating of about 3.4 to 3.7 stars.",
+  "aiSummaryProvider": "gemini:gemini-2.5-flash",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.finwizard.minvest",
+  "name": "bob World SmartInvest",
+  "state": null,
+  "category": "Investment",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 2.4380734,
+  "ratingsCount": 4360,
+  "developerEmail": "mis.wms@bankofbaroda.com",
+  "icon": "https://play-lh.googleusercontent.com/PV9a_CurmsWj2CYilTda70e7z6IA-XzTTKsNF1bCVREqGgGgXlH5X3jK_1db1Kq25WrkrwYeUXoSl4hmnb-eRg",
+  "url": "https://play.google.com/store/apps/details?id=com.finwizard.minvest&hl=en&gl=in",
+  "updated": "2026-11-21T10:18:47Z",
+  "version": "4.8",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.bankofbaroda.in/privacy-policy",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 1142,
+   "avgScore": 2.828,
+   "dist": {
+    "1": 532,
+    "2": 59,
+    "3": 53,
+    "4": 69,
+    "5": 429
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 85
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 39
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 25
+    }
+   ],
+   "newest": "2026-11-21T13:49:51Z",
+   "oldest": "2017-04-13T14:34:46Z"
+  },
+  "aiSummary": "Users praise the app for being secure as a Bank of Baroda offering, user-friendly for beginners, and convenient for investing in mutual funds through lump sums, SIPs, and paperless one-time mandates. However, the app receives a polarized rating pattern with a low overall store rating of 2.43 stars, driven heavily by one-star reviews complaining that it is the worst app, unresponsive, and glitchy. The main failure modes include severe login and registration errors after updates, such as failing to recognize mobile numbers or stating that PAN and account details already exist, as well as dead payment redirects, missing data, and false errors regarding rooted devices. Users typically use the platform to manage and withdraw their mutual fund investments, though some note limitations like a lack of certain AMCs, poor reporting, and outdated features.",
+  "aiSummaryProvider": "gemini:gemini-2.5-flash",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.canarabank.candimerchant",
+  "name": "Canara ai1 - Merchant App",
+  "state": null,
+  "category": "Merchant / Agent",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 3.7915058,
+  "ratingsCount": 5225,
+  "developerEmail": "hodbshelpdesk@canarabank.com",
+  "icon": "https://play-lh.googleusercontent.com/c_xpjoSjLgKQCPsG7Eccf0tOmwmeTU26_jWvi2kvNeVzDHiCXAodcYF5DPHvxywBDdP2H_2NsdBTXgBOSGiTduQ",
+  "url": "https://play.google.com/store/apps/details?id=com.canarabank.candimerchant&hl=en&gl=in",
+  "updated": "2026-07-07T05:05:38Z",
+  "version": "1.0.42",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.canarabank.bank.in/privacy-and-cookies-policies",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 1747,
+   "avgScore": 3.615,
+   "dist": {
+    "1": 481,
+    "2": 70,
+    "3": 83,
+    "4": 119,
+    "5": 994
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 54
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 29
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 11
+    }
+   ],
+   "newest": "2026-12-12T05:18:23Z",
+   "oldest": "2022-12-07T13:41:33Z"
+  },
+  "aiSummary": "Users who praise the Canara ai1 - Merchant App highlight its hassle-free self-registration, instant merchant payments, and lack of required formalities or soundboxes for small business owners. However, a notable rating pattern shows a polarized split between high praise and severe criticism, with a significant number of one-star ratings contributing to an average store rating of around 3.6 to 3.8 stars. Main complaints and failure modes include constant glitching, slow opening and operations, connectivity errors, unopening passbooks, blank transaction histories, pending sub-merchant verification, and unresponsive customer support. The app is used primarily by small business owners and bank customers for receiving QR code payments and tracking account activity.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.uboi.user.sarasubi",
+  "name": "Union Saras",
+  "state": null,
+  "category": "Bank",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.063063,
+  "ratingsCount": 1116,
+  "developerEmail": "mbteam@unionbankofindia.bank",
+  "icon": "https://play-lh.googleusercontent.com/9hjcvlYRnFwGBU2zbiK48Ksi-QEgaeZm_U3XOKdAhbcEkzRhHZyUHKFIlZ79MQyVLcaiXFdZdJdB9vPNyBBS",
+  "url": "https://play.google.com/store/apps/details?id=com.uboi.user.sarasubi&hl=en&gl=in",
+  "updated": "2026-10-05T15:54:05Z",
+  "version": "1.0.6",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.unionbankofindia.co.in/en/common/privacypolicy",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 123,
+   "avgScore": 3.732,
+   "dist": {
+    "1": 30,
+    "2": 4,
+    "3": 5,
+    "4": 14,
+    "5": 70
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 2
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 1
+    }
+   ],
+   "newest": "2026-10-30T18:16:04Z",
+   "oldest": "2023-03-02T09:53:04Z"
+  },
+  "aiSummary": "The app holds an overall store rating of 4.1 stars, though the sampled reviews show a mixed reception with a notable polarization between high ratings and one-star complaints. Users who leave positive reviews appreciate the safe and secure handling of account transactions, balance inquiries, and transaction message alerts. Conversely, the main complaints center on the app failing to open or work consistently, server issues, and serious allegations regarding unexplained account deductions and poor bank service. The context of the reviews suggests the app is used by bank customers and employees for tasks such as account management, tracking transactions, and branch-related inspections or searches.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.ubi.parivar",
+  "name": "UNION PARIVAR",
+  "state": null,
+  "category": "Fintech",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.0735292,
+  "ratingsCount": 2053,
+  "developerEmail": "mbteamubi@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/0G4k0KjmMVmsr7hAYZ9drUaD0FBsoukQ3eNRyIY3mGmRLp4lC-LfSl60BcOHJD7hrU_d3SuYE6WYWh8zgI43",
+  "url": "https://play.google.com/store/apps/details?id=com.ubi.parivar&hl=en&gl=in",
+  "updated": "2026-10-03T08:37:49Z",
+  "version": "3.0.13",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.unionbankofindia.co.in/en/common/privacypolicy",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 589,
+   "avgScore": 3.015,
+   "dist": {
+    "1": 247,
+    "2": 33,
+    "3": 27,
+    "4": 28,
+    "5": 254
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 37
+    },
+    {
+     "label": "Uninstalled",
+     "count": 11
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 10
+    }
+   ],
+   "newest": "2026-12-12T11:31:43Z",
+   "oldest": "2023-03-14T06:13:55Z"
+  },
+  "aiSummary": "Users are highly divided on the Union Parivar app, reflected in a polarized rating distribution where 5-star and 1-star reviews are the most common. While some users appreciate the updated interface and look of the application, many others report severe technical failures, including the app failing to open, freezing during document uploads, and malfunctioning OTP verification. Customers frequently express frustration with the app's inability to handle basic banking tasks, leading to complaints about poor service and server instability. The app is primarily used by bank customers for managing account transactions, investment declarations, and loan inquiries, though many report that these functions are often inaccessible when needed.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.bom.lifestylebanking",
+  "name": "Zen Lyfe - Bank of Maharashtra",
+  "state": null,
+  "category": "Bank",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.05733,
+  "ratingsCount": 12271,
+  "developerEmail": "digitalsupport@mahabank.co.in",
+  "icon": "https://play-lh.googleusercontent.com/OYHOKeZ20ajk6bWO2VPo-80_A_hCUWivGkUw_0mAeRH4vxMJuTlVJX8-cn5lvy1FA1lAC8pGDwcvIdKrCVbI",
+  "url": "https://play.google.com/store/apps/details?id=com.bom.lifestylebanking&hl=en&gl=in",
+  "updated": "2026-09-24T17:48:28Z",
+  "version": "4.0.15",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://bankofmaharashtra.bank.in/privacy-policy",
+  "presetCategory": "bank",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.72,
+   "dist": {
+    "1": 545,
+    "2": 55,
+    "3": 64,
+    "4": 86,
+    "5": 1250
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 110
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 57
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 20
+    }
+   ],
+   "newest": "2026-12-12T11:04:55Z",
+   "oldest": "2026-05-22T05:45:37Z"
+  },
+  "aiSummary": "The app holds an overall store rating of about 4.1 stars, backed by 12,271 ratings, though the sampled reviews average 3.72 stars with a polarized distribution reflecting both high satisfaction and severe criticism. Users who leave positive feedback praise the clean modern interface, convenience for daily tasks like checking balances and fund transfers, and smooth overall performance that reduces branch visits. Conversely, the primary complaints focus on app instability, poor performance, unresponsive customer support, and specific feature failures such as errors in the loan details section. Users primarily rely on the application for managing everyday banking needs, viewing account statements, and handling routine financial accounts, while some request missing features like an IPO application menu.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
+ }
+]

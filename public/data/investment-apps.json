@@ -7,8 +7,8 @@
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "maxInstalls": null,
-  "score": 4.790324,
-  "ratingsCount": 2604610,
+  "score": 4.79035,
+  "ratingsCount": 2604793,
   "developerEmail": "support@groww.in",
   "icon": "https://play-lh.googleusercontent.com/dG1q2wx6Nk3aN6FIna144DYXI51P1cnbmBSRSvxKMZcZEDXcBv1-clSpc_PgjsE-UkGUCmX1kvRF-D443l3e",
   "url": "https://play.google.com/store/apps/details?id=com.nextbillion.groww&hl=en&gl=in",
@@ -16,37 +16,37 @@
   "version": "Varies with device",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://groww.in/privacy-policy/",
+  "presetCategory": "mutual-fund",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.455,
+   "avgScore": 4.457,
    "dist": {
-    "1": 190,
+    "1": 189,
     "2": 26,
     "3": 42,
-    "4": 167,
-    "5": 1575
+    "4": 169,
+    "5": 1574
    },
    "themes": [
     {
      "label": "Support unresponsive",
-     "count": 27
+     "count": 28
     },
     {
      "label": "Worst / terrible",
-     "count": 26
+     "count": 27
     },
     {
      "label": "Slow / glitchy",
-     "count": 11
+     "count": 10
     }
    ],
-   "newest": "2026-12-12T12:33:43Z",
-   "oldest": "2026-11-25T10:58:28Z"
+   "newest": "2026-12-12T15:04:33Z",
+   "oldest": "2026-11-25T12:14:42Z"
   },
   "aiSummary": "Users frequently praise the app for its simple, user-friendly interface, which makes it accessible for beginners to start investing in stocks, mutual funds, and F&O trading. Despite a high overall store rating, a notable segment of negative reviews highlights significant frustration with unresponsive or ineffective customer support, particularly regarding account charges and technical issues. Other common complaints involve technical glitches, such as delayed chart updates or bugs in account management features like minor registrations and family account settings. Users appear to be a mix of newcomers learning the market and more experienced traders who rely on the platform for portfolio management and strategy tracking.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "mutual-fund"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.msf.angelmobile",
@@ -56,8 +56,8 @@
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "maxInstalls": null,
-  "score": 4.4084005,
-  "ratingsCount": 1966040,
+  "score": 4.408418,
+  "ratingsCount": 1966137,
   "developerEmail": "products@angelbroking.com",
   "icon": "https://play-lh.googleusercontent.com/iWsUCDr0qRHrSQr90BTrbMeIP9Y5GNUEaIRNuxdufPXZmKruGScnvs9zcOM8vLhOemaMs7VjenS5T_5OrQ-A",
   "url": "https://play.google.com/store/apps/details?id=com.msf.angelmobile&hl=en&gl=in",
@@ -65,6 +65,7 @@
   "version": "Varies with device",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.angelone.in/privacy-policy",
+  "presetCategory": "mutual-fund",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 3.866,
@@ -89,111 +90,12 @@
      "count": 17
     }
    ],
-   "newest": "2026-12-12T12:31:54Z",
-   "oldest": "2026-10-31T17:50:21Z"
+   "newest": "2026-12-12T14:39:54Z",
+   "oldest": "2026-11-01T02:02:20Z"
   },
   "aiSummary": "Users appreciate the app for its clean interface, ease of use, and the convenience of having investment information in one place for both trading and long-term portfolio management. However, the experience is frequently marred by technical instability, with many users reporting that the app freezes or glitches during critical market hours. A significant number of negative reviews highlight frustration with unresponsive customer support and concerns regarding unexpected or high brokerage and transaction charges. While some users find the platform helpful for their investment journey, others express deep dissatisfaction with the app's reliability, noting that technical failures have hindered their ability to execute trades during periods of high volatility. The overall rating distribution shows a polarization between a large base of satisfied users and a notable segment of highly dissatisfied customers.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "mutual-fund"
- },
- {
-  "appId": "com.tradingview.tradingviewapp",
-  "name": "TradingView: Bitcoin & crypto",
-  "state": null,
-  "category": "Investment",
-  "installs": "50,000,000+",
-  "minInstalls": 50000000,
-  "maxInstalls": null,
-  "score": 4.5196347,
-  "ratingsCount": 973434,
-  "developerEmail": "mobile-support@tradingview.com",
-  "icon": "https://play-lh.googleusercontent.com/bRMYA4FYUqYgSnAB3ukCsx_P80UYLmCYmjURoVodvWWg6fPnXTX17K1bSkTHWSafgWFVPr-Oa_0Vv1hIql9b53E",
-  "url": "https://play.google.com/store/apps/details?id=com.tradingview.tradingviewapp&hl=en&gl=in",
-  "updated": "2026-12-11T07:00:14Z",
-  "version": "Varies with device",
-  "contentRating": "Rated for 3+",
-  "privacyPolicy": "https://www.tradingview.com/privacy-policy/",
-  "summary": {
-   "reviewCount": 2000,
-   "avgScore": 2.045,
-   "dist": {
-    "1": 1375,
-    "2": 84,
-    "3": 44,
-    "4": 71,
-    "5": 426
-   },
-   "themes": [
-    {
-     "label": "Worst / terrible",
-     "count": 127
-    },
-    {
-     "label": "Uninstalled",
-     "count": 50
-    },
-    {
-     "label": "Blocked / locked wallet",
-     "count": 24
-    }
-   ],
-   "newest": "2026-12-12T11:56:16Z",
-   "oldest": "2026-11-24T13:36:48Z"
-  },
-  "aiSummary": "Based on the provided review samples, the app holds a store rating of about 4.5 out of 5 stars from over 970,000 total ratings, though the fetched sample leans heavily negative with an average of 2.05 stars driven largely by one-star reviews. Users praise the platform historically as a valuable tool for technical analysis and charting by traders of various levels, including beginners. The main complaints center around a recent update that restricts free users by imposing an arbitrary limit of 30 drawings across accounts and moving basic tools behind expensive subscription paywalls. Additionally, users report frustration with a new buying and selling window that obstructs the chart view during trading actions.",
-  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "stocks"
- },
- {
-  "appId": "com.fusionmedia.investing",
-  "name": "Investing.com: Stock Market",
-  "state": null,
-  "category": "Investment",
-  "installs": "50,000,000+",
-  "minInstalls": 50000000,
-  "maxInstalls": null,
-  "score": 4.5546246,
-  "ratingsCount": 1149819,
-  "developerEmail": "mobile@investing.com",
-  "icon": "https://play-lh.googleusercontent.com/qUbcxur83IASxGrR8goK6AF-BzbmkmqyicqAF-wJ04GFNMlTu5qK6Knld8MO55-whx_0P6ip1fGcRejSjdC2jA",
-  "url": "https://play.google.com/store/apps/details?id=com.fusionmedia.investing&hl=en&gl=in",
-  "updated": "2026-11-15T12:13:43Z",
-  "version": "6.53",
-  "contentRating": "Rated for 3+",
-  "privacyPolicy": "https://www.investing.com/about-us/privacy-policy",
-  "summary": {
-   "reviewCount": 2000,
-   "avgScore": 4.312,
-   "dist": {
-    "1": 174,
-    "2": 50,
-    "3": 125,
-    "4": 279,
-    "5": 1372
-   },
-   "themes": [
-    {
-     "label": "Support unresponsive",
-     "count": 12
-    },
-    {
-     "label": "Worst / terrible",
-     "count": 6
-    },
-    {
-     "label": "Uninstalled",
-     "count": 5
-    }
-   ],
-   "newest": "2026-12-12T12:10:31Z",
-   "oldest": "2026-06-02T08:40:59Z"
-  },
-  "aiSummary": "Based on the sampled data, the store rating of 4.56 and the sample average of 4.31 stars indicate that overall sentiment leans positive, though a notable minority of 174 reviews out of 2,000 are one-star ratings. Users who praise the app highlight its usefulness for day trading and catching stock rallies, noting that it provides a lot of real-time data, detailed information, and customizable watchlists. Conversely, the main complaints focus on billing issues such as continued card charges after membership cancellation and refusals to grant refunds, excessive or difficult-to-close full-screen ads, and an unresponsive support team. Other user grievances include complex user interfaces, subscription access problems, inaccurate or contradictory data in the economic calendar, and excessive notifications. The reviewers span various experience levels, including long-time traders and day traders, who use the platform to check stocks and Bitcoin, monitor market data, and track investments.",
-  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "stocks"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "in.upstox.app",
@@ -203,8 +105,8 @@
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "maxInstalls": null,
-  "score": 4.3367214,
-  "ratingsCount": 500805,
+  "score": 4.336755,
+  "ratingsCount": 500809,
   "developerEmail": "support@upstox.com",
   "icon": "https://play-lh.googleusercontent.com/MrawO4hBn_dsf62-9xtIqD8p-We5DmUfKQwZ_fMmVRRvL2sEDaO05wAmly9V5d2nAxos3ZtX47jijV_DaXRfnQ",
   "url": "https://play.google.com/store/apps/details?id=in.upstox.app&hl=en&gl=in",
@@ -212,6 +114,7 @@
   "version": "Varies with device",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://upstox.com/terms-of-use-and-privacy-policy/",
+  "presetCategory": "mutual-fund",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 3.644,
@@ -241,8 +144,7 @@
   },
   "aiSummary": "Users praise the app for being clean, easy to navigate, and straightforward for trading, investing, and mutual fund management. However, the overall store rating of 4.3 is offset by a notable number of one-star reviews reflecting frustration, bringing the sampled average down to 3.6. Main complaints and failure modes include technical glitches, slow performance or lagging charts, mandatory updates that lock users out of active positions, unrequested brokerage plan changes, and unresponsive customer support. Users primarily employ the platform for stock trading and investing, with some noting specific issues regarding forced app features, unwanted pop-ups, and watchlists resetting automatically.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "mutual-fund"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.dhan.live",
@@ -252,8 +154,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.5366035,
-  "ratingsCount": 67801,
+  "score": 4.548816,
+  "ratingsCount": 68012,
   "developerEmail": "apps@raiseholding.co",
   "icon": "https://play-lh.googleusercontent.com/yKCt-YUk--HvxY_15cYHxSLl1AtgQuAn9f0eZO0jJpmCZxq9m-EN3IASyXsgVsPQGJF1qLXMQQEO8KCY86G2tQ",
   "url": "https://play.google.com/store/apps/details?id=com.dhan.live&hl=en&gl=in",
@@ -261,37 +163,37 @@
   "version": "Varies with device",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://dhan.co/privacy-policy/",
+  "presetCategory": "stocks",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.76,
+   "avgScore": 4.821,
    "dist": {
-    "1": 81,
-    "2": 22,
-    "3": 14,
-    "4": 62,
-    "5": 1821
+    "1": 61,
+    "2": 16,
+    "3": 10,
+    "4": 46,
+    "5": 1867
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 15
+     "count": 10
     },
     {
      "label": "Support unresponsive",
-     "count": 7
+     "count": 5
     },
     {
      "label": "Money stuck",
-     "count": 4
+     "count": 1
     }
    ],
-   "newest": "2026-12-12T12:36:40Z",
-   "oldest": "2026-11-20T01:36:45Z"
+   "newest": "2026-12-12T15:17:36Z",
+   "oldest": "2026-11-27T11:43:35Z"
   },
   "aiSummary": "Users of the Dhan app generally rate it very positively, with a high average of 4.76 stars among the sampled reviews compared to its overall store rating of 4.54, though a small portion of users leave 1-star or 2-star reviews detailing serious operational issues. Reviewers praise recent performance improvements and overall trading experiences, while common complaints focus on slow order execution speeds, delayed or missing money withdrawals and funds disappearing temporarily, unresponsive customer support, and an overloaded or confusing user interface that feels difficult for beginners. Users also request feature adjustments such as clearer ATM, OTM, and ITM indicators in the live option chain, broader portfolio tracking for investments like FDs and EPF, and smoother chart navigation. The app is used by active traders and investors who rely on it for live option chains, charting, and managing stock trades.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "stocks"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "in.indwealth",
@@ -301,8 +203,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.5633764,
-  "ratingsCount": 467783,
+  "score": 4.563387,
+  "ratingsCount": 467790,
   "developerEmail": "support@indmoney.com",
   "icon": "https://play-lh.googleusercontent.com/GbJSdICmN3ec1y7Y6D3s76lS5GhEjdL3472CKgQgjZ2UdQeM0CZoU2ne3SBfgxHLhLazZmbYeQj8AjcPSCKZEXE",
   "url": "https://play.google.com/store/apps/details?id=in.indwealth&hl=en&gl=in",
@@ -310,6 +212,7 @@
   "version": "Varies with device",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.indmoney.com/privacy-policy",
+  "presetCategory": "mutual-fund",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 3.954,
@@ -339,57 +242,7 @@
   },
   "aiSummary": "Users praise the app for offering great features and a clean, user-friendly interface that simplifies investing in mutual funds, Indian stocks, and US stocks, while also helping beginners learn about finance and the stock market. However, main complaints focus on unresponsive or unhelpful customer support, slow and glitchy performance such as delays in adding funds to US accounts and network-related display errors, and specific usability issues like small fonts and a poor desktop interface. Users primarily utilize the platform for trading and managing diversified investment portfolios across domestic and international markets. The overall store rating of 4.56 contrasts with a notable presence of lower ratings driven by technical and support frustrations among the sampled reviews.",
   "aiSummaryProvider": "gemini:gemini-2.5-flash",
-  "aiSummaryReviews": 12,
-  "presetCategory": "mutual-fund"
- },
- {
-  "appId": "com.yahoo.mobile.client.android.finance",
-  "name": "Yahoo Finance: Stocks & News",
-  "state": null,
-  "category": "Investment",
-  "installs": "10,000,000+",
-  "minInstalls": 10000000,
-  "maxInstalls": null,
-  "score": 4.4984374,
-  "ratingsCount": 244311,
-  "developerEmail": "finance.support@yahooinc.com",
-  "icon": "https://play-lh.googleusercontent.com/QnsmipyjsPiwZu-3pUzsi2MVSS5hRY84ofS7IUhAJaezhetph7rWUho6sW9Zso_gGtxN94_YxdxI1O7kHIVI",
-  "url": "https://play.google.com/store/apps/details?id=com.yahoo.mobile.client.android.finance&hl=en&gl=in",
-  "updated": "2026-12-10T16:06:46Z",
-  "version": "26.24.1",
-  "contentRating": "Rated for 3+",
-  "privacyPolicy": "https://policies.yahoo.com/us/en/yahoo/privacy/index.htm",
-  "summary": {
-   "reviewCount": 2000,
-   "avgScore": 4.359,
-   "dist": {
-    "1": 161,
-    "2": 73,
-    "3": 74,
-    "4": 272,
-    "5": 1420
-   },
-   "themes": [
-    {
-     "label": "Slow / glitchy",
-     "count": 40
-    },
-    {
-     "label": "Worst / terrible",
-     "count": 7
-    },
-    {
-     "label": "Blocked / locked wallet",
-     "count": 6
-    }
-   ],
-   "newest": "2026-12-11T14:07:24Z",
-   "oldest": "2026-04-20T16:05:03Z"
-  },
-  "aiSummary": "Users praise the app for its comprehensive portfolio tracking, convenient graphs and sector breakdowns, and advanced charting tools featuring moving averages, RSI, and MACD within a clean interface. The main complaints center on slow or glitchy performance, broken price notifications and alerts, problematic UI updates to the chat boards and portfolio views, and intrusive or malicious ads. Users commonly rely on the app to follow their holdings, track investments, and engage in swing trading. The store rating is high at approximately 4.5 stars with a predominantly positive review distribution, though low ratings highlight persistent software bugs and moderation issues in community spaces.",
-  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "stocks"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.kotak.neo",
@@ -399,8 +252,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.5129375,
-  "ratingsCount": 223116,
+  "score": 4.512911,
+  "ratingsCount": 223118,
   "developerEmail": "support@kotakneo.com",
   "icon": "https://play-lh.googleusercontent.com/GXHU5xUKj-jx5RTsEo2ZrXnOaVH-y78VfT3RszWMZ-h-n7HQXGfkQ4Pc8QCkqCk5r7aTklH3xlbV4pMLFLa7",
   "url": "https://play.google.com/store/apps/details?id=com.kotak.neo&hl=en&gl=in",
@@ -408,6 +261,7 @@
   "version": "Varies with device",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.kotaksecurities.com/disclaimer/privacy-and-security/",
+  "presetCategory": "stocks",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 3.513,
@@ -437,8 +291,7 @@
   },
   "aiSummary": "Users use Kotak Neo as a stock trading app for intraday trading, managing trades, and tracking portfolios. While some users praise its user-friendly environment, seamless data integration, easy order placement, and helpful dashboard features like option chains and indices, others express extreme dissatisfaction. The notable rating pattern shows a polarized mix of high ratings alongside a high volume of one-star reviews. Main complaints and failure modes include frequent forced updates, severe glitches and bugs that freeze screens during active trades, inability to set take profit and stop loss simultaneously, missing stop-loss trailing options, fund-use restrictions, and unresponsive customer support.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "stocks"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.paytmmoney",
@@ -448,8 +301,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.459964,
-  "ratingsCount": 255315,
+  "score": 4.4586363,
+  "ratingsCount": 255324,
   "developerEmail": "android.feedback@paytmmoney.com",
   "icon": "https://play-lh.googleusercontent.com/PU-HJirvLDD4JkGRu17_1i2LmFS2GU1OYq-LqCPe9O7Lcx78vTCTqggyTufhRX4GUenIwutEU5DS6_rgzlDwnzI",
   "url": "https://play.google.com/store/apps/details?id=com.paytmmoney&hl=en&gl=in",
@@ -457,20 +310,21 @@
   "version": "Varies with device",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.paytmmoney.com/policies/privacy",
+  "presetCategory": "stocks",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 3.66,
+   "avgScore": 3.656,
    "dist": {
-    "1": 517,
+    "1": 519,
     "2": 74,
     "3": 94,
     "4": 202,
-    "5": 1113
+    "5": 1111
    },
    "themes": [
     {
      "label": "Support unresponsive",
-     "count": 100
+     "count": 101
     },
     {
      "label": "Worst / terrible",
@@ -481,13 +335,12 @@
      "count": 52
     }
    ],
-   "newest": "2026-12-12T12:31:33Z",
-   "oldest": "2026-07-03T01:40:22Z"
+   "newest": "2026-12-12T14:26:26Z",
+   "oldest": "2026-07-03T03:56:14Z"
   },
   "aiSummary": "Based on the sampled data, users who praise the app generally use it for mutual fund investments, SIPs, ELSS funds, and stock trading, appreciating features like a clean and simple user interface. However, the overall review sample shows a polarized rating pattern with a significant number of one-star ratings alongside five-star reviews. The primary complaints center on unresponsive customer support, technical glitches such as persistent refresh error screens, and slow app performance during trading. Users also reported specific issues like failed NCD submissions, delayed demat account closures, withheld funds after selling stocks, and high brokerage charges for option trading.",
   "aiSummaryProvider": "gemini:gemini-2.5-flash",
-  "aiSummaryReviews": 12,
-  "presetCategory": "stocks"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.smartspends",
@@ -497,8 +350,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.432948,
-  "ratingsCount": 234179,
+  "score": 4.4329996,
+  "ratingsCount": 234181,
   "developerEmail": "help@etmoneycare.com",
   "icon": "https://play-lh.googleusercontent.com/B5K5RzPMeaFT0ePrWITVFxV70OLyErglIDxQCYN-MTOEjA_ZBM95IwRxlWNIK7cMXCwpUxZOkzpCX4bFDyuT",
   "url": "https://play.google.com/store/apps/details?id=com.smartspends&hl=en&gl=in",
@@ -506,6 +359,7 @@
   "version": "5.10.0.1",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.etmoney.com/privacy-policy",
+  "presetCategory": "mutual-fund",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 3.178,
@@ -535,8 +389,7 @@
   },
   "aiSummary": "Users use the app for mutual fund investing, portfolio management, and accessing market insights and research. Many praise its smooth, user-friendly interface, efficiency, and overall ease of use. However, the overall sentiment is sharply divided, reflected in a mix of high ratings and a high volume of one-star reviews. The primary complaints center on a recent push toward paid subscriptions and expensive paywalls that lock basic features, such as capital gains statements, alongside issues with payment failures, unresponsive support, and login or SIM-related errors.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "mutual-fund"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.zerodha.kite3",
@@ -546,8 +399,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.427274,
-  "ratingsCount": 396489,
+  "score": 4.427231,
+  "ratingsCount": 396492,
   "developerEmail": "kite@zerodha.com",
   "icon": "https://play-lh.googleusercontent.com/NOgiEaLywYeSsxQL4qZIwQhXxBN-3Gdx-6RUAzBxU6kCW6fzg4t7mY6pKgu3T5-dwaLmClxxG1TQl7wntzpr",
   "url": "https://play.google.com/store/apps/details?id=com.zerodha.kite3&hl=en&gl=in",
@@ -555,15 +408,16 @@
   "version": "Varies with device",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://zerodha.com/privacy-policy",
+  "presetCategory": "stocks",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 3.754,
+   "avgScore": 3.752,
    "dist": {
-    "1": 449,
+    "1": 450,
     "2": 95,
     "3": 111,
     "4": 189,
-    "5": 1156
+    "5": 1155
    },
    "themes": [
     {
@@ -579,13 +433,12 @@
      "count": 40
     }
    ],
-   "newest": "2026-12-12T12:32:47Z",
-   "oldest": "2026-08-05T22:19:56Z"
+   "newest": "2026-12-12T15:16:18Z",
+   "oldest": "2026-08-06T03:30:15Z"
   },
   "aiSummary": "Users who rate the app highly appreciate its long-term reliability and the helpfulness of the support team during specific interactions. Conversely, negative reviews highlight significant frustration with technical glitches, particularly regarding chart loading failures and inaccurate stop-loss triggers during live trading. Many long-term users express disappointment that the platform has degraded over time, citing a poor user interface and unresponsive customer support for account modifications. The feedback suggests the app is primarily used for active trading and investment management, though users frequently struggle with the efficiency of the platform during high-pressure market hours. Notably, the rating distribution is polarized, with a large number of five-star reviews contrasted by a significant volume of one-star complaints.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "stocks"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.indiainfoline",
@@ -595,7 +448,7 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.39734,
+  "score": 4.39736,
   "ratingsCount": 322476,
   "developerEmail": "cs@indiainfoline.com",
   "icon": "https://play-lh.googleusercontent.com/9NMcJmKIQ44wE09aYYtoGKDyksM3YW7faWUVdRYZm5FtGhclyd_iCVJvNWpjlIqjYrZxXN6eXPThskzmlUJK0w",
@@ -604,6 +457,7 @@
   "version": "Varies with device",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.iiflcapital.com/disclaimer/privacypolicy",
+  "presetCategory": "stocks",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 3.461,
@@ -633,8 +487,7 @@
   },
   "aiSummary": "Users use the IIFL app for stock market trading, mutual funds, investments, and managing demat accounts. Positive reviewers praise the app for being easy to operate, helpful for investments, and praise specific staff members for assistance with KYC and account updates, while some mention that stock recommendations and email support are good. Conversely, critical reviews highlight severe issues including poor and unresponsive customer support, expensive brokerage and hidden charges, unauthorized trades causing financial losses, and a slow, glitchy interface with poor chart views and small fonts. Notably, the review distribution is polarized, featuring a high number of both 5-star and 1-star ratings among the sampled feedback.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "stocks"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.fivepaisa.trade",
@@ -645,7 +498,7 @@
   "minInstalls": 10000000,
   "maxInstalls": null,
   "score": 4.3384833,
-  "ratingsCount": 663614,
+  "ratingsCount": 663612,
   "developerEmail": "support@5paisa.com",
   "icon": "https://play-lh.googleusercontent.com/nnj6Xtc4Hz-Nes5cuNXCEwYDcBGro_BgnWKfGLLlVTxVsRweIZloDp2GPQMLwytazSusO6vz0WtU4tU4yqsnLw",
   "url": "https://play.google.com/store/apps/details?id=com.fivepaisa.trade&hl=en&gl=in",
@@ -653,6 +506,7 @@
   "version": "Varies with device",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.5paisa.com/privacy-policy",
+  "presetCategory": "mutual-fund",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.873,
@@ -682,57 +536,7 @@
   },
   "aiSummary": "Users praise the app for its convenience, clean and modern interface, and fast, stable performance when managing investment activities and market data in one place. The main complaints and failure modes include order placement delays and errors—such as restrictions on certain contracts—slow processing times, unhelpful or unresponsive customer support, delayed KYC verification, and frustrating account freezing or deletion issues. Users also noted dissatisfaction with recent UI updates and forced nags to use newer versions. The store rating is notable with an exceptionally high average of 4.87 stars across the sampled reviews, heavily skewed toward five stars despite persistent operational issues in the lower-rated feedback.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "mutual-fund"
- },
- {
-  "appId": "com.bloomberg.android.plus",
-  "name": "Bloomberg: Finance Market News",
-  "state": null,
-  "category": "Fintech",
-  "installs": "10,000,000+",
-  "minInstalls": 10000000,
-  "maxInstalls": null,
-  "score": 4.2105265,
-  "ratingsCount": 79823,
-  "developerEmail": "contactus@bloombergsupport.com",
-  "icon": "https://play-lh.googleusercontent.com/L3a-Th_oSHUy8Ykh29R4qNa3w-RhX1HoiSagOZACgmp0u6ArCn8mAgALI1wbNQzNjGJH4FhbGQbeB1CaYhA6",
-  "url": "https://play.google.com/store/apps/details?id=com.bloomberg.android.plus&hl=en&gl=in",
-  "updated": "2026-12-11T15:17:20Z",
-  "version": "Varies with device",
-  "contentRating": "Rated for 3+",
-  "privacyPolicy": "https://www.bloomberg.com/notices/privacy/",
-  "summary": {
-   "reviewCount": 2000,
-   "avgScore": 3.358,
-   "dist": {
-    "1": 587,
-    "2": 160,
-    "3": 123,
-    "4": 209,
-    "5": 921
-   },
-   "themes": [
-    {
-     "label": "Slow / glitchy",
-     "count": 112
-    },
-    {
-     "label": "Worst / terrible",
-     "count": 35
-    },
-    {
-     "label": "Uninstalled",
-     "count": 24
-    }
-   ],
-   "newest": "2026-12-11T13:26:58Z",
-   "oldest": "2021-02-25T00:30:12Z"
-  },
-  "aiSummary": "Based on the sampled data, users praise the high quality, insight, and daily value of Bloomberg's financial news and reporting. However, the app itself faces heavy criticism for being slow, glitchy, and lagging, with specific complaints about useless notifications, broken casting functionality, poor search capabilities, and intrusive tracking. Customers who pay over three hundred dollars annually express extreme frustration at encountering an inadequate user interface, forced ads, and unresponsive customer service. The overall sentiment is split, reflecting a notable rating pattern of polar extremes with high numbers of five-star praise for the journalism contrasting sharply against a large volume of one-star complaints about the app's performance and subscription costs.",
-  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "stocks"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.phonepe.stockbroking",
@@ -742,8 +546,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 3.9897277,
-  "ratingsCount": 38793,
+  "score": 3.990254,
+  "ratingsCount": 38798,
   "developerEmail": "customerhelpdesk@phonepeinvest.com",
   "icon": "https://play-lh.googleusercontent.com/vpBMIAovj6PLbSG1QbX3wb6s5ZX9ErNd6tERsUxTSmSO7YaogvqG0o1bc821SoPg1PsCmRdS4A1KLwbXfO8NRQ",
   "url": "https://play.google.com/store/apps/details?id=com.phonepe.stockbroking&hl=en&gl=in",
@@ -751,6 +555,7 @@
   "version": "Varies with device",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.phonepe.com/privacy-policy/",
+  "presetCategory": "stocks",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 3.836,
@@ -780,8 +585,7 @@
   },
   "aiSummary": "Users who praise the application highlight its clean user interface, helpful daily market insights, periodic basket rebalancing, and straightforward features that appeal to beginners and option traders. Conversely, the main complaints focus on poor trading experiences, unresponsive customer support, slow or glitchy performance during market momentum, order execution failures, and issues with fund withdrawals or high charges. Some reviewers also expressed frustration over location tracking requirements and delayed fund transfers from the demat account back to the bank. The user base appears to consist of retail investors, beginners, and day or option traders using the platform for charting and investments. Notably, the store rating is roughly 3.8 out of 5 stars, driven by a mix of high ratings from satisfied beginners and a significant number of one-star reviews",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "stocks"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.divum.MoneyControl",
@@ -791,7 +595,7 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 3.579365,
+  "score": 3.5793455,
   "ratingsCount": 440195,
   "developerEmail": "feedback@moneycontrol.com",
   "icon": "https://play-lh.googleusercontent.com/rNqPOjg0CWa4XuHiINnjQtmB8cR-drgU0HiMfaxWRUMzsCIUMEO9maeUeY7DDgwugnUzFN778giBiKLd1PNb",
@@ -800,6 +604,7 @@
   "version": "14.6.3.RC0",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "http://www.moneycontrol.com/cdata/prystat.php",
+  "presetCategory": "stocks",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 3.348,
@@ -829,8 +634,7 @@
   },
   "aiSummary": "Users praise the app as a comprehensive platform for tracking the stock market, offering detailed charts, exhaustive data, and an informative news section useful for both beginners and experienced investors, with some long-term subscribers also highlighting its value for equity research. However, the app receives mixed feedback reflected in a relatively low average sample rating of 3.35 stars, with frequent complaints about sluggish performance, slow loading times, app crashes, unhelpful updates that removed basic features like mutual fund charts or easy portfolio sorting, and excessive ads for non-pro users. Users primarily use the platform for monitoring live stock data, managing portfolios, and accessing analyst tips, though subscription services like SuperPro receive criticism from some users for poor financial returns and unresponsive support. Additionally, retail investors express frustration over account blocks or bans on forums for sharing critical views, while others report technical issues such as delayed price updates and slow-loading pages.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "stocks"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.tmj.digigold_v7",
@@ -840,8 +644,8 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 4.90059,
-  "ratingsCount": 296288,
+  "score": 4.900656,
+  "ratingsCount": 296323,
   "developerEmail": "digigoldsupport@thangamayil.com",
   "icon": "https://play-lh.googleusercontent.com/LBjl53LD7JpWKpZwm16q_t6O9LMBaMlzp1GfSSHd3SrfzxG67ea6SX9Bh0h6QUVzt0Wmt76Dp4ib5cpe4oLZZA",
   "url": "https://play.google.com/store/apps/details?id=com.tmj.digigold_v7&hl=en&gl=in",
@@ -849,15 +653,16 @@
   "version": "40.5.2",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.thangamayil.com/terms-conditions/#privacy-policy",
+  "presetCategory": "digital-gold",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.887,
+   "avgScore": 4.888,
    "dist": {
     "1": 30,
     "2": 4,
-    "3": 16,
+    "3": 15,
     "4": 62,
-    "5": 1888
+    "5": 1889
    },
    "themes": [
     {
@@ -873,62 +678,12 @@
      "count": 1
     }
    ],
-   "newest": "2026-12-12T12:26:31Z",
-   "oldest": "2026-11-16T06:22:15Z"
+   "newest": "2026-12-12T15:09:14Z",
+   "oldest": "2026-11-16T07:12:48Z"
   },
   "aiSummary": "Users praise the app as a simple, user-friendly, and convenient platform that allows individuals, including middle-class families, to easily save gold and silver in small amounts according to their budget. Some reviewers also appreciate the helpful guidance received from specific staff members. The main complaints and failure modes involve poor or unresponsive customer support, technical issues such as the app working slowly or failing to open for weeks, mandatory force updates, and dissatisfaction regarding store redemption rules, high GST or wastage charges, and discrepancies between scheme terms and actual store practices. Users rely on the application for digital gold and silver savings schemes to accumulate precious metals over time. The rating pattern is notable for being overwhelmingly positive, reflected by a high store rating of 4.9 out of 5 stars based on hundreds of thousands of ratings, with the sampled reviews heavily skewed toward five-star ratings alongside a small minority of critical feedback.",
   "aiSummaryProvider": "gemini:gemini-2.5-flash",
-  "aiSummaryReviews": 12,
-  "presetCategory": "digital-gold"
- },
- {
-  "appId": "com.cnbc.client",
-  "name": "CNBC: Business & Stock News",
-  "state": null,
-  "category": "Investment",
-  "installs": "5,000,000+",
-  "minInstalls": 5000000,
-  "maxInstalls": null,
-  "score": 4.6290064,
-  "ratingsCount": 115398,
-  "developerEmail": "customercare@cnbc.com",
-  "icon": "https://play-lh.googleusercontent.com/rX9Jqii8LtFrM56bHzt_gIzb40iQRGnQ31PDnDfU2rruEQB0tl487mPizqgyKJoL8BrTE5SstF6gmH6tpKRG",
-  "url": "https://play.google.com/store/apps/details?id=com.cnbc.client&hl=en&gl=in",
-  "updated": "2026-10-30T18:34:44Z",
-  "version": "Varies with device",
-  "contentRating": "Rated for 12+",
-  "privacyPolicy": "https://www.versantprivacy.com/privacy?intake=CNBC",
-  "summary": {
-   "reviewCount": 2000,
-   "avgScore": 3.699,
-   "dist": {
-    "1": 383,
-    "2": 168,
-    "3": 179,
-    "4": 208,
-    "5": 1062
-   },
-   "themes": [
-    {
-     "label": "Slow / glitchy",
-     "count": 74
-    },
-    {
-     "label": "Worst / terrible",
-     "count": 20
-    },
-    {
-     "label": "Uninstalled",
-     "count": 20
-    }
-   ],
-   "newest": "2026-12-11T15:28:16Z",
-   "oldest": "2024-04-18T04:29:55Z"
-  },
-  "aiSummary": "The sampled Google Play reviews reflect a mixed reception, with a high overall store rating of about 4.6 contrasted with a lower average of roughly 3.7 and over 350 one-star ratings in the fetched sample. Users who leave positive feedback praise the app for offering great business and economic news, helpful fundamentals and stock information, and convenient on-the-go viewing and trading confidence. Conversely, the main complaints focus on the app being slow, buggy, and prone to hanging or taking a long time to load, alongside issues with streaming, charts failing to appear, and subscription limitations like forced commercials on paid plans and lack of TV support. The app is primarily used by investors, students, and long-time viewers who rely on it for market data, stock analysis, and watching live or on-demand financial coverage.",
-  "aiSummaryProvider": "gemini:gemini-2.5-flash",
-  "aiSummaryReviews": 12,
-  "presetCategory": "stocks"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.finternet.plutus",
@@ -938,8 +693,8 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 4.627438,
-  "ratingsCount": 59164,
+  "score": 4.627819,
+  "ratingsCount": 59189,
   "developerEmail": "support@gullak.money",
   "icon": "https://play-lh.googleusercontent.com/F8-F1-NhR02GbwHWminJEPgNlpVG1jO7V3k8G-tvfPwaXjBWIhJY2r-PFB108nDKKfVpZHNn1DLjaNCBZvA7",
   "url": "https://play.google.com/store/apps/details?id=com.finternet.plutus&hl=en&gl=in",
@@ -947,15 +702,16 @@
   "version": "2.8.8",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://gullak.money/privacy",
+  "presetCategory": "digital-gold",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.354,
+   "avgScore": 4.353,
    "dist": {
     "1": 183,
     "2": 50,
     "3": 86,
-    "4": 239,
-    "5": 1442
+    "4": 240,
+    "5": 1441
    },
    "themes": [
     {
@@ -971,13 +727,12 @@
      "count": 5
     }
    ],
-   "newest": "2026-12-12T09:49:09Z",
-   "oldest": "2026-05-13T14:00:20Z"
+   "newest": "2026-12-12T14:52:23Z",
+   "oldest": "2026-05-13T16:02:15Z"
   },
   "aiSummary": "Users praise the application for its great and user-friendly interface, making it a good and easy-to-use platform for digital gold investment and saving money. However, the main complaints and failure modes center on withdrawal delays, issues with selling versus buying price differences, hidden charges, account restrictions regarding bank details, and an unresponsive or difficult-to-reach customer support system with no direct contact method. Users also report problems with promotional offers and delayed physical gold coin deliveries. The sample reviews show a polarized rating pattern, dominated by high five-star ratings alongside significant one-star complaints regarding fraud and withdrawal blocks.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "digital-gold"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.sbi.mf",
@@ -987,8 +742,8 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 4.614489,
-  "ratingsCount": 220627,
+  "score": 4.6142063,
+  "ratingsCount": 220645,
   "developerEmail": "apps@sbimf.com",
   "icon": "https://play-lh.googleusercontent.com/xYVQEqK66EFPdc6pJZKw6_Iuqvd2jY1PCwo94hBUPq5PjBaKhDOpo_EFiuZrO-lArpIv2pW2XqQNWMTXOY7f",
   "url": "https://play.google.com/store/apps/details?id=com.sbi.mf&hl=en&gl=in",
@@ -996,14 +751,15 @@
   "version": "12.87.22",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.sbimf.com/en-us/privacy-policy",
+  "presetCategory": "mutual-fund",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.039,
+   "avgScore": 4.037,
    "dist": {
-    "1": 308,
+    "1": 309,
     "2": 75,
     "3": 108,
-    "4": 249,
+    "4": 248,
     "5": 1260
    },
    "themes": [
@@ -1020,13 +776,12 @@
      "count": 8
     }
    ],
-   "newest": "2026-12-12T10:24:11Z",
-   "oldest": "2026-03-03T16:00:13Z"
+   "newest": "2026-12-12T13:48:21Z",
+   "oldest": "2026-03-04T03:55:13Z"
   },
   "aiSummary": "Users praise the app for making investments in SBI mutual funds simple and convenient, highlighting helpful features like quick SIP setup, portfolio management, and goal-based investing. The primary complaints focus on severe technical issues, particularly frequent app crashes upon opening, loading errors, and difficulties with UPI payments or transactions. Some users also note cumbersome multi-step security and restrictions requiring the payment app and investment account to be on the same phone. Despite having a generally positive store rating around 4.6 based on over 200,000 ratings, the sampled reviews show a polarized pattern with numerous frustrated 1-star and 2-star ratings citing recent update bugs. Investors use the application specifically to manage and track their SBI mutual fund portfolios.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "mutual-fund"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.tiim.goforexx24",
@@ -1036,8 +791,8 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 4.5542064,
-  "ratingsCount": 86124,
+  "score": 4.5549784,
+  "ratingsCount": 86129,
   "developerEmail": "dev@goforex.app",
   "icon": "https://play-lh.googleusercontent.com/9mODeLrUVVGx8CTdH6CC0kfboAMvtGux5e7nKN1pPwpmBTXrMWPzDWK9GvLUfCkOtVd_So9EfkjFm8Stl5-oWg",
   "url": "https://play.google.com/store/apps/details?id=com.tiim.goforexx24&hl=en&gl=in",
@@ -1045,6 +800,7 @@
   "version": "8.16",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://goforex.app/privacy",
+  "presetCategory": "stocks",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.623,
@@ -1066,8 +822,7 @@
   },
   "aiSummary": "The app maintains a high average rating of 4.62 stars, with the vast majority of users providing 5-star reviews. Beginners praise the platform for its intuitive user interface, helpful educational lessons, and useful trading simulator. However, negative feedback highlights issues with poor translations, technical bugs such as connection losses, and inaccurate market indicators that some experienced traders find misleading. Users primarily utilize the app as a learning tool and paper trading simulator, though some express frustration over limited analysis features and recent changes to loss-capping mechanics.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "stocks"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "app.bachatt.customer",
@@ -1077,8 +832,8 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 4.534934,
-  "ratingsCount": 224241,
+  "score": 4.5345454,
+  "ratingsCount": 224394,
   "developerEmail": "support@bachatt.app",
   "icon": "https://play-lh.googleusercontent.com/DAhYQb-OZwabhjDERrbjZmyBvhevOTBrU7RH_SJwEvqlK5LYKj-l99wxs02VcW2mcOII7t8vqBCg4bI42z43Kg",
   "url": "https://play.google.com/store/apps/details?id=app.bachatt.customer&hl=en&gl=in",
@@ -1086,6 +841,7 @@
   "version": "6.2.7",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://bachatt.app/policies/privacy-policy",
+  "presetCategory": "mutual-fund",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.362,
@@ -1093,30 +849,29 @@
     "1": 198,
     "2": 35,
     "3": 92,
-    "4": 195,
-    "5": 1480
+    "4": 196,
+    "5": 1479
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 10
+     "count": 11
     },
     {
      "label": "Support unresponsive",
-     "count": 5
+     "count": 7
     },
     {
      "label": "Blocked / locked wallet",
      "count": 4
     }
    ],
-   "newest": "2026-12-12T12:28:22Z",
-   "oldest": "2026-11-04T10:33:25Z"
+   "newest": "2026-12-12T15:18:23Z",
+   "oldest": "2026-11-04T15:51:55Z"
   },
   "aiSummary": "Users praise the app for making daily and small-amount savings easy, safe, and helpful for future planning, with beginners particularly appreciating the simple systematic investment module. However, the overall sentiment includes notable negative reviews and complaints about unresponsive customer support, blocked or locked wallets, missing balances, delayed buying and withdrawal processes, and unannounced withdrawal fees. Users primarily employ the platform for small savings, lump-sum investments, and emergency fund withdrawals. Despite an overall store rating of about 4.5 out of 5 stars based on over 200,000 ratings, the sampled reviews reflect a split experience with distinct frustration regarding trapped funds and poor service.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "mutual-fund"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.axismf.investorapp",
@@ -1126,8 +881,8 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 4.5224805,
-  "ratingsCount": 80653,
+  "score": 4.522609,
+  "ratingsCount": 80666,
   "developerEmail": "customerservice@axismf.com",
   "icon": "https://play-lh.googleusercontent.com/mWs_TvEPiXMBbihMSnnbLdYAuJX8BevttC9GAIIwe-dO5IRx-rDKQ9oddH_CRPb-B7W3SpeVJPvgKna1H9cb",
   "url": "https://play.google.com/store/apps/details?id=com.axismf.investorapp&hl=en&gl=in",
@@ -1135,6 +890,7 @@
   "version": "10.4.8",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.axismf.com/term-of-use/privacy-policy",
+  "presetCategory": "mutual-fund",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.122,
@@ -1159,13 +915,12 @@
      "count": 8
     }
    ],
-   "newest": "2026-12-12T10:38:28Z",
-   "oldest": "2025-01-07T15:13:39Z"
+   "newest": "2026-12-12T15:20:06Z",
+   "oldest": "2025-01-08T10:15:05Z"
   },
   "aiSummary": "Users praise the app for offering competitive returns across various fund categories, steady fund growth, and easy redemption processes during emergencies. The overall store rating is relatively high at 4.5 out of 5 stars, though the sampled reviews average a lower 4.12 stars and include a notable number of one-star ratings. The primary complaints focus on a slow and glitchy app experience with frequent loading spinners and error messages, update loops, unresponsive customer support, and broken redemption mechanisms like delayed payouts or rejected withdrawals. Customers use the platform to invest in mutual funds, manage portfolios, and handle redemptions, with some noting limitations such as the app being restricted to a single asset management company and issues when switching funds across multiple folios.",
   "aiSummaryProvider": "gemini:gemini-2.5-flash",
-  "aiSummaryReviews": 12,
-  "presetCategory": "mutual-fund"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "in.crowdware.one",
@@ -1175,8 +930,8 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 4.5447245,
-  "ratingsCount": 36377,
+  "score": 4.5448503,
+  "ratingsCount": 36378,
   "developerEmail": "dev@front.page",
   "icon": "https://play-lh.googleusercontent.com/sSh1OA7_pw9V3xpl-7J5zRgE4vS82mzsTrA6p1TwWB-LnebUnYNsNNuwX0Wm9zAPLAEIbgFhMK4XlnufGvJDEQ",
   "url": "https://play.google.com/store/apps/details?id=in.crowdware.one&hl=en&gl=in",
@@ -1184,6 +939,7 @@
   "version": "18.1.2",
   "contentRating": "Rated for 12+",
   "privacyPolicy": "https://front.page/s/privacy",
+  "presetCategory": "stocks",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.418,
@@ -1213,8 +969,7 @@
   },
   "aiSummary": "Users generally praise the app as a helpful tool for learning and practicing trading strategies without risking real capital, with some long-term users noting accurate pricing and a user-friendly interface. However, the app faces significant criticism regarding performance, with many users reporting that it is slow, prone to freezing, and unreliable during critical market moments. A major point of contention involves the restrictive limits on the number of trades allowed, the high frequency of advertisements, and the push toward paid subscriptions. While the app maintains a high overall rating, the negative feedback highlights frustration with these usage caps, technical glitches, and difficulty in reaching customer support.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "stocks"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.twelve.club",
@@ -1224,8 +979,8 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 4.5062137,
-  "ratingsCount": 51149,
+  "score": 4.506501,
+  "ratingsCount": 51152,
   "developerEmail": "playstore@bharatpe.com",
   "icon": "https://play-lh.googleusercontent.com/RA57WoTKLTsbolcpyH_kHT9fOjlowG7s2XCGQ8NhslLirRDdLFnr9mg6cQu6wCqq7hPYsxQolu7BS_Z7SBMOZA",
   "url": "https://play.google.com/store/apps/details?id=com.twelve.club&hl=en&gl=in",
@@ -1233,6 +988,7 @@
   "version": "3.2.2",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://bharatpe.com/investbharatpe-privacy-policy",
+  "presetCategory": "digital-gold",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 2.716,
@@ -1262,8 +1018,7 @@
   },
   "aiSummary": "Users who praise the app highlight its clean, user-friendly interface and the simplicity of its investment features, such as goal-based mutual funds. However, the app faces significant criticism regarding financial transactions, with many users reporting issues where funds are debited but not credited, or withdrawals are delayed beyond the promised timeframe. A recurring complaint involves the reversal of promised cashback offers and difficulties in managing or closing investments like fixed deposits and autopayments. While the store rating remains high, the sampled reviews show a polarized sentiment with a high volume of one-star ratings centered on unresponsive customer support and perceived reliability issues.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "digital-gold"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "in.stockedge.app",
@@ -1273,8 +1028,8 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 4.536186,
-  "ratingsCount": 167058,
+  "score": 4.5361195,
+  "ratingsCount": 167062,
   "developerEmail": "kptechapp@gmail.com",
   "icon": "https://play-lh.googleusercontent.com/tUab9b2JBr5L0iatDBWQszoU_i2swfQNSVdLdNoTz4GZeMGJTJNBYomrwfMjXhLMqhkN8wW1twlJv2JAom1CBg",
   "url": "https://play.google.com/store/apps/details?id=in.stockedge.app&hl=en&gl=in",
@@ -1282,6 +1037,7 @@
   "version": "15.1.6",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://stockedge.com/privacypolicy",
+  "presetCategory": "stocks",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.363,
@@ -1311,8 +1067,7 @@
   },
   "aiSummary": "Users generally praise the app as a powerful, data-driven tool for stock market analysis, highlighting its useful features like ready-made scans, sector analysis, and educational content. However, the app faces significant criticism regarding its monetization strategy, with users expressing frustration that formerly free features are now behind a paywall and that premium subscriptions do not provide the real-time data they expected. Other common complaints include technical glitches, such as slow performance and navigation issues, as well as serious allegations regarding account blocking and misleading promotional content. While many long-term users find the platform essential for tracking investments and research, the high volume of five-star ratings is contrasted by a notable segment of one-star reviews focused on perceived greed and poor customer support.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "stocks"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.aaritya.sahi_trade_app",
@@ -1322,8 +1077,8 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 4.562112,
-  "ratingsCount": 41909,
+  "score": 4.561993,
+  "ratingsCount": 41917,
   "developerEmail": "customersupport@sahi.com",
   "icon": "https://play-lh.googleusercontent.com/ux6tHf8tzgk_F3wdphNLuUJeJygoDuIvkqrv-CBV4BUp5UDHjMUzF-NOkE-g19FlWK_QWu7balsGUUwA81LdILE",
   "url": "https://play.google.com/store/apps/details?id=com.aaritya.sahi_trade_app&hl=en&gl=in",
@@ -1331,15 +1086,16 @@
   "version": "Varies with device",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://sahi.com/privacy",
+  "presetCategory": "stocks",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.27,
+   "avgScore": 4.272,
    "dist": {
     "1": 238,
-    "2": 52,
-    "3": 90,
+    "2": 51,
+    "3": 89,
     "4": 172,
-    "5": 1448
+    "5": 1450
    },
    "themes": [
     {
@@ -1355,13 +1111,12 @@
      "count": 17
     }
    ],
-   "newest": "2026-12-12T12:09:56Z",
-   "oldest": "2026-10-05T06:39:53Z"
+   "newest": "2026-12-12T14:18:58Z",
+   "oldest": "2026-10-05T08:47:23Z"
   },
   "aiSummary": "Users praise the app for its fast order execution, smooth performance, and a single-screen interface that facilitates efficient options scalping. However, significant complaints focus on unresponsive customer support, unexpected charges related to auto-pay features, and technical glitches such as unreliable stop-loss functionality. Traders frequently report frustration with recent updates that removed specific editing features and note issues with margin requirements and order window delays. While the app maintains a high overall rating, the distribution shows a notable polarization between satisfied scalpers and users who feel the platform is unreliable or deceptive.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "stocks"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.KCamsApp",
@@ -1371,8 +1126,8 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 4.4773707,
-  "ratingsCount": 109040,
+  "score": 4.4771266,
+  "ratingsCount": 109043,
   "developerEmail": "mycams@camsonline.com",
   "icon": "https://play-lh.googleusercontent.com/lLiPIA88kdZ_w85c6xryzmZcSNYerawJRKN_v6UxLYCvC7lBHZl4Dir_KM9V2NeYdVwm2uagE8YgsCprL8Xv6w",
   "url": "https://play.google.com/store/apps/details?id=com.KCamsApp&hl=en&gl=in",
@@ -1380,6 +1135,7 @@
   "version": "5.2.3",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://mycams.camsonline.com/camsapp/terms.html",
+  "presetCategory": "mutual-fund",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.362,
@@ -1409,8 +1165,7 @@
   },
   "aiSummary": "Users generally appreciate the app for its simplicity, reliability, and the convenience of managing mutual fund investments through a single platform. However, a significant portion of negative feedback highlights that recent updates have made the application heavy, slow, and prone to persistent login glitches. Users frequently report frustration with unresponsive customer support and a lack of advanced reporting features, such as detailed XIRR or capital gain statements. While the overall rating remains high at 4.36 stars, the recurring complaints suggest that long-term users find the newer versions less intuitive and less functional than previous iterations.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "mutual-fund"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.msf.sbicap.securities",
@@ -1420,8 +1175,8 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 4.2673492,
-  "ratingsCount": 58460,
+  "score": 4.2669096,
+  "ratingsCount": 58461,
   "developerEmail": "helpdesk@sbicapsec.com",
   "icon": "https://play-lh.googleusercontent.com/l_O-F8l8h7RGpLxNJZyzVOQgAUS0b_ESnSxIq_mPuyd8iNxEsslaOwZFV-3_jLMv_LAcZ-tlvKC5XVzikIxqNFU",
   "url": "https://play.google.com/store/apps/details?id=com.msf.sbicap.securities&hl=en&gl=in",
@@ -1429,6 +1184,7 @@
   "version": "Varies with device",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.sbisecurities.in/fileserver/regulation/privacypolicy.html",
+  "presetCategory": "stocks",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.05,
@@ -1458,8 +1214,7 @@
   },
   "aiSummary": "Users generally appreciate the app for its utility in swing trading and investing, with some positive feedback regarding recent updates and the benefit of zero brokerage on intraday trades. However, the experience is frequently marred by significant performance issues, including slow load times, interface lag, and app crashes that hinder time-sensitive trading. Many users express frustration with unresponsive customer support and a lack of accountability when technical problems arise. While the app maintains a respectable overall rating, the high volume of one-star reviews highlights a clear divide between those who find it functional and those who consider it unusable for fast-paced market conditions.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "stocks"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.zerodha.coin",
@@ -1469,8 +1224,8 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 3.9598093,
-  "ratingsCount": 29894,
+  "score": 3.9608843,
+  "ratingsCount": 29897,
   "developerEmail": "support@zerodha.com",
   "icon": "https://play-lh.googleusercontent.com/NFBRH0gRqogV58bXtJor5LwCmht3YDSLW_FZ0D3shGa8wWRan9GPEvetE7erue8NAWEKyd5lRW35u93sPiH95w",
   "url": "https://play.google.com/store/apps/details?id=com.zerodha.coin&hl=en&gl=in",
@@ -1478,6 +1233,7 @@
   "version": "2.8.2",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://zerodha.com/privacy-policy",
+  "presetCategory": "mutual-fund",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 2.941,
@@ -1507,8 +1263,7 @@
   },
   "aiSummary": "Users who enjoy the app praise its intuitive design, transparency, and educational resources, often finding it a reliable tool for beginners. However, the app faces significant criticism for being slow, glitchy, and prone to downtime during market volatility, with many users reporting unresponsive customer support. A recurring theme in negative feedback is that the app lacks modern features and detailed fund information compared to newer competitors, leading some users to feel the interface is outdated. The rating distribution is notably polarized, with a high volume of both five-star and one-star reviews, reflecting a divide between those who value the platform's stability and those frustrated by its technical limitations.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "mutual-fund"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.moi",
@@ -1518,8 +1273,8 @@
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "maxInstalls": null,
-  "score": 4.637995,
-  "ratingsCount": 35256,
+  "score": 4.63907,
+  "ratingsCount": 35280,
   "developerEmail": "support@auragold.in",
   "icon": "https://play-lh.googleusercontent.com/QQN4yxDIl8l3bYZPYg5QbSrBDWe-BYWKWY9PEpP-jxCYFYJzSF3HgrJuCj4aYXaW0D-_Tk0Ac7xs89_kgHQJlQ",
   "url": "https://play.google.com/store/apps/details?id=com.moi&hl=en&gl=in",
@@ -1527,15 +1282,16 @@
   "version": "5.1.2",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://moigold.app/privacy-policy/",
+  "presetCategory": "digital-gold",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.828,
+   "avgScore": 4.83,
    "dist": {
     "1": 38,
     "2": 12,
-    "3": 28,
-    "4": 100,
-    "5": 1822
+    "3": 27,
+    "4": 98,
+    "5": 1825
    },
    "themes": [
     {
@@ -1551,13 +1307,12 @@
      "count": 1
     }
    ],
-   "newest": "2026-12-12T12:29:28Z",
-   "oldest": "2026-10-10T07:05:17Z"
+   "newest": "2026-12-12T15:20:05Z",
+   "oldest": "2026-10-11T05:35:04Z"
   },
   "aiSummary": "Users frequently praise the app for its user-friendly interface, clean design, and the ability to start investing in digital gold with small amounts, making it accessible for beginners. Conversely, the primary complaints involve unresponsive customer support, significant delays in receiving funds after selling gold, and frustration regarding price discrepancies compared to market rates. Some users express dissatisfaction with the 3% GST on purchases and suggest that gold ETFs offer better liquidity and value. While the app maintains a high average rating of 4.83 stars from the sampled reviews, the negative feedback highlights recurring issues with transaction processing and account accessibility.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "digital-gold"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "money.powerup.uni.invest.app",
@@ -1576,6 +1331,7 @@
   "version": "1.94.3",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.powerup.money/documents?docsType=POWER_UP",
+  "presetCategory": "mutual-fund",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.657,
@@ -1605,8 +1361,7 @@
   },
   "aiSummary": "Users praise the app for its clean interface and its ability to provide a consolidated view for tracking mutual funds and fixed deposits across family members. However, a significant portion of negative feedback comes from paid Elite members who report technical issues such as slow performance, outdated portfolio pricing, and difficulties with account settings. Some users express frustration with unresponsive customer support and feel that the app prioritizes upselling premium features over fixing basic functionality. While the app maintains a high average rating, a notable segment of reviewers questions the authenticity of the high star count, alleging that the positive feedback may be inflated.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "mutual-fund"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.scripbox.takecharge",
@@ -1616,8 +1371,8 @@
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "maxInstalls": null,
-  "score": 4.5834136,
-  "ratingsCount": 11073,
+  "score": 4.583815,
+  "ratingsCount": 11074,
   "developerEmail": "app@scripbox.com",
   "icon": "https://play-lh.googleusercontent.com/7NOWRU9dUKmwjIsX_pFd8ZLayM2_i1H5k6aoLupqlVBYx4LFTwbiL9mbwe0kxkQhWvDKoa54bNYFJu1fbztPnQ",
   "url": "https://play.google.com/store/apps/details?id=com.scripbox.takecharge&hl=en&gl=in",
@@ -1625,6 +1380,7 @@
   "version": "10.9.6",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://scripbox.com/pages/privacy-policy",
+  "presetCategory": "mutual-fund",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 3.953,
@@ -1654,102 +1410,7 @@
   },
   "aiSummary": "Long-term users often praise the app for its simplicity and reliability, with some having used the platform for nearly a decade. However, the overall user sentiment is polarized, as evidenced by a significant number of one-star reviews contrasting with a high volume of five-star ratings. Primary complaints focus on a poor user interface, slow performance, and buggy features like fingerprint authentication and unresponsive notifications. Users also express frustration with frequent changes to investment strategies, a lack of transparency, and customer support that is perceived as unhelpful or difficult to reach.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "mutual-fund"
- },
- {
-  "appId": "com.threeinvesteers.app",
-  "name": "Stock Market Simulator Game",
-  "state": null,
-  "category": "Investment",
-  "installs": "1,000,000+",
-  "minInstalls": 1000000,
-  "maxInstalls": null,
-  "score": 4.52251,
-  "ratingsCount": 16999,
-  "developerEmail": "support@threeinvesteers.com",
-  "icon": "https://play-lh.googleusercontent.com/7RNHOkRBfQwtekYvjv0MrtdWJAD69jRAHxJ5lszlpIg5gl2Nqn3aNZdAPd7WGAL2KYT0_7y1HHRAhPmmdsao",
-  "url": "https://play.google.com/store/apps/details?id=com.threeinvesteers.app&hl=en&gl=in",
-  "updated": "2026-12-04T11:43:40Z",
-  "version": "3.8.5",
-  "contentRating": "Rated for 3+",
-  "privacyPolicy": "https://threeinvesteers.com/privacy-policy",
-  "summary": {
-   "reviewCount": 2000,
-   "avgScore": 4.521,
-   "dist": {
-    "1": 108,
-    "2": 27,
-    "3": 90,
-    "4": 266,
-    "5": 1509
-   },
-   "themes": [
-    {
-     "label": "Slow / glitchy",
-     "count": 9
-    },
-    {
-     "label": "Uninstalled",
-     "count": 3
-    },
-    {
-     "label": "Support unresponsive",
-     "count": 2
-    }
-   ],
-   "newest": "2026-12-12T11:16:59Z",
-   "oldest": "2025-03-16T17:34:42Z"
-  },
-  "aiSummary": "Users generally appreciate the app as a risk-free simulator for beginners to practice trading stocks, crypto, and forex using real-time market data. Despite a high average rating of 4.5 stars, significant complaints focus on technical instability, including app crashes, authentication failures, and unresponsive customer support regarding purchase restoration. Users also express frustration with specific functional limitations, such as the inability to open multiple positions on the same stock and intrusive advertisements that disrupt trading. The app is primarily used by individuals seeking an educational tool to learn investing concepts, though some feel the current text-heavy format could be improved with animated explanations.",
-  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "stocks"
- },
- {
-  "appId": "com.prorealtime.prtmobile",
-  "name": "ProRealTime: Stock Market Live",
-  "state": null,
-  "category": "Investment",
-  "installs": "1,000,000+",
-  "minInstalls": 1000000,
-  "maxInstalls": null,
-  "score": 4.56,
-  "ratingsCount": 6401,
-  "developerEmail": "support@prorealtime.com",
-  "icon": "https://play-lh.googleusercontent.com/9ZYGSTMVLnNumYRLri7AFyf9jk9Xk_s11vDDcZ5xNPmtuj5oSTbfCUR-zRTV1HjpG2CX0WXj0vpJisJjkjdcpA",
-  "url": "https://play.google.com/store/apps/details?id=com.prorealtime.prtmobile&hl=en&gl=in",
-  "updated": "2026-10-27T13:47:33Z",
-  "version": "1.4.0",
-  "contentRating": "Rated for 3+",
-  "privacyPolicy": "https://www.prorealtime.com/en/privacy-policy",
-  "summary": {
-   "reviewCount": 246,
-   "avgScore": 4.646,
-   "dist": {
-    "1": 7,
-    "2": 3,
-    "3": 11,
-    "4": 28,
-    "5": 197
-   },
-   "themes": [
-    {
-     "label": "Money stuck",
-     "count": 1
-    },
-    {
-     "label": "Worst / terrible",
-     "count": 1
-    }
-   ],
-   "newest": "2026-12-12T01:54:14Z",
-   "oldest": "2024-10-26T03:05:05Z"
-  },
-  "aiSummary": "Users highly praise the app for its powerful charting tools, advanced technical indicators, and clean, ad-free interface. Despite an overall high rating, some users struggle with technical issues like subscription loops during paper trading and find the trade management process cumbersome due to the lack of drag-and-drop functionality for stop-loss and take-profit orders. Common complaints include the absence of specific regional markets like the Indian NSE and BSE, as well as requests for more flexible customization options for alerts, leverage, and chart aesthetics. The platform appears to be used primarily by traders who value deep technical analysis and reliable market data visualization.",
-  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "stocks"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.nextgenmf.investor",
@@ -1759,8 +1420,8 @@
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "maxInstalls": null,
-  "score": 3.8471615,
-  "ratingsCount": 2478,
+  "score": 3.857143,
+  "ratingsCount": 2479,
   "developerEmail": "service@tataamc.com",
   "icon": "https://play-lh.googleusercontent.com/Zrynt6HMQFYEcFB3KBDL3CzRsSNTXU3ldxHwwcOLb301S237PCCP6JoZiNST1MKVKfNW14xgBDo4F_rJbYxqDQ",
   "url": "https://play.google.com/store/apps/details?id=com.nextgenmf.investor&hl=en&gl=in",
@@ -1768,6 +1429,7 @@
   "version": "1.8.6",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.tatamutualfund.com/privacy-policy",
+  "presetCategory": "mutual-fund",
   "summary": {
    "reviewCount": 497,
    "avgScore": 3.968,
@@ -1797,8 +1459,7 @@
   },
   "aiSummary": "Users generally praise the app for its clean, intuitive interface and its ability to simplify mutual fund tracking and investment for both beginners and experienced investors. However, the app faces significant criticism regarding technical stability, with users reporting slow performance, glitchy updates, and failures in core functions like portfolio syncing, nominee updates, and purchase transactions. Many negative reviews highlight frustration with the dual OTP verification process and unresponsive customer support when issues arise. While the app holds a decent average rating, the high volume of one-star reviews suggests a notable divide between those who find it seamless and those who encounter critical errors in data accuracy and portfolio management.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "mutual-fund"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.msf.emt.mobile",
@@ -1809,7 +1470,7 @@
   "minInstalls": 1000000,
   "maxInstalls": null,
   "score": 4.4311957,
-  "ratingsCount": 59308,
+  "ratingsCount": 59307,
   "developerEmail": "helpdesk@nuvama.com",
   "icon": "https://play-lh.googleusercontent.com/87wfkQknFOqfOR8ExPBoTcu0p5Bpv7qpQFMghgYmovZmcemVyMVEbtKC7XCXfk1Ae0oQjL0aCvMI6Q_gG6mwbg",
   "url": "https://play.google.com/store/apps/details?id=com.msf.emt.mobile&hl=en&gl=in",
@@ -1817,6 +1478,7 @@
   "version": "Varies with device",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.nuvamawealth.com/privacypolicy",
+  "presetCategory": "stocks",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.267,
@@ -1846,8 +1508,7 @@
   },
   "aiSummary": "Users generally appreciate the app for its live charts and suitability for both beginners and experienced traders, contributing to a high overall rating of 4.27 stars within the provided sample. However, significant dissatisfaction exists regarding technical stability, with users reporting app lags, server crashes during critical trading times, and issues with UPI integration. Customers frequently complain about unresponsive support and perceived failures in service delivery, such as revoked brokerage plans or difficulties navigating specific features. While some users find the interface visually appealing, many request functional improvements like basket orders, better filter options, and more proactive risk management tools.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "stocks"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.gooogle.android.kuvera.app",
@@ -1857,8 +1518,8 @@
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "maxInstalls": null,
-  "score": 4.444673,
-  "ratingsCount": 20405,
+  "score": 4.4449587,
+  "ratingsCount": 20406,
   "developerEmail": "help@kuvera.in",
   "icon": "https://play-lh.googleusercontent.com/ApJ4Qv86goaDayg53TXS9X9L2PjS1uR4JUkJg4LxVgOeK6is-qXOAzTCE7VNCIP-2RVMwGc_6ZI28uCTEC8eQw",
   "url": "https://play.google.com/store/apps/details?id=com.gooogle.android.kuvera.app&hl=en&gl=in",
@@ -1866,6 +1527,7 @@
   "version": "3.0.8",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://kuvera.in/privacy",
+  "presetCategory": "mutual-fund",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 3.026,
@@ -1895,8 +1557,7 @@
   },
   "aiSummary": "Long-term users and beginners praise the app for its clean, user-friendly interface that simplifies mutual fund investing, SIP management, and portfolio tracking. However, the platform has seen a significant decline in satisfaction following its acquisition by CRED, with many users reporting that the latest updates removed essential tools like tax harvesting, goal tracking, and advanced search filters. Common complaints involve technical glitches, unresponsive customer support, and difficulties redeeming funds, leading to a polarized rating distribution where users are split between high praise for simplicity and strong frustration over lost functionality. The recurring context is that many long-time investors feel the app has shifted from a data-driven utility for serious investors to a simplified interface that lacks the depth and performance of the previous version.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "mutual-fund"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.utimutualfunds.utimutualfund",
@@ -1915,6 +1576,7 @@
   "version": "8.4.8",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.utimf.com/disclaimer/privacy-policy",
+  "presetCategory": "mutual-fund",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.077,
@@ -1944,57 +1606,7 @@
   },
   "aiSummary": "Users who enjoy the UTI Mutual Fund app praise its smooth, intuitive interface and appreciate the convenience of managing investments digitally rather than visiting physical offices. However, the app has a polarized rating pattern, with a significant number of one-star reviews highlighting persistent issues with frequent, disruptive updates and technical glitches that prevent login or portfolio access. Common complaints include delayed redemption payouts, difficulties with folio creation, and unresponsive customer support. Users also express frustration over the lack of regional language support and request additional features like downloadable product notes and enhanced security options.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "mutual-fund"
- },
- {
-  "appId": "com.tiim.tradinggame",
-  "name": "Trading Game - Stock Simulator",
-  "state": null,
-  "category": "Investment",
-  "installs": "1,000,000+",
-  "minInstalls": 1000000,
-  "maxInstalls": null,
-  "score": 4.23301,
-  "ratingsCount": 27394,
-  "developerEmail": "support@tradinggame.com",
-  "icon": "https://play-lh.googleusercontent.com/7zkxmx8TVdd0yJ17QAD2yIe0L8kXoK8NKkReTTYl6HCEkgofU0QB0G6pEIRhZNwF_5dwBz4G7-9AIKbadtam",
-  "url": "https://play.google.com/store/apps/details?id=com.tiim.tradinggame&hl=en&gl=in",
-  "updated": "2026-11-01T11:11:16Z",
-  "version": "4.84",
-  "contentRating": "Rated for 3+",
-  "privacyPolicy": "https://tradinggame.com/privacy-policy",
-  "summary": {
-   "reviewCount": 2000,
-   "avgScore": 4.426,
-   "dist": {
-    "1": 134,
-    "2": 63,
-    "3": 88,
-    "4": 246,
-    "5": 1469
-   },
-   "themes": [
-    {
-     "label": "Slow / glitchy",
-     "count": 14
-    },
-    {
-     "label": "Money stuck",
-     "count": 4
-    },
-    {
-     "label": "Uninstalled",
-     "count": 4
-    }
-   ],
-   "newest": "2026-12-12T09:59:47Z",
-   "oldest": "2022-08-24T16:53:56Z"
-  },
-  "aiSummary": "Users generally praise the app as an intuitive and educational tool that helps novices learn stock market basics through realistic simulations and streamlined lessons. However, the experience is marred by technical issues, including app glitches, disappearing trendlines, and bugs that require frequent restarts. Negative reviews frequently highlight frustration with trade execution, such as unexpected losses upon entry and unresponsive customer support for subscription issues. While the app maintains a high average rating, some users express disappointment with intrusive ads and unrealistic price variances compared to actual market data.",
-  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "stocks"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.finwizard.fisdom",
@@ -2013,6 +1625,7 @@
   "version": "Varies with device",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.fisdom.com/privacy-policy/",
+  "presetCategory": "mutual-fund",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 3.874,
@@ -2042,8 +1655,7 @@
   },
   "aiSummary": "Users praise Fisdom as an all-in-one platform for managing investments like mutual funds and stocks, highlighting its user-friendly interface, helpful insights, and goal-oriented features suitable for beginners and long-term investors. Conversely, the main complaints center on unresponsive customer support, slow or glitchy performance, frequent downtimes, delays in fund transfers and payouts, and frustrating issues when trying to withdraw money or cancel SIPs. Reviewers also note specific contexts of use, such as long-term portfolio management over several years and integration as a default investment facilitator within partner banking apps like Union Bank of India. Notably, the store rating of 4.25 out of 5 stars contrasts with a polarized review sample that includes a significant portion of 1-star ratings driven by service and technical frustrations.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "mutual-fund"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.hdfcfund.investor",
@@ -2053,8 +1665,8 @@
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "maxInstalls": null,
-  "score": 4.604659,
-  "ratingsCount": 29374,
+  "score": 4.603669,
+  "ratingsCount": 29387,
   "developerEmail": "hello@hdfcfund.com",
   "icon": "https://play-lh.googleusercontent.com/2OYugXZXG23P7yuCcHP23Z51mJNdBW4u7GCEdXXtVJh3hYApLrMA8o1yoSyrdPdXWIhBGD5xlsgUMYwClBcy",
   "url": "https://play.google.com/store/apps/details?id=com.hdfcfund.investor&hl=en&gl=in",
@@ -2062,6 +1674,7 @@
   "version": "2.8.1",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "http://hdfcfund.com/privacy-policy",
+  "presetCategory": "mutual-fund",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 3.377,
@@ -2086,62 +1699,12 @@
      "count": 19
     }
    ],
-   "newest": "2026-12-12T07:05:24Z",
-   "oldest": "2024-04-20T05:23:57Z"
+   "newest": "2026-12-12T14:58:37Z",
+   "oldest": "2024-04-20T13:42:25Z"
   },
   "aiSummary": "Users use the app primarily to view their investments, manage folios, and handle mutual fund transactions and SIPs. While some users praise the updated user interface for looking excellent and user-friendly, many express strong dissatisfaction, reflected in a notable polarization where 1-star reviews make up a large share alongside the high store rating. The main complaints focus on frequent app crashes, instability during login or when trying to switch funds, erratic keyboard and M-PIN behavior, mandatory ads and alerts, and poor customer support. Other reported issues include broken investment baskets, missing transaction details like units and NAV, and broken features such as biometric login or fingerprint authentication after recent updates.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "mutual-fund"
- },
- {
-  "appId": "com.seekingalpha.webwrapper",
-  "name": "Seeking Alpha: News & Analysis",
-  "state": null,
-  "category": "Fintech",
-  "installs": "1,000,000+",
-  "minInstalls": 1000000,
-  "maxInstalls": null,
-  "score": 4.26,
-  "ratingsCount": 49476,
-  "developerEmail": "android@seekingalpha.com",
-  "icon": "https://play-lh.googleusercontent.com/pxQBsENJUWWtgzC_7rphqVnm52Z5EoRg3iGFpT78IlOycONRKwfj3txw-wok9y41QqrEIBDzEeORGwo-MFrRVjM",
-  "url": "https://play.google.com/store/apps/details?id=com.seekingalpha.webwrapper&hl=en&gl=in",
-  "updated": "2026-11-10T10:21:45Z",
-  "version": "Varies with device",
-  "contentRating": "Rated for 3+",
-  "privacyPolicy": "https://seekingalpha.com/page/privacy",
-  "summary": {
-   "reviewCount": 2000,
-   "avgScore": 3.845,
-   "dist": {
-    "1": 326,
-    "2": 159,
-    "3": 142,
-    "4": 244,
-    "5": 1129
-   },
-   "themes": [
-    {
-     "label": "Slow / glitchy",
-     "count": 123
-    },
-    {
-     "label": "Worst / terrible",
-     "count": 29
-    },
-    {
-     "label": "Uninstalled",
-     "count": 29
-    }
-   ],
-   "newest": "2026-12-11T05:57:44Z",
-   "oldest": "2021-12-20T16:34:46Z"
-  },
-  "aiSummary": "Users generally praise the depth of the content and the platform's analytical capabilities, often viewing it as a valuable resource for sophisticated investors. However, the app experience is frequently criticized for being slow, glitchy, and prone to freezing, with some users reporting that it fails to clear its cache properly. A major point of contention is the recent shift toward a more restrictive paywall, which many users feel makes the service too expensive compared to free alternatives. Additionally, some subscribers express frustration with inaccurate financial data, delayed comment moderation, and aggressive marketing tactics for additional services. While the overall store rating is a solid 4.26, the sampled reviews show a polarized sentiment with a significant number of one-star ratings driven by technical performance and subscription costs.",
-  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "stocks"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.godbtech.reliancemf",
@@ -2151,8 +1714,8 @@
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "maxInstalls": null,
-  "score": 4.1176586,
-  "ratingsCount": 54414,
+  "score": 4.1174865,
+  "ratingsCount": 54413,
   "developerEmail": "customercare@nipponindiaim.in",
   "icon": "https://play-lh.googleusercontent.com/eu1SsOvir6oYG_D0GYp0hHLJwOLKuwVcTh2Adc0pLc9L6PoJ_RAd4yJkHxBjxZa0y-Xi0JhEHHGhlk-xKdVqcd4",
   "url": "https://play.google.com/store/apps/details?id=com.godbtech.reliancemf&hl=en&gl=in",
@@ -2160,6 +1723,7 @@
   "version": "12.4.72",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.termsfeed.com/live/74c05810-f00e-4d56-be38-18fcde9234ff",
+  "presetCategory": "mutual-fund",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 3.571,
@@ -2185,61 +1749,11 @@
     }
    ],
    "newest": "2026-12-12T12:03:50Z",
-   "oldest": "2026-03-07T19:08:26Z"
+   "oldest": "2026-03-07T17:56:51Z"
   },
   "aiSummary": "Users who enjoy the Nippon India Mutual Fund app praise its user-friendly interface, which they find helpful for tracking portfolios, managing investments, and starting new SIPs. However, the app suffers from a polarized rating distribution, with a significant number of one-star reviews highlighting severe technical instability, such as frequent crashes, long loading times, and persistent white screens. Many users report recurring failures during the payment process and difficulties accessing their accounts, often describing the experience as sluggish or outdated. While some appreciate the responsiveness of the support team to specific bug reports, others express frustration over long-standing technical issues and a perceived lack of meaningful updates.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "mutual-fund"
- },
- {
-  "appId": "com.etrade.mobilepro.activity",
-  "name": "E*TRADE: Invest. Trade. Save.",
-  "state": null,
-  "category": "Investment",
-  "installs": "1,000,000+",
-  "minInstalls": 1000000,
-  "maxInstalls": null,
-  "score": 4.118812,
-  "ratingsCount": 86331,
-  "developerEmail": "mobile@etrade.com",
-  "icon": "https://play-lh.googleusercontent.com/2YvJcF0POkjEkAobKzZxuH1jZQC3-3ZVpWc6D3F07LpirFu6CG80u7oAkAzOZa7ZISBoI0OgCrdKuSADZKPOc30",
-  "url": "https://play.google.com/store/apps/details?id=com.etrade.mobilepro.activity&hl=en&gl=in",
-  "updated": "2026-11-04T20:55:10Z",
-  "version": "13.6.1.11211",
-  "contentRating": "Rated for 3+",
-  "privacyPolicy": "https://us.etrade.com/l/f/privacy-statement",
-  "summary": {
-   "reviewCount": 2000,
-   "avgScore": 3.224,
-   "dist": {
-    "1": 642,
-    "2": 155,
-    "3": 173,
-    "4": 174,
-    "5": 856
-   },
-   "themes": [
-    {
-     "label": "Slow / glitchy",
-     "count": 68
-    },
-    {
-     "label": "Worst / terrible",
-     "count": 65
-    },
-    {
-     "label": "Support unresponsive",
-     "count": 29
-    }
-   ],
-   "newest": "2026-12-11T11:37:46Z",
-   "oldest": "2024-07-22T23:57:43Z"
-  },
-  "aiSummary": "Based on the provided reviews, users who praise the application highlight its ease of use, clean interface, helpful stock support information, and a good mix of simple and advanced features for US-based retail and serious investors. The main complaints and failure modes center around a slow, buggy, and glitchy app experience with infinite loading screens, poor layouts, malfunctioning photo uploads, difficulties with selling specific lots, and lengthy three-business-day deposit holds. Users also report painful account setup and verification processes, unresponsive or unhelpful customer service, and instances of held funds or suspended trading. The rating pattern is notably mixed and polarized, featuring a high volume of both five-star and one-star reviews leading to an average of 3.2 stars out of 2,000 sampled ratings, alongside top complaints about sluggish performance and poor support.",
-  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "stocks"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.brightdigigold.customer",
@@ -2258,6 +1772,7 @@
   "version": "5.5.32",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.brightdigigold.com/privacy-policy",
+  "presetCategory": "digital-gold",
   "summary": {
    "reviewCount": 1899,
    "avgScore": 3.783,
@@ -2287,8 +1802,7 @@
   },
   "aiSummary": "Based on the sampled Google Play data, the app holds a store rating of 4.1 out of 5 stars from over 7,000 ratings, though the sampled reviews reflect a mixed mix of praise and strong dissatisfaction. Positive reviewers praise the app for its user-friendly interface, smooth navigation, and convenient platform for investing in gold and silver. However, common complaints involve withdrawal errors, funds being debited without being credited, mandatory additional purchase requirements before selling, significant buy-sell price discrepancies, and unresponsive customer support. Users primarily engage with the app to save and invest small amounts of money in precious metals like gold and silver.",
   "aiSummaryProvider": "gemini:gemini-2.5-flash",
-  "aiSummaryReviews": 12,
-  "presetCategory": "digital-gold"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.jilaba.pothys_digigold",
@@ -2298,8 +1812,8 @@
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "maxInstalls": null,
-  "score": 3.5833333,
-  "ratingsCount": 3110,
+  "score": 3.5846646,
+  "ratingsCount": 3111,
   "developerEmail": "cs@pothysswarnamahal.com",
   "icon": "https://play-lh.googleusercontent.com/HcXoW8kOnZFVak-iDKzKLnvtYN22TiMCroEtl0QVeuL2Xm3BG_z-iWRQU_S7k_3pWenT_91Kp5a_hhcauEkA",
   "url": "https://play.google.com/store/apps/details?id=com.jilaba.pothys_digigold&hl=en&gl=in",
@@ -2307,6 +1821,7 @@
   "version": "6.4.2",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.pothysswarnamahal.com/privacy-policy.html",
+  "presetCategory": "digital-gold",
   "summary": {
    "reviewCount": 1003,
    "avgScore": 4.107,
@@ -2336,8 +1851,7 @@
   },
   "aiSummary": "Users who praise the app appreciate the flexibility to buy gold in smaller amounts, clear statistics, and backing from the trusted Pothys brand, while some suggest adding an autopay feature for daily savings. The main complaints and failure modes include app crashes and server errors after recent updates, missing plan information, payment issues with decimals or referral codes, slow gold rate updates, and complaints about high value addition charges and gifts like a defective promotional OTG. Users primarily utilize the app as a digital gold investment and chit scheme platform associated with Pothys Swarna Mahal. Notably, the store has a 3.58 overall rating from over three thousand reviews, though the sampled reviews show a polarized mix leaning toward high ratings alongside concentrated complaints about technical glitches and unresponsive customer support.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "digital-gold"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "ai.wizely.android",
@@ -2347,7 +1861,7 @@
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "maxInstalls": null,
-  "score": 3.9623775,
+  "score": 3.962556,
   "ratingsCount": 58100,
   "developerEmail": "contactus@wizely.in",
   "icon": "https://play-lh.googleusercontent.com/hHyrB-b1bxpAej91tg2msE6QnOtKJNvBXh6rU9-LsASdLZZR78WPOCAQcf25dXLS6Q-gYMf1bPZ0IhBGWYSV",
@@ -2356,6 +1870,7 @@
   "version": "5.67",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://wizely.in/legal/privacy/",
+  "presetCategory": "digital-gold",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 3.524,
@@ -2385,8 +1900,7 @@
   },
   "aiSummary": "Users appreciate the app for its savings challenges, reward programs, and tools that help track financial habits or trading activities. However, the platform faces significant criticism regarding unresponsive customer support and technical glitches, with many users reporting long delays or failures in receiving funds after selling gold. The negative sentiment is driven by concerns over unauthorized activity and difficulties with withdrawals, which is reflected in a polarized rating distribution where 1-star reviews account for nearly 30% of the sample. Overall, while some users find the app helpful for building saving discipline, others express frustration over unreliable service and poor communication.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "digital-gold"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.iPruAMC",
@@ -2396,7 +1910,7 @@
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "maxInstalls": null,
-  "score": 3.8571858,
+  "score": 3.856928,
   "ratingsCount": 35698,
   "developerEmail": "enquiry@icicipruamc.com",
   "icon": "https://play-lh.googleusercontent.com/hYeV9OVOyIp2KsM5kJGd_J3Qf23qxzOYFcAm5U5_zxeC25VQlTkHDNkU--JUJChnkTujeXQwV3DzIwcT22jj",
@@ -2405,6 +1919,7 @@
   "version": "9.0.24",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.icicipruamc.com/blob/about-us/privacy-policy/privacy-policy.html",
+  "presetCategory": "mutual-fund",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 3.42,
@@ -2434,7 +1949,483 @@
   },
   "aiSummary": "Users use the app to enroll, transact, view portfolios, and manage investments in ICICI Prudential mutual funds. Some users praise the app for being easy to operate with readable text, simple enrollment, and helpful updates. However, the sampled reviews show a mixed-to-negative rating pattern overall, with a notable number of one-star ratings compared to five-star ratings. The main complaints involve slow performance and crashing upon login, transaction redirection and payment deduction issues, missing options like canceling or pausing FSIP and STP, and poor customer support. Other user frustrations include missing scheme information during new transactions and difficulties navigating updates or managing multiple IDs.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "mutual-fund"
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.rs.mirae",
+  "name": "Mirae Asset Portfolio Service",
+  "state": null,
+  "category": "Fintech",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.37615,
+  "ratingsCount": 82173,
+  "developerEmail": "help@miraeassetmaps.in",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaYDjJc-KtxAAhUqMtnavzgXUPN0z4ArojjbI1EmdBBCVmecEv4y2egWJSBhRyVHhM-6P4cQ40vOCZT3o1F53IdwaRWr1Hn",
+  "url": "https://play.google.com/store/apps/details?id=com.rs.mirae&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.mstock.com/privacy-policy",
+  "presetCategory": "stocks",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.731,
+   "dist": {
+    "1": 101,
+    "2": 20,
+    "3": 24,
+    "4": 27,
+    "5": 1828
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 22
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 14
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 3
+    }
+   ],
+   "newest": "2026-12-12T15:06:40Z",
+   "oldest": "2026-09-08T11:06:59Z"
+  },
+  "aiSummary": "The sampled reviews show an overwhelmingly positive overall rating pattern with an average of 4.73 stars and a vast majority of five-star ratings among the two thousand sampled reviews. Users who praise the app frequently highlight its smooth, lightweight, and simple user interface that is easy to navigate even for beginners. On the other hand, the primary complaints focus on performance issues like app hanging, lagging during live market hours, login delays, order rejections, and unreliable data execution. Users also report specific feature frustrations, such as missing options to view day profit and loss at a glance, a lack of a kill switch to prevent overtrading, and concerns over trading fees or brokerage costs. Reviewers appear to use the platform primarily for trading activities, including options buying and managing holdings.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.cloudtradetech.sky",
+  "name": "HDFC SKY: Demat Stocks IPO MF",
+  "state": null,
+  "category": "Investment",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.474514,
+  "ratingsCount": 46280,
+  "developerEmail": "skysupport@hdfcsky.com",
+  "icon": "https://play-lh.googleusercontent.com/q4HjH0Ky59Bv0g4-mXEPGo0WUc62h3oKl8QB-m53KwOaX_8M0nKUwN8u_GnIP5xwhS1uSyVWJ27k7MzXovU",
+  "url": "https://play.google.com/store/apps/details?id=com.cloudtradetech.sky&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://hdfcsky.com/privacy-legal-info",
+  "presetCategory": "stocks",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.675,
+   "dist": {
+    "1": 505,
+    "2": 75,
+    "3": 105,
+    "4": 195,
+    "5": 1120
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 88
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 45
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 40
+    }
+   ],
+   "newest": "2026-12-11T17:00:32Z",
+   "oldest": "2025-02-04T15:25:51Z"
+  },
+  "aiSummary": "Users generally appreciate the app for consolidating IPOs, stocks, mutual funds, and foreign investments into a single platform with low brokerage fees, and some praise recent UI updates that improved the home screen and research data. However, the app suffers from a polarized rating distribution, with a significant number of one-star reviews citing technical glitches, slow performance, and unresponsive customer support. Common complaints include confusing margin and MTF features for beginners, difficulties with account modifications, and missing functionality like in-app P&L tracking or persistent chart markings. Users appear to be active traders or investors looking for a comprehensive tool, but many report frustration with marketing discrepancies regarding pricing plans and the inability to resolve issues without visiting physical bank branches.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.mosl.mobile",
+  "name": "MO RIISE: Stocks, IPO & Demat",
+  "state": null,
+  "category": "Investment",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 3.9761364,
+  "ratingsCount": 144986,
+  "developerEmail": "mofslmobileapps@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/mYmcPxQifEvJcqxLoGLGvIOLk9OmuFmKNEvK3ruWdr6d8smfExlZ0VcDghdPzTAV6DjyYU5H935WF7hRdXfr_u4",
+  "url": "https://play.google.com/store/apps/details?id=com.mosl.mobile&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.motilaloswal.com/privacy-policy",
+  "presetCategory": "stocks",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.909,
+   "dist": {
+    "1": 928,
+    "2": 89,
+    "3": 58,
+    "4": 87,
+    "5": 838
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 170
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 77
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 60
+    }
+   ],
+   "newest": "2026-12-12T15:16:09Z",
+   "oldest": "2026-03-02T09:53:51Z"
+  },
+  "aiSummary": "Users who enjoy the app appreciate its ability to facilitate flexible, real-time stock trading and portfolio management. However, the app suffers from a polarized rating distribution, with a high volume of one-star reviews contributing to an average rating of 2.9 in the sampled data. Common complaints include technical instability such as frequent glitches, forced updates during trading hours, and synchronization delays that hinder performance. Many users also express significant frustration with the company's advisory services, alleging misleading sales tactics, unexpected charges, and unresponsive customer support. Overall, the app is used by individuals for investment and trading, though many report difficulties with account transparency and ledger reporting.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.msf.bfsltrade",
+  "name": "Bajaj Broking: Demat & Trading",
+  "state": null,
+  "category": "Investment",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.933189,
+  "ratingsCount": 25788,
+  "developerEmail": "connect@bajajbroking.in",
+  "icon": "https://play-lh.googleusercontent.com/hwU1Ag6ok3WvGh9bgNvQLmV6z12tbTRObzz2Vq67jPsmUPqlbmB1vq3wWU6Iclq05kt0AsTwM4z7pWBISYl8",
+  "url": "https://play.google.com/store/apps/details?id=com.msf.bfsltrade&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.bajajbroking.in/privacy-and-policy",
+  "presetCategory": "stocks",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.838,
+   "dist": {
+    "1": 6,
+    "2": 1,
+    "3": 0,
+    "4": 297,
+    "5": 1696
+   },
+   "themes": [],
+   "newest": "2026-12-12T15:08:42Z",
+   "oldest": "2026-11-30T17:46:11Z"
+  },
+  "aiSummary": "Users highly praise the app for its simple, user-friendly interface and its ability to manage diverse investments like stocks, mutual funds, IPOs, and SIPs in one location. Many reviewers find the platform effective for tracking portfolios and learning about market opportunities, with some reporting positive financial results over several months of use. Despite an overwhelmingly positive rating distribution, some users have encountered specific technical issues, such as missing reports or failures to display linked Bajaj cards. These complaints suggest that while the app is generally well-regarded for its design, occasional backend updates can disrupt access to essential account information.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 10
+ },
+ {
+  "appId": "com.icicidirect.idirectsuper",
+  "name": "ICICI Direct-Stocks F&O MF IPO",
+  "state": null,
+  "category": "Investment",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.5385656,
+  "ratingsCount": 204930,
+  "developerEmail": "idirectdl@icicisecurities.com",
+  "icon": "https://play-lh.googleusercontent.com/i94YBKq9-P8EgSFF8WxAFSLs17mTmlnRvB4QgAvjSF_Vqs1UePrvJc1s8D6Whz02JsAb87UJy2cNmNIoyprb",
+  "url": "https://play.google.com/store/apps/details?id=com.icicidirect.idirectsuper&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.icicidirect.com/newsitecontent/privacypolicy.asp#:~:text=ICICI%20Securities%20is%20strongly%20committed,disclosure%20of%20the%20confidential%20information",
+  "presetCategory": "stocks",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.757,
+   "dist": {
+    "1": 460,
+    "2": 92,
+    "3": 101,
+    "4": 167,
+    "5": 1180
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 89
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 70
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 31
+    }
+   ],
+   "newest": "2026-12-12T03:46:30Z",
+   "oldest": "2026-05-06T04:18:33Z"
+  },
+  "aiSummary": "Users use the app for trading, managing portfolios, mutual funds, intraday delivery, and IPOs, with some finding it good and functional for executing orders. However, the app receives a polarized mix of feedback, resulting in a moderate average of about 3.76 stars despite a high overall store rating. Main complaints focus on the app being slow and glitchy, logging out frequently on low bandwidth connections, showing calculation and portfolio errors like inaccurate cost prices and missing trade books, and having unresponsive customer service alongside expensive brokerage charges. Additional frustrations include unreflected bonus shares and stock splits, poor chart behavior, and issues following recent updates.",
+  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.sharekhan.androidsharemobile",
+  "name": "Mirae Asset Sharekhan: Stocks",
+  "state": null,
+  "category": "Investment",
+  "installs": "5,000,000+",
+  "minInstalls": 5000000,
+  "maxInstalls": null,
+  "score": 4.0883703,
+  "ratingsCount": 128053,
+  "developerEmail": "myaccount@sharekhan.com",
+  "icon": "https://play-lh.googleusercontent.com/MzyDRS0FuH2sGUv53mfuybKGIzsSpRAcdYUDKgMmwJ7NGXw0PoVQtfaALX-LZzXEprjkZ3aZCbzWjLe9JqQR87E",
+  "url": "https://play.google.com/store/apps/details?id=com.sharekhan.androidsharemobile&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://downloads.sharekhan.com/download/sharemobile/policy/index.html",
+  "presetCategory": "stocks",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 2.285,
+   "dist": {
+    "1": 1129,
+    "2": 171,
+    "3": 136,
+    "4": 128,
+    "5": 436
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 213
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 150
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 39
+    }
+   ],
+   "newest": "2026-12-12T15:06:21Z",
+   "oldest": "2025-04-08T05:23:02Z"
+  },
+  "aiSummary": "Users utilize the application for stock trading and investment purposes, but the sampled reviews reveal an overwhelmingly negative sentiment with 1,129 out of 2,000 sampled ratings being one-star. While a few users appreciate ongoing app improvements, smooth performance in isolated cases, and historical features like charting, the vast majority express extreme dissatisfaction. Main complaints and failure modes include severe app sluggishness, timeout errors, freezing charts, login or locking issues during market hours, delayed payouts taking several days, and alleged fraudulent activities or unhelpful customer support. Additionally, users heavily criticize recent updates for ruining previously good charting capabilities, cluttering the interface, and removing user studies.",
+  "aiSummaryProvider": "gemini:gemini-2.5-flash",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.fyers.trader",
+  "name": "FYERS: Stocks & Option Trading",
+  "state": null,
+  "category": "Investment",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.5753317,
+  "ratingsCount": 78923,
+  "developerEmail": "support@fyers.in",
+  "icon": "https://play-lh.googleusercontent.com/5Y1kVEbboWVeZ4T0l7cjP2nAUbz1_-ImIWKbbdXkJ0-JMpwV7svbG4uEakENWxPQFRWuQgu4tDtaENULAzZW",
+  "url": "https://play.google.com/store/apps/details?id=com.fyers.trader&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://fyers.in/privacy-policy",
+  "presetCategory": "stocks",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.776,
+   "dist": {
+    "1": 79,
+    "2": 15,
+    "3": 21,
+    "4": 45,
+    "5": 1840
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 13
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 12
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 7
+    }
+   ],
+   "newest": "2026-12-12T08:22:18Z",
+   "oldest": "2026-09-05T16:56:41Z"
+  },
+  "aiSummary": "Users highly praise the app for its feature-rich interface, specifically highlighting the multi-chart mode, automated trading capabilities, and useful tools like trail stop-loss. Despite a strong overall store rating of 4.57, negative reviews frequently cite technical issues such as chart lag, order execution delays, and UI complexity that some find confusing or impractical for quick trading. Traders also report frustrations with unresponsive customer support, particularly regarding the NRI onboarding process, and concerns over potential algorithmic errors or trade manipulation. The app is primarily used by active traders who value advanced analysis tools, though some users suggest it lacks the simplicity found in competing platforms.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.choiceequitybroking.jiffy",
+  "name": "FinX - Demat, Stock, FnO & IPO",
+  "state": null,
+  "category": "Investment",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.149516,
+  "ratingsCount": 22930,
+  "developerEmail": "care@choiceindia.com",
+  "icon": "https://play-lh.googleusercontent.com/4tNXcI2Ks78UCFw-O0laq3nRuidlf-sCX2qVnLg_OiDdWzTS4oyY8cUqPrTHrcURZNCIwOwBCvoTDnOv3CF4",
+  "url": "https://play.google.com/store/apps/details?id=com.choiceequitybroking.jiffy&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://finx.choiceindia.com/privacy-policy",
+  "presetCategory": "stocks",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.237,
+   "dist": {
+    "1": 352,
+    "2": 12,
+    "3": 18,
+    "4": 47,
+    "5": 1571
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 43
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 24
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 10
+    }
+   ],
+   "newest": "2026-12-12T13:58:29Z",
+   "oldest": "2026-02-21T01:10:49Z"
+  },
+  "aiSummary": "Users who rate the app highly praise its professional environment, modern design, and the convenience of having various investment tools in one place. Conversely, negative reviewers frequently label the app a fraud, citing aggressive advisory practices that encourage high-volume trading and costly brokerage fees of 50 rupees per lot for both buying and selling. Common complaints include unresponsive customer support, technical glitches, and a tendency for the app to hang during use. The reviews suggest a divide between users who value the platform's professional features and those who feel misled by employees into making frequent, high-cost trades that lead to financial losses. While the average rating is a solid 4.2 stars, the high volume of one-star reviews highlights significant dissatisfaction regarding service transparency and costs.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.smc.ace",
+  "name": "SMC Ace: Demat, Stocks & IPO",
+  "state": null,
+  "category": "Investment",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.831884,
+  "ratingsCount": 3499,
+  "developerEmail": "smcglobalpusa@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/tj-dBRKLRSGxqvdatimJ46SWTh0U9PKXca8Y2UrgOkMQnNjoATYRabPaKJXGWdn73YcpZq1pRLLUNaB_Hq_ufA",
+  "url": "https://play.google.com/store/apps/details?id=com.smc.ace&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.smctradeonline.com/privacy-policy",
+  "presetCategory": "stocks",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.514,
+   "dist": {
+    "1": 188,
+    "2": 24,
+    "3": 33,
+    "4": 82,
+    "5": 1673
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 32
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 15
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 11
+    }
+   ],
+   "newest": "2026-12-12T13:00:06Z",
+   "oldest": "2025-02-07T07:47:36Z"
+  },
+  "aiSummary": "Users who rate the app highly praise its smooth interface, fast execution, and reliable performance for trading equities, derivatives, and options. Conversely, negative reviews frequently cite technical issues such as login failures, the need for constant OTP verification, and a lack of essential reporting features like P/L and tax statements. Some users express severe dissatisfaction regarding high brokerage charges and alleged misconduct by account executives, leading to accusations of financial loss and poor customer support. The app is primarily used by investors and traders for market analysis and order placement, though the significant gap between the high store rating and the specific complaints suggests a polarized user experience.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "com.msf.blinktrade",
+  "name": "blinkX-Stocks, IPO & Demat App",
+  "state": null,
+  "category": "Investment",
+  "installs": "1,000,000+",
+  "minInstalls": 1000000,
+  "maxInstalls": null,
+  "score": 4.4128737,
+  "ratingsCount": 15405,
+  "developerEmail": "letstalk@blinkx.in",
+  "icon": "https://play-lh.googleusercontent.com/v54HxnkhSIGDl1V8Twq9dHBpyq3TPRNnyGkDx32sxpctrBCJ5M6OjWjXafuoRUwshCHnejNeM1CIs2-1iErWyBc",
+  "url": "https://play.google.com/store/apps/details?id=com.msf.blinktrade&hl=en&gl=in",
+  "updated": null,
+  "version": "Varies with device",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://signup.blinkx.in/privacy-policy.html",
+  "presetCategory": "stocks",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 4.505,
+   "dist": {
+    "1": 208,
+    "2": 13,
+    "3": 31,
+    "4": 57,
+    "5": 1691
+   },
+   "themes": [
+    {
+     "label": "Worst / terrible",
+     "count": 41
+    },
+    {
+     "label": "Slow / glitchy",
+     "count": 20
+    },
+    {
+     "label": "Support unresponsive",
+     "count": 19
+    }
+   ],
+   "newest": "2026-12-11T18:33:46Z",
+   "oldest": "2025-11-12T13:15:37Z"
+  },
+  "aiSummary": "The blinkX app maintains a high average rating of 4.5 from its sampled reviews, with a large majority of users awarding it five stars for its simple, beginner-friendly interface and cost-effective subscription model. However, a notable segment of negative feedback highlights significant technical instability, including frequent app crashes, lagging charts, and delayed price updates that hinder active trading. Users frequently express frustration with unresponsive customer support and issues regarding referral rewards or unexplained discrepancies in profit and loss statements. While some traders appreciate the platform's modern design, others caution that the app's performance issues make it unreliable for high-stakes F&O trading where speed is critical.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  }
 ]

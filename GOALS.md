@@ -11,8 +11,8 @@
 > may appear in `src/` code. Current demos:
 > - **CashlessConsumer instance** — discrete Indian-fintech lists, top 50
 >   apps per theme by installs (banking-apps-india inventory):
->   eRupee Voice (24 CBDC apps), AePS Voice (BHIM Aadhaar), UPI Voice,
->   Lending Voice, Investment Voice, Insurance Voice. (AgriStack, the
+>   eRupee (24 CBDC apps), AePS (BHIM Aadhaar), UPI,
+>   Lending, Investment, Insurance. (AgriStack, the
 >   original sample sector, is not a CashlessConsumer category and is not
 >   shipped in this org's instance.)
 >
@@ -50,7 +50,12 @@ the exported data (G7 demos, Roadmap), not by a backend inside this repo.
   summaries, `#/<listId>/reviews` list page, `#/<listId>/watch` TV rotator,
   linked from a `#/lists` landing page; legacy `?list=<id>` still works).
   Videos are generated per list from that list's data file.
-  The CashlessConsumer instance ships eRupee Voice + AePS Voice.
+  The CashlessConsumer instance ships seven discrete BFSI lists — eRupee,
+  AePS, Banking, UPI, Lending, Investment, Insurance — covering regulated
+  entities with a significant consumer base (≥1M installs; top 50 per list).
+  Rural/cooperative bank apps with ≥1M installs belong to Banking;
+  SEBI-registered brokers/AMCs to Investment; categories within lists are
+  auto-derived at fetch time (`auto_category` in the fetcher).
 - Directory view: search, category filter, sortable columns (name, installs,
   rating, review count, state/region), expandable per-app detail.
 - Explicitly *not* hardcoded to any sector, sponsor, state, or category set.
@@ -108,7 +113,7 @@ the exported data (G7 demos, Roadmap), not by a backend inside this repo.
   copy (single mode) or one instance entry (multi-dashboard) + one fetch.
 - Demo data is labelled as such everywhere it appears (README, config
   comments) and is fully replaceable by G4.
-- Advocacy-facing instances (e.g. eRupee Voice) must not mislead: review text
+- Advocacy-facing instances (e.g. eRupee) must not mislead: review text
   is verbatim with app + rating + date attached; fetched-sample counts are
   never presented as total rating counts (per-app totals come from metadata);
   the dashboard shows a provenance line (snapshot freshness, source).
@@ -151,7 +156,7 @@ Done for the v1 split when **all** of these hold:
 - [x] `agristack-farmers-voice` no longer contains the dashboard pages, the
       old Python stubs, or the sample dataset, and still builds.
 
-Done for a demo instance (e.g. eRupee Voice) when **all** of these hold:
+Done for a demo instance (e.g. eRupee) when **all** of these hold:
 
 - [x] Its preset is the active `config/apps.json`, fetched via its configured
       source, and `bun run build` (with its `VITE_APP_TITLE`) + lint pass.
@@ -216,5 +221,5 @@ Done for a demo instance (e.g. eRupee Voice) when **all** of these hold:
   (`https://gplayapi.cashlessconsumer.in`) is the `gplayapi` source behind
   the same `apps.json` schema (G4 swap point, now implemented).
 - `../cbdc-wallet-incident` — CashlessConsumer's e₹ incident investigation;
-  context for the eRupee Voice demo's advocacy purpose. No code dependency:
+  context for the eRupee demo's advocacy purpose. No code dependency:
   the demo exposes review feedback, it does not adjudicate incidents.

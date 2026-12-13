@@ -11,14 +11,6 @@
       "category": "mutual-fund"
     },
     {
-      "appId": "com.tradingview.tradingviewapp",
-      "category": "stocks"
-    },
-    {
-      "appId": "com.fusionmedia.investing",
-      "category": "stocks"
-    },
-    {
       "appId": "in.upstox.app",
       "category": "mutual-fund"
     },
@@ -29,10 +21,6 @@
     {
       "appId": "in.indwealth",
       "category": "mutual-fund"
-    },
-    {
-      "appId": "com.yahoo.mobile.client.android.finance",
-      "category": "stocks"
     },
     {
       "appId": "com.kotak.neo",
@@ -59,10 +47,6 @@
       "category": "mutual-fund"
     },
     {
-      "appId": "com.bloomberg.android.plus",
-      "category": "stocks"
-    },
-    {
       "appId": "com.phonepe.stockbroking",
       "category": "stocks"
     },
@@ -73,10 +57,6 @@
     {
       "appId": "com.tmj.digigold_v7",
       "category": "digital-gold"
-    },
-    {
-      "appId": "com.cnbc.client",
-      "category": "stocks"
     },
     {
       "appId": "com.finternet.plutus",
@@ -139,14 +119,6 @@
       "category": "mutual-fund"
     },
     {
-      "appId": "com.threeinvesteers.app",
-      "category": "stocks"
-    },
-    {
-      "appId": "com.prorealtime.prtmobile",
-      "category": "stocks"
-    },
-    {
       "appId": "com.nextgenmf.investor",
       "category": "mutual-fund"
     },
@@ -163,10 +135,6 @@
       "category": "mutual-fund"
     },
     {
-      "appId": "com.tiim.tradinggame",
-      "category": "stocks"
-    },
-    {
       "appId": "com.finwizard.fisdom",
       "category": "mutual-fund"
     },
@@ -175,16 +143,8 @@
       "category": "mutual-fund"
     },
     {
-      "appId": "com.seekingalpha.webwrapper",
-      "category": "stocks"
-    },
-    {
       "appId": "com.godbtech.reliancemf",
       "category": "mutual-fund"
-    },
-    {
-      "appId": "com.etrade.mobilepro.activity",
-      "category": "stocks"
     },
     {
       "appId": "com.brightdigigold.customer",
@@ -201,6 +161,46 @@
     {
       "appId": "com.iPruAMC",
       "category": "mutual-fund"
+    },
+    {
+      "appId": "com.rs.mirae",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.cloudtradetech.sky",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.mosl.mobile",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.msf.bfsltrade",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.icicidirect.idirectsuper",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.sharekhan.androidsharemobile",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.fyers.trader",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.choiceequitybroking.jiffy",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.smc.ace",
+      "category": "stocks"
+    },
+    {
+      "appId": "com.msf.blinktrade",
+      "category": "stocks"
     }
   ]
 }

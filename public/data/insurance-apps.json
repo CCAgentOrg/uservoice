@@ -7,8 +7,8 @@
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "maxInstalls": null,
-  "score": 4.5256553,
-  "ratingsCount": 7711909,
+  "score": 4.5257397,
+  "ratingsCount": 7714504,
   "developerEmail": "help@navi.com",
   "icon": "https://play-lh.googleusercontent.com/BOdOvn_BkJFkMewwZ9ONF5eMHkUjQdXMUHJDG1ID46jN8pvjVUehEGX4uHxEcT_JiiREQO7SETDWtR0AX7eEMg",
   "url": "https://play.google.com/store/apps/details?id=com.naviapp&hl=en&gl=in",
@@ -16,15 +16,16 @@
   "version": "7.31.5",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://navi.com/privacy-policy",
+  "presetCategory": "insurance",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.574,
+   "avgScore": 4.568,
    "dist": {
-    "1": 108,
+    "1": 111,
     "2": 31,
-    "3": 66,
-    "4": 195,
-    "5": 1600
+    "3": 64,
+    "4": 199,
+    "5": 1595
    },
    "themes": [
     {
@@ -40,62 +41,12 @@
      "count": 1
     }
    ],
-   "newest": "2026-12-12T12:36:25Z",
-   "oldest": "2026-12-10T09:34:39Z"
+   "newest": "2026-12-12T15:20:22Z",
+   "oldest": "2026-12-10T12:31:15Z"
   },
   "aiSummary": "Users generally rate the app positively, as reflected in the high average of over 4.5 stars out of nearly 7.8 million store ratings and a heavy concentration of 5-star reviews in the sample. People praise the app for smooth UPI functionality, cashbacks, easy features, and earning rewards. However, the main complaints focus on misleading referral rewards where users receive far fewer coins than advertised, high interest rates on personal loans, unexpected interest rate increases for long-standing customers, and customer support difficulties. Additional user grievances include technical glitches like security warnings or virus detections, portfolio tracking errors, and the inability to change registered PAN card details or recharge/book services for family members using alternative phone numbers. Users primarily engage with the app for everyday UPI payments, earning referral rewards, managing investments like SIPs, and applying for personal loans.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "insurance"
- },
- {
-  "appId": "com.vehicle.rto.vahan.status.information.register",
-  "name": "Vehicleinfo - RTO Information",
-  "state": null,
-  "category": "Fintech",
-  "installs": "100,000,000+",
-  "minInstalls": 100000000,
-  "maxInstalls": null,
-  "score": 4.51402,
-  "ratingsCount": 791434,
-  "developerEmail": "vehicleinfo.support@cars24.com",
-  "icon": "https://play-lh.googleusercontent.com/_Uz3TXbrMN_ZECw7MRqOcbMM-e2WjslW2fkcsLLug7p3k8lXo4jfabi0pzTkBolulCIgSNgXjpjJPHoArQG2YQ",
-  "url": "https://play.google.com/store/apps/details?id=com.vehicle.rto.vahan.status.information.register&hl=en&gl=in",
-  "updated": "2026-12-04T06:00:21Z",
-  "version": "17.05",
-  "contentRating": "Rated for 3+",
-  "privacyPolicy": "https://vehicleinfo.app/privacy_policy",
-  "summary": {
-   "reviewCount": 2000,
-   "avgScore": 4.452,
-   "dist": {
-    "1": 175,
-    "2": 29,
-    "3": 79,
-    "4": 152,
-    "5": 1565
-   },
-   "themes": [
-    {
-     "label": "Support unresponsive",
-     "count": 9
-    },
-    {
-     "label": "Worst / terrible",
-     "count": 7
-    },
-    {
-     "label": "Uninstalled",
-     "count": 2
-    }
-   ],
-   "newest": "2026-12-12T12:34:52Z",
-   "oldest": "2026-11-27T16:05:34Z"
-  },
-  "aiSummary": "Users praise the app for a variety of tasks including checking vehicle RC and owner details, paying e-challans and court challans, recharging FASTag, managing insurance, and using helpful utilities like EMI calculators, resale calculators, and garage reminders. The main complaints and failure modes center on issues with challan payments, where users report that money was lost, payments or settlements were not reflected or updated properly on official portals, and customer support was completely unresponsive. Users appear to rely on the app for managing routine vehicle documentation, fines, and services, though some note the interface can feel cluttered and slow. The rating pattern shows a generally high overall score with a store rating of 4.5 and a sampled average around 4.5 stars, alongside a vocal minority of 1-star reviews detailing financial and support frustrations.",
-  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "insurance"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.acko.android",
@@ -105,8 +56,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.5677514,
-  "ratingsCount": 405441,
+  "score": 4.5677285,
+  "ratingsCount": 405462,
   "developerEmail": "hello@acko.com",
   "icon": "https://play-lh.googleusercontent.com/b_8asJgNAK0Rh50AvzcaxEsnWCPjR13_Jxyb9ReXMtSZp2b6GfXTIOIgx9jJKieUOwu8Y2Zom7V4kGkC7HA4mI8",
   "url": "https://play.google.com/store/apps/details?id=com.acko.android&hl=en&gl=in",
@@ -114,15 +65,16 @@
   "version": "13.2.6",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.acko.com/terms-and-conditions/app/",
+  "presetCategory": "insurance",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 3.823,
+   "avgScore": 3.825,
    "dist": {
-    "1": 470,
+    "1": 469,
     "2": 39,
     "3": 79,
     "4": 199,
-    "5": 1213
+    "5": 1214
    },
    "themes": [
     {
@@ -138,13 +90,12 @@
      "count": 14
     }
    ],
-   "newest": "2026-12-12T08:05:42Z",
-   "oldest": "2026-07-08T13:02:08Z"
+   "newest": "2026-12-12T14:52:35Z",
+   "oldest": "2026-07-08T16:37:09Z"
   },
   "aiSummary": "Users who praise the app highlight its quick, affordable, and convenient process for purchasing vehicle insurance and filing claims for physical damage. Conversely, negative feedback frequently cites a frustrating and tedious claim experience, with many users reporting unresponsive support, denied claims, and excessive documentation requests. The app is primarily used for managing car and bike insurance, though some users find the interface poorly suited for non-accident claims or difficult to navigate for simple document retrieval. While the overall store rating remains high, the sampled reviews show a polarized pattern with a significant number of one-star ratings centered on poor service and claim processing failures.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "insurance"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "icici.lombard.ghi",
@@ -154,8 +105,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.524789,
-  "ratingsCount": 95787,
+  "score": 4.524992,
+  "ratingsCount": 95815,
   "developerEmail": "mobilitysupport@icicilombard.com",
   "icon": "https://play-lh.googleusercontent.com/LPII1NG2aUWdLoiZLVrntcGSTiJB1MsRKzzJHohb0Iv7KCthbdTavYfbuOsWo991pJiVPUZQWj-3EfC-ZwjL",
   "url": "https://play.google.com/store/apps/details?id=icici.lombard.ghi&hl=en&gl=in",
@@ -163,20 +114,21 @@
   "version": "4.1.34-prod",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.icicilombard.com/legal/privacy-policy",
+  "presetCategory": "insurance",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 3.642,
+   "avgScore": 3.644,
    "dist": {
-    "1": 568,
+    "1": 567,
     "2": 39,
     "3": 76,
     "4": 175,
-    "5": 1142
+    "5": 1143
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 121
+     "count": 120
     },
     {
      "label": "Support unresponsive",
@@ -187,13 +139,12 @@
      "count": 25
     }
    ],
-   "newest": "2026-12-12T12:10:36Z",
-   "oldest": "2026-08-03T13:35:41Z"
+   "newest": "2026-12-12T13:46:31Z",
+   "oldest": "2026-08-03T15:32:39Z"
   },
   "aiSummary": "Users praise the app and insurance services for smooth, prompt, and hassle-free claim settlements and simple online procedures covering health, travel, and hospital bills. Conversely, the notable rating pattern shows a polarized mix of high ratings alongside a large volume of one-star complaints, which focus on terrible experiences, unresponsive support, and slow or glitchy performance. Main failure modes include delayed or rejected claims citing terms and conditions, repetitive documentation requests, denied roadside assistance, and app bugs like frozen booking screens. Users primarily rely on the application for managing insurance policies, processing claims, and scheduling online doctor consultations.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "insurance"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.fatakpay",
@@ -203,8 +154,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.4693036,
-  "ratingsCount": 363224,
+  "score": 4.469047,
+  "ratingsCount": 363421,
   "developerEmail": "support@fatakpay.com",
   "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaO2YDnyRFUJibHHj4Oua54x6YJPDeMrk5pBYT-PSpvYyRWQ7aeXbw9JyOFjlO5EbAPwC1faJivhcRsy9F1C2iz_Dit8Yo-",
   "url": "https://play.google.com/store/apps/details?id=com.fatakpay&hl=en&gl=in",
@@ -212,15 +163,16 @@
   "version": "6.26.1",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://fatakpay.com/privacy-policy",
+  "presetCategory": "insurance",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.571,
+   "avgScore": 4.568,
    "dist": {
     "1": 178,
     "2": 12,
-    "3": 23,
-    "4": 65,
-    "5": 1722
+    "3": 25,
+    "4": 66,
+    "5": 1719
    },
    "themes": [
     {
@@ -236,13 +188,12 @@
      "count": 16
     }
    ],
-   "newest": "2026-12-12T12:37:30Z",
-   "oldest": "2026-12-09T02:22:24Z"
+   "newest": "2026-12-12T15:20:30Z",
+   "oldest": "2026-12-09T02:28:05Z"
   },
   "aiSummary": "Based on the fetched sample of 2,000 reviews, the app holds a generally positive average rating of 4.57 stars, though it also contains a notable group of 178 one-star reviews. Users who leave positive feedback praise the application for providing quick, 100 percent digital personal loans with no physical paperwork and a clean, trustworthy interface. Conversely, the main complaints and failure modes center around unresponsive customer support, delayed or missing loan disbursements despite successful approvals, and unexpected additional charges or debits. Reviewers also mention using the service during financial emergencies to quickly obtain personal loans.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "insurance"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.policybazaar",
@@ -252,8 +203,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.4005375,
-  "ratingsCount": 675093,
+  "score": 4.40044,
+  "ratingsCount": 675096,
   "developerEmail": "app@policybazaar.com",
   "icon": "https://play-lh.googleusercontent.com/lucO5oQPtUikIDaxAcrWS3R_dbp-YGoBzSrw06TID4v8M1QlybH0oGWzbHTvXLB4RPg46l4a85MpB3Pr8wfUmg",
   "url": "https://play.google.com/store/apps/details?id=com.policybazaar&hl=en&gl=in",
@@ -261,15 +212,16 @@
   "version": "5.26.1106",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.policybazaar.com/legal-and-admin-policies/",
+  "presetCategory": "insurance",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 3.188,
+   "avgScore": 3.187,
    "dist": {
-    "1": 837,
+    "1": 838,
     "2": 33,
     "3": 45,
     "4": 86,
-    "5": 999
+    "5": 998
    },
    "themes": [
     {
@@ -285,13 +237,12 @@
      "count": 16
     }
    ],
-   "newest": "2026-12-12T12:04:49Z",
-   "oldest": "2026-08-05T13:16:38Z"
+   "newest": "2026-12-12T13:52:23Z",
+   "oldest": "2026-08-05T13:21:57Z"
   },
   "aiSummary": "Users use the app to purchase and manage various insurance policies, including car, health, and term insurance, and to navigate insurance claims. Those who leave positive feedback praise helpful staff members who clearly explain policy options and provide support during claims and purchases. Conversely, common complaints focus on unresponsive customer support, unwanted spam calls, persistent harassment to buy plans, and policy documentation discrepancies. The rating pattern is notable for its polarization, featuring a large number of five-star ratings alongside a significant volume of one-star reviews.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "insurance"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.godigit.digit",
@@ -301,8 +252,8 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 4.7926893,
-  "ratingsCount": 133259,
+  "score": 4.7922635,
+  "ratingsCount": 133287,
   "developerEmail": "digit.licensing@godigit.com",
   "icon": "https://play-lh.googleusercontent.com/PcfhtenUInqt8ccNqZyQM-DMyzIrBNBg0kv9WT4QrkQbxD29Ws0MmuGSo7srSUfa-S94pVyBFzefEdXh_DTigg",
   "url": "https://play.google.com/store/apps/details?id=com.godigit.digit&hl=en&gl=in",
@@ -310,15 +261,16 @@
   "version": "3.41",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.godigit.com/privacy-policy/app",
+  "presetCategory": "insurance",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.093,
+   "avgScore": 4.091,
    "dist": {
-    "1": 398,
+    "1": 399,
     "2": 23,
     "3": 25,
-    "4": 102,
-    "5": 1452
+    "4": 103,
+    "5": 1450
    },
    "themes": [
     {
@@ -334,62 +286,12 @@
      "count": 27
     }
    ],
-   "newest": "2026-12-12T08:40:57Z",
-   "oldest": "2026-07-01T06:03:53Z"
+   "newest": "2026-12-12T14:15:22Z",
+   "oldest": "2026-07-01T08:01:29Z"
   },
   "aiSummary": "Users are divided in their experiences, with a high volume of five-star ratings contrasting with a significant number of one-star reviews. Those who are satisfied praise the app for its professional, smooth, and hassle-free claim processes and helpful support staff. Conversely, dissatisfied users frequently report unresponsive customer service, long delays in claim approvals, and disputes regarding the assessment of vehicle damage. These complaints often arise from customers seeking coverage for car and bike insurance claims, who feel the company is uncooperative or inconsistent when evaluating repair costs and policy requirements.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "insurance"
- },
- {
-  "appId": "info.vehicle.rto.car",
-  "name": "MyMotor: Challan, EV, RTO Info",
-  "state": null,
-  "category": "Fintech",
-  "installs": "5,000,000+",
-  "minInstalls": 5000000,
-  "maxInstalls": null,
-  "score": 4.4948034,
-  "ratingsCount": 26606,
-  "developerEmail": "help@mymotor.in",
-  "icon": "https://play-lh.googleusercontent.com/olKCqACfzvTzHjwBQ_KywoUXzDCcD7fQB1q4wDteWBe8sGcfDuTwr2nQkdXhgkOanHWwxmGaAXcZdvq3OgBBoYY",
-  "url": "https://play.google.com/store/apps/details?id=info.vehicle.rto.car&hl=en&gl=in",
-  "updated": "2026-12-04T21:17:50Z",
-  "version": "5.8.1",
-  "contentRating": "Rated for 3+",
-  "privacyPolicy": "https://www.mymotor.in/privacy-policy",
-  "summary": {
-   "reviewCount": 2000,
-   "avgScore": 4.462,
-   "dist": {
-    "1": 171,
-    "2": 18,
-    "3": 40,
-    "4": 259,
-    "5": 1512
-   },
-   "themes": [
-    {
-     "label": "Worst / terrible",
-     "count": 11
-    },
-    {
-     "label": "Support unresponsive",
-     "count": 3
-    },
-    {
-     "label": "Blocked / locked wallet",
-     "count": 1
-    }
-   ],
-   "newest": "2026-12-12T09:37:08Z",
-   "oldest": "2026-05-26T12:41:06Z"
-  },
-  "aiSummary": "Users praise the app for offering a smooth overall experience, allowing multiple vehicle checks, and successfully helping them settle court challans online without needing court visits. The main complaints and failure modes include delayed or missing updates for records like PUC certificates, missing features such as FASTag details and local EV charging stations, misleading policy expiration information, and failed fine transactions with unresponsive customer support. Some users also reported receiving spam messages containing vehicle details shortly after installation and sharing data. The app is used by vehicle owners for managing vehicle information, checking RTO details, and tracking or paying challans. The rating pattern is notable for being heavily positive, with a large majority of 5-star ratings among the sampled reviews despite specific functional complaints and a small cluster of 1-star reviews.",
-  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "insurance"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "in.mintpro",
@@ -399,8 +301,8 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 4.399621,
-  "ratingsCount": 36933,
+  "score": 4.3995132,
+  "ratingsCount": 36934,
   "developerEmail": "support@mintpro.in",
   "icon": "https://play-lh.googleusercontent.com/wlylJgzuvSbM-X-lIEV9CdEOt9VdKnu2zXBTNXaj5Q-X9j4MFW0DiBfb6KPnNO-3nJin5nAjwUmYMfQRtorL",
   "url": "https://play.google.com/store/apps/details?id=in.mintpro&hl=en&gl=in",
@@ -408,6 +310,7 @@
   "version": "8.6.0",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.turtlemintpro.com/privacy-policy/",
+  "presetCategory": "insurance",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.228,
@@ -415,8 +318,8 @@
     "1": 299,
     "2": 29,
     "3": 41,
-    "4": 179,
-    "5": 1452
+    "4": 180,
+    "5": 1451
    },
    "themes": [
     {
@@ -432,13 +335,12 @@
      "count": 14
     }
    ],
-   "newest": "2026-12-12T05:09:03Z",
-   "oldest": "2025-03-01T05:43:20Z"
+   "newest": "2026-12-12T15:12:14Z",
+   "oldest": "2025-03-01T05:47:05Z"
   },
   "aiSummary": "Users generally rate the TurtlemintPro - Sell Insurance app favorably, with an overall store rating of 4.4 and a sampled average of 4.2 stars, though it also accumulated nearly 300 one-star reviews. Reviewers who praise the app highlight its easy-to-use interface, smooth and fast car insurance processing, wide range of policy choices, and helpful promotional tools for earning. Conversely, the primary complaints center around unresponsive and poor customer support, delayed KYC verifications, missing or uncredited commissions, and slow or glitchy performance. The app is used by insurance sellers and agents to manage and sell various types of policies, such as health, life, and motor vehicle insurance.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "insurance"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.hdfcclife.activities",
@@ -448,8 +350,8 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 4.435435,
-  "ratingsCount": 38056,
+  "score": 4.4362173,
+  "ratingsCount": 38061,
   "developerEmail": "apps@hdfclife.com",
   "icon": "https://play-lh.googleusercontent.com/W-CX-gdzlRCntmr_NBQDfTKl-MEU6xUEXIY3iXm1RZkC7OOAcov5v-O6Y9Vff93yjVovtOI015v6r3lyml4JEA",
   "url": "https://play.google.com/store/apps/details?id=com.hdfcclife.activities&hl=en&gl=in",
@@ -457,6 +359,7 @@
   "version": "9.3",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "http://www.hdfclife.com/privacy-policy",
+  "presetCategory": "insurance",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 3.346,
@@ -486,8 +389,7 @@
   },
   "aiSummary": "Users praise the app for its user-friendly and intuitive interface that simplifies managing life insurance policies, making it easy to pay premiums, check policy details, and track benefits. The most notable rating pattern is a stark divide between very positive and very negative feedback, with over a thousand five-star ratings contrasted by a high volume of one-star reviews. Main complaints and failure modes include login and navigation inconsistencies, persistent errors when attempting to access accounts, unresponsive customer support, delayed responses to cancellation requests, and unwanted premium deductions. Users primarily rely on the application to handle their existing insurance policies, make renewal payments, and access support services.",
   "aiSummaryProvider": "gemini:gemini-2.5-flash",
-  "aiSummaryReviews": 12,
-  "presetCategory": "insurance"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.moneytap.bnpl.app",
@@ -497,8 +399,8 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 4.076447,
-  "ratingsCount": 143317,
+  "score": 4.076939,
+  "ratingsCount": 143316,
   "developerEmail": "hello@freo.money",
   "icon": "https://play-lh.googleusercontent.com/fgbFJXBfkl93274oiGOuZumiZ4mUVG5eowpt6UbFa1ASpURD1bGToHZ6sT3N2E152ZiecXYPAn9o9C7H9N79RA",
   "url": "https://play.google.com/store/apps/details?id=com.moneytap.bnpl.app&hl=en&gl=in",
@@ -506,78 +408,37 @@
   "version": "3.7.1",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://freopay.com/privacy-policy/",
+  "presetCategory": "insurance",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 2.829,
+   "avgScore": 2.833,
    "dist": {
-    "1": 982,
+    "1": 980,
     "2": 61,
     "3": 62,
     "4": 108,
-    "5": 787
+    "5": 789
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 183
+     "count": 182
     },
     {
      "label": "Support unresponsive",
-     "count": 148
+     "count": 147
     },
     {
      "label": "Debited, not credited",
-     "count": 76
+     "count": 75
     }
    ],
-   "newest": "2026-12-12T11:09:26Z",
-   "oldest": "2026-04-11T11:35:33Z"
+   "newest": "2026-12-12T14:10:04Z",
+   "oldest": "2026-04-11T11:27:30Z"
   },
   "aiSummary": "Based on the store statistics, the app holds a general store rating of 4.1 from over 143,000 ratings, though the sampled reviews average a much lower 2.8 stars with nearly half being one-star ratings. Users who leave positive or moderate feedback acknowledge that the app does provide legitimate loans and credit limits after completing formalities, with some long-term users noting it worked well for them in the past. However, the main complaints focus heavily on severely unresponsive customer support, difficulty contacting help through the app, and technical issues such as accounts locking, frozen disbursement screens, and long delays in transferring money. Additional failure modes include payments or loan installments being debited without updating the bill status, withdrawal requests getting stuck on processing, and problems canceling UPI auto-debit mandates.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "insurance"
- },
- {
-  "appId": "br.com.youse",
-  "name": "Youse: Seguros Auto, Casa e +",
-  "state": null,
-  "category": "Fintech",
-  "installs": "5,000,000+",
-  "minInstalls": 5000000,
-  "maxInstalls": null,
-  "score": 3.3333333,
-  "ratingsCount": 71610,
-  "developerEmail": "meajuda@youse.com.br",
-  "icon": "https://play-lh.googleusercontent.com/s4WPx8clNfw163a4yxhMJkINCG4s_9oJm5oDMB4J7piv51zcNhOeYhCUCw-ybLx0gYTENFn7JlZIPTFQGD9GhA",
-  "url": "https://play.google.com/store/apps/details?id=br.com.youse&hl=en&gl=in",
-  "updated": "2026-12-07T19:15:23Z",
-  "version": "5.22.1",
-  "contentRating": "Rated for 3+",
-  "privacyPolicy": "https://csh.my.site.com/portalprivacidade/s/",
-  "summary": {
-   "reviewCount": 157,
-   "avgScore": 2.904,
-   "dist": {
-    "1": 70,
-    "2": 10,
-    "3": 7,
-    "4": 5,
-    "5": 65
-   },
-   "themes": [
-    {
-     "label": "Slow / glitchy",
-     "count": 3
-    }
-   ],
-   "newest": "2026-12-07T21:59:50Z",
-   "oldest": "2016-06-20T19:07:42Z"
-  },
-  "aiSummary": "Users use the app to purchase, manage, and utilize auto and other insurance services, including online inspections and roadside assistance. Positive reviewers praise the competitive pricing, fast and practical app interface, and helpful customer support. Conversely, negative reviews highlight significant app glitches such as a broken chat interface and failure to load, along with service complaints like rigid payment rules, assistance limits, and unexpected insurance denials. The store rating of roughly 3.3 out of 5 stars aligns with a polarized user base, reflected in the sampled reviews by a split between high five-star ratings and numerous one-star complaints.",
-  "aiSummaryProvider": "gemini:gemini-2.5-flash",
-  "aiSummaryReviews": 12,
-  "presetCategory": "insurance"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.tataaialife",
@@ -587,8 +448,8 @@
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "maxInstalls": null,
-  "score": 4.6496696,
-  "ratingsCount": 119714,
+  "score": 4.6498547,
+  "ratingsCount": 119743,
   "developerEmail": "mobileapp@tataaia.com",
   "icon": "https://play-lh.googleusercontent.com/4puClB5wvLTyglJi0pXYs9DcE5cBATQnN8n7UDmJk2p3bjHUSQFornKuEMDLKGU37TSoCaWVywsRd8vK6wUU",
   "url": "https://play.google.com/store/apps/details?id=com.tataaialife&hl=en&gl=in",
@@ -596,20 +457,21 @@
   "version": "3.2.0",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.tataaia.com/privacy-policy.html",
+  "presetCategory": "insurance",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.248,
+   "avgScore": 4.247,
    "dist": {
-    "1": 256,
+    "1": 257,
     "2": 40,
     "3": 79,
-    "4": 202,
+    "4": 201,
     "5": 1423
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 48
+     "count": 49
     },
     {
      "label": "Support unresponsive",
@@ -620,13 +482,12 @@
      "count": 7
     }
    ],
-   "newest": "2026-12-12T07:10:23Z",
-   "oldest": "2026-02-04T10:37:33Z"
+   "newest": "2026-12-12T15:01:53Z",
+   "oldest": "2026-02-04T10:48:02Z"
   },
   "aiSummary": "Based on the provided review data, the app holds a store rating of 4.6 out of 5 stars with an average of about 4.25 stars across the sampled reviews, though the sample distribution also includes 256 one-star ratings. Users who praise the app highlight its seamless digital experience, simple navigation, transparent transaction processing, ease of policy renewal, reliable claim settlement processes, and the trustworthiness of the brand. Conversely, the main complaints and failure modes center around unresponsive or poor customer service, long delays in resolving requests, misleading policy information during purchase, and technical glitches such as transactions not updating in the app, pending virtual card activation, and UI layout issues like overlapping buttons. Customers primarily use the application to manage their life and health insurance policies, handle premium renewals and transactions, and update their accounts.",
   "aiSummaryProvider": "gemini:gemini-2.5-flash",
-  "aiSummaryReviews": 12,
-  "presetCategory": "insurance"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.tataaig.android",
@@ -636,8 +497,8 @@
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "maxInstalls": null,
-  "score": 4.6186004,
-  "ratingsCount": 54167,
+  "score": 4.6187406,
+  "ratingsCount": 54169,
   "developerEmail": "app@tataaig.com",
   "icon": "https://play-lh.googleusercontent.com/TIeh6lOa9fTSCfLB6a9MIjvy9gYahBv_VzGn5FKkHk4Y8oQKokhH0MC9RnqKvVLFg5vK5Ku4lewhtdclKdc4kg",
   "url": "https://play.google.com/store/apps/details?id=com.tataaig.android&hl=en&gl=in",
@@ -645,6 +506,7 @@
   "version": "4.5.3",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.tataaig.com/privacy-policy",
+  "presetCategory": "insurance",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.208,
@@ -674,8 +536,7 @@
   },
   "aiSummary": "Users who enjoy the app praise its user-friendly interface and the convenience of managing vehicle and health policies, specifically noting the ability to upload documents for claims and access digital certificates like PUCs. Conversely, the most frequent complaints center on unresponsive customer support, technical glitches that prevent policy renewals or account access, and dissatisfaction with the claim settlement process. Users often report feeling misled by policy promises, particularly regarding coverage limitations and unexpected costs during accidents. The app is primarily used by policyholders to handle insurance documentation, renew coverage, and initiate claims, though the significant number of one-star reviews highlights a notable divide in user satisfaction.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "insurance"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.ipru.iciciprulife.customer.release",
@@ -685,8 +546,8 @@
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "maxInstalls": null,
-  "score": 4.6210356,
-  "ratingsCount": 108293,
+  "score": 4.6211233,
+  "ratingsCount": 108299,
   "developerEmail": "lifeline@iciciprulife.com",
   "icon": "https://play-lh.googleusercontent.com/PMIoLEsTfFFbJLWBsAPBGSPulFANc4lW789rJqZfruUMqj5ncjJOYxkRcW9qt9l5wM6wu01EU8r4sGtno9tcHw",
   "url": "https://play.google.com/store/apps/details?id=com.ipru.iciciprulife.customer.release&hl=en&gl=in",
@@ -694,6 +555,7 @@
   "version": "4.0.1",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.iciciprulife.com/privacy-policy.html",
+  "presetCategory": "insurance",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.293,
@@ -723,8 +585,7 @@
   },
   "aiSummary": "Based on the sampled reviews and statistics, the app holds a store rating of 4.62 out of 5 based on over 100,000 ratings, with the fetched sample averaging 4.29 stars and leaning heavily toward positive reviews. Users who praise the app highlight its simple, smooth, and user-friendly interface that conveniently allows them to view policy details, premium payments, application status, and documents in one place. Conversely, the main complaints focus on technical instability, such as the app being down for extended periods, crashing immediately after recent updates, and lacking user-friendliness for finding specific payment reports. Other frequent failure modes include unresponsive customer care, frustrating document resubmission loops, and product limitations like the inability to switch investments in certain ULIPs or link family members' policies. Customers primarily use the application to manage and track their life insurance policies, premium payments, and related documents.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "insurance"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.sbig.insurance",
@@ -734,8 +595,8 @@
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "maxInstalls": null,
-  "score": 4.6192384,
-  "ratingsCount": 9968,
+  "score": 4.6203794,
+  "ratingsCount": 9971,
   "developerEmail": "customer.app@sbigeneral.in",
   "icon": "https://play-lh.googleusercontent.com/_l0C2EhCKi7w7_Soc4srYdAfrQh_Sjo_r470OOfAAuDc4EwD64mTs6B_Q_KxgzeM6ekl-TZjCq0bSYv6T4q6",
   "url": "https://play.google.com/store/apps/details?id=com.sbig.insurance&hl=en&gl=in",
@@ -743,6 +604,7 @@
   "version": "2.1.6",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://mobileapi.sbigeneral.in/webcore/arogya_plus_privacy_policy",
+  "presetCategory": "insurance",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 3.312,
@@ -772,8 +634,7 @@
   },
   "aiSummary": "Based on the provided review data, the store rating is 4.62 out of 5 from nearly 10,000 ratings, but the sampled 2,000 reviews average a much lower 3.31 stars with a polarized distribution showing over a thousand 5-star ratings alongside nearly 750 1-star ratings. Users who praise the app describe a smooth, quick, and user-friendly experience for booking health and two-wheeler policies or finding reliable insurance services. Conversely, the main complaints focus on the app being slow, glitchy, and worst or terrible overall, with specific issues including failed or missing payments, technical errors during policy renewals, inability to add or download policies, and unresponsive customer support. Reviewers commonly use the application to manage health, group mediclaim, and motor or bike insurance policies, while also reporting severe distress over rejected or mismanaged claims and policy data errors.",
   "aiSummaryProvider": "gemini:gemini-2.5-flash",
-  "aiSummaryReviews": 12,
-  "presetCategory": "insurance"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.maxlifeinsurance.www.twa",
@@ -783,8 +644,8 @@
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "maxInstalls": null,
-  "score": 4.7439613,
-  "ratingsCount": 12201,
+  "score": 4.740066,
+  "ratingsCount": 12213,
   "developerEmail": "Helpdesk.homeoffice@axismaxlife.com",
   "icon": "https://play-lh.googleusercontent.com/tm25LA0zBE-B83fkH7qNx9wHvciyH9c2P4Oyjj6gcjBuAwpYNRYATs8tYPmN9D1z5xBb5Vzbw9COTi8NVW1BH5o",
   "url": "https://play.google.com/store/apps/details?id=com.maxlifeinsurance.www.twa&hl=en&gl=in",
@@ -792,6 +653,7 @@
   "version": "2.8.6",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.maxlifeinsurance.com/privacy-policy",
+  "presetCategory": "insurance",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.171,
@@ -821,8 +683,7 @@
   },
   "aiSummary": "Based on the provided review data, users who leave positive feedback praise the smooth, simple, and digital policy-taking process, along with helpful advisors and customer care representatives. Conversely, the most prominent complaints center around an unresponsive and incompetent customer support team that relies on automated replies and lacks easy phone access. Users also report specific technical failures such as non-functioning autopay features, delays in payment updates despite successful transactions, and unresolved policy cancellations and refunds during the freelook period. The app is used by policyholders to manage term plans and investment funds, pay premiums, and handle policy services. Notably, while the store rating is high at 4.7 out of 5 stars with a large majority of five-star reviews, the sampled reviews also capture a significant concentration of one-star ratings complaining of a terrible experience.",
   "aiSummaryProvider": "gemini:gemini-2.5-flash",
-  "aiSummaryReviews": 12,
-  "presetCategory": "insurance"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.rgi.customerapp.live",
@@ -832,8 +693,8 @@
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "maxInstalls": null,
-  "score": 4.2227745,
-  "ratingsCount": 22372,
+  "score": 4.222674,
+  "ratingsCount": 22373,
   "developerEmail": "rgi.gomobile@gmail.com",
   "icon": "https://play-lh.googleusercontent.com/Clb2YIDpNFd4iG2fBFtNADnd8Ktd2LcRpdX6uiQWwKpb9TMeVm44z4sZ4k_esN81RkNanaz_2TZgwoXfcIc65A",
   "url": "https://play.google.com/store/apps/details?id=com.rgi.customerapp.live&hl=en&gl=in",
@@ -841,15 +702,16 @@
   "version": "1.2.0",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.indusindinsurance.com/privacy-policy",
+  "presetCategory": "insurance",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 2.622,
+   "avgScore": 2.619,
    "dist": {
-    "1": 1085,
+    "1": 1086,
     "2": 71,
     "3": 46,
     "4": 112,
-    "5": 686
+    "5": 685
    },
    "themes": [
     {
@@ -865,13 +727,12 @@
      "count": 51
     }
    ],
-   "newest": "2026-12-12T09:06:26Z",
-   "oldest": "2025-02-19T12:50:03Z"
+   "newest": "2026-12-12T12:44:02Z",
+   "oldest": "2025-02-20T13:27:48Z"
   },
   "aiSummary": "Users who leave positive feedback appreciate the good app interface design and helpful assistance with insurance claims after accidents. However, the overall sentiment is sharply divided, reflected in a low sampled average of 2.6 stars driven heavily by over one thousand 1-star ratings. The main complaints focus on claim rejections or discrepancies in payout amounts, frustrating technical glitches during KYC and error screens, and unresponsive customer support. Users frequently rely on the app for managing vehicle insurance claims, processing premium payments, and handling policy cancellations or refunds.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "insurance"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "in.farmguide.farmerapp.central",
@@ -890,6 +751,7 @@
   "version": "4.0.45",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://pmfby.gov.in/privacyPolicy",
+  "presetCategory": "insurance",
   "summary": {
    "reviewCount": 1724,
    "avgScore": 2.434,
@@ -919,79 +781,6 @@
   },
   "aiSummary": "Based on the provided data, the store rating is 3.61 out of 5, but the fetched sample of 1,724 reviews shows a much lower average of 2.43 stars, heavily skewed by a large number of one-star ratings. Users who leave positive or mixed feedback mention that the app works well at times and note successful updates for verifying details like UID, bank info, and fields, though they also request additional features like survey numbers and policy status tracking. The primary complaints focus on severe technical issues, such as slow or glitchy performance, error messages, login problems with OTP, and the inability to upload crop loss photos and videos. Farmers also report a lack of transparency in claim processing and tracking, unresponsiveness regarding crop loss claims, and serious profile mix-ups involving mobile numbers and Aadhaar IDs.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "insurance"
- },
- {
-  "appId": "fr.maif.digital.maifetmoi",
-  "name": "MAIF - Assurances auto, maison",
-  "state": null,
-  "category": "Insurance",
-  "installs": "1,000,000+",
-  "minInstalls": 1000000,
-  "maxInstalls": null,
-  "score": null,
-  "ratingsCount": null,
-  "developerEmail": "assistance-applimobile@maif.fr",
-  "icon": "https://play-lh.googleusercontent.com/DrfiWhbngC8qx0fw0n9AO7wSlCtJhJUGHsrWnsr9xsR1MUqL7Iax6lTrDfAEijXDtInzYi43ygfWyyzebia_",
-  "url": "https://play.google.com/store/apps/details?id=fr.maif.digital.maifetmoi&hl=en&gl=in",
-  "updated": "2026-12-09T15:41:30Z",
-  "version": "11.45.2",
-  "contentRating": "Rated for 3+",
-  "privacyPolicy": "https://content.maif.fr/sites/site-content/public/applicationmobile/application-maif-donnees-personnelles-contenufull-v4.html",
-  "summary": {
-   "reviewCount": 16,
-   "avgScore": 2.875,
-   "dist": {
-    "1": 6,
-    "2": 2,
-    "3": 1,
-    "4": 2,
-    "5": 5
-   },
-   "themes": [],
-   "newest": "2026-05-12T23:20:34Z",
-   "oldest": "2017-09-19T20:29:38Z"
-  },
-  "aiSummary": "Users are divided on the MAIF application, resulting in a polarized average rating of 2.875 stars. Those who appreciate the app find it useful, straightforward, and complete for tasks like accessing documents or declaring claims, and they value the quality of the insurance service itself. Conversely, many users report significant technical frustrations, including frequent disconnections, unreliable biometric authentication, and navigation issues. A recurring complaint involves the transition from the Nestor app to MAIF Budget, which users describe as a poor experience, alongside difficulties with bank account synchronization and restrictive login requirements. Additionally, some users note functional limitations regarding international phone number formats and restricted access for secondary policyholders.",
-  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 11,
-  "presetCategory": "insurance"
- },
- {
-  "appId": "com.shtrafua.android.shtrafua",
-  "name": "Traffic Tickets UA - Insurance",
-  "state": null,
-  "category": "Insurance",
-  "installs": "1,000,000+",
-  "minInstalls": 1000000,
-  "maxInstalls": null,
-  "score": null,
-  "ratingsCount": null,
-  "developerEmail": "shtrafua@gmail.com",
-  "icon": "https://play-lh.googleusercontent.com/snm1kQlQD2V1QAgztkv14lnQAhc-p0ZTbiIKOYH1pn9U9UeVkfkFqSDyZB4U0kaeWoMTDqOp8yKgbqHVbh2D",
-  "url": "https://play.google.com/store/apps/details?id=com.shtrafua.android.shtrafua&hl=en&gl=in",
-  "updated": "2026-11-30T11:52:08Z",
-  "version": "8.0.1",
-  "contentRating": "Rated for 3+",
-  "privacyPolicy": "https://shtrafua.com/ugoda-koristuvacha#Privacy",
-  "summary": {
-   "reviewCount": 110,
-   "avgScore": 3.391,
-   "dist": {
-    "1": 29,
-    "2": 8,
-    "3": 14,
-    "4": 9,
-    "5": 50
-   },
-   "themes": [],
-   "newest": "2026-11-19T19:43:04Z",
-   "oldest": "2017-01-05T13:59:52Z"
-  },
-  "aiSummary": "Users generally appreciate the app for its ability to notify them of traffic fines and debts, as well as the convenience of purchasing insurance policies directly through the interface. However, the app receives mixed feedback, reflected in its 3.39-star average, due to frequent complaints about inaccurate fine reporting, missing details regarding traffic violations, and the inability to automatically sync insurance data. Many users expressed frustration with aggressive, persistent notifications regarding insurance purchases and technical issues like the inability to delete old reminders or save payment card details. Overall, the app is used by drivers to manage vehicle-related obligations, though its reliability in tracking fines and managing insurance documentation remains a significant point of contention.",
-  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "insurance"
+  "aiSummaryReviews": 12
  }
 ]

@@ -177,6 +177,22 @@
     {
       "appId": "com.lcode.ucoupi",
       "category": "bank"
+    },
+    {
+      "appId": "com.sbi.upi",
+      "category": "bank"
+    },
+    {
+      "appId": "com.bankofbaroda.upi",
+      "category": "bank"
+    },
+    {
+      "appId": "com.mgs.pnbupi",
+      "category": "bank"
+    },
+    {
+      "appId": "com.lcode.ucopay",
+      "category": "bank"
     }
   ]
 }

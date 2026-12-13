@@ -1,6 +1,6 @@
 {
  "instance": "CashlessConsumer",
- "uniqueAppCount": 165,
+ "uniqueAppCount": 209,
  "dashboards": [
   {
    "id": "erupee",
@@ -65,18 +65,18 @@
    "appCount": 6,
    "reviewCount": 12000,
    "failures": 0,
-   "newestReviewDate": "2026-12-12T12:14:08Z",
+   "newestReviewDate": "2026-12-12T14:40:58Z",
    "summary": {
     "appCount": 6,
     "reviewCount": 12000,
-    "totalRatings": 549827,
+    "totalRatings": 549878,
     "weightedScore": 4.374,
     "dist": {
-     "1": 3665,
+     "1": 3668,
      "2": 320,
-     "3": 375,
-     "4": 777,
-     "5": 6863
+     "3": 374,
+     "4": 776,
+     "5": 6862
     },
     "themes": [
      {
@@ -100,8 +100,59 @@
       "count": 57
      }
     ],
-    "newest": "2026-12-12T12:14:08Z",
+    "newest": "2026-12-12T14:40:58Z",
     "oldest": "2021-09-23T12:40:34Z"
+   }
+  },
+  {
+   "id": "banking",
+   "title": "Banking",
+   "subtitle": "What customers say about India's big bank apps",
+   "data": "data/banking-apps.json",
+   "appsData": "data/banking-apps.json",
+   "parquetDir": "data/banking",
+   "preset": "config/presets/banking.json",
+   "source": "scraper",
+   "appCount": 45,
+   "reviewCount": 84249,
+   "failures": 0,
+   "newestReviewDate": "2026-12-12T15:19:58Z",
+   "summary": {
+    "appCount": 45,
+    "reviewCount": 84249,
+    "totalRatings": 19931161,
+    "weightedScore": 4.442,
+    "dist": {
+     "1": 27124,
+     "2": 2678,
+     "3": 2800,
+     "4": 5688,
+     "5": 45959
+    },
+    "themes": [
+     {
+      "label": "Worst / terrible",
+      "count": 5623
+     },
+     {
+      "label": "Slow / glitchy",
+      "count": 2529
+     },
+     {
+      "label": "Support unresponsive",
+      "count": 2046
+     },
+     {
+      "label": "Blocked / locked wallet",
+      "count": 652
+     },
+     {
+      "label": "Money stuck",
+      "count": 375
+     }
+    ],
+    "newest": "2026-12-12T15:19:58Z",
+    "oldest": "2017-04-13T14:34:46Z"
    }
   },
   {
@@ -113,45 +164,45 @@
    "parquetDir": "data/upi",
    "preset": "config/presets/upi.json",
    "source": "scraper",
-   "appCount": 44,
-   "reviewCount": 85915,
+   "appCount": 48,
+   "reviewCount": 93743,
    "failures": 0,
-   "newestReviewDate": "2026-12-12T12:34:49Z",
+   "newestReviewDate": "2026-12-12T15:19:16Z",
    "summary": {
-    "appCount": 44,
-    "reviewCount": 85915,
-    "totalRatings": 108387595,
-    "weightedScore": 4.57,
+    "appCount": 48,
+    "reviewCount": 93743,
+    "totalRatings": 108971689,
+    "weightedScore": 4.567,
     "dist": {
-     "1": 21350,
-     "2": 2012,
-     "3": 2630,
-     "4": 5613,
-     "5": 54310
+     "1": 25299,
+     "2": 2335,
+     "3": 2934,
+     "4": 6035,
+     "5": 57140
     },
     "themes": [
      {
       "label": "Worst / terrible",
-      "count": 3327
+      "count": 3832
      },
      {
       "label": "Support unresponsive",
-      "count": 2571
+      "count": 2677
      },
      {
       "label": "Slow / glitchy",
-      "count": 1220
+      "count": 1418
      },
      {
       "label": "Blocked / locked wallet",
-      "count": 510
+      "count": 567
      },
      {
-      "label": "Debited, not credited",
-      "count": 406
+      "label": "Uninstalled",
+      "count": 466
      }
     ],
-    "newest": "2026-12-12T12:34:49Z",
+    "newest": "2026-12-12T15:19:16Z",
     "oldest": "2016-08-29T16:43:06Z"
    }
   },
@@ -216,44 +267,44 @@
    "preset": "config/presets/investment.json",
    "source": "scraper",
    "appCount": 50,
-   "reviewCount": 95645,
+   "reviewCount": 97399,
    "failures": 0,
-   "newestReviewDate": "2026-12-12T12:36:40Z",
+   "newestReviewDate": "2026-12-12T15:20:06Z",
    "summary": {
     "appCount": 50,
-    "reviewCount": 95645,
-    "totalRatings": 12764347,
-    "weightedScore": 4.499,
+    "reviewCount": 97399,
+    "totalRatings": 10768760,
+    "weightedScore": 4.485,
     "dist": {
-     "1": 18927,
-     "2": 3443,
-     "3": 4264,
-     "4": 8902,
-     "5": 60109
+     "1": 18969,
+     "2": 3006,
+     "3": 3735,
+     "4": 8022,
+     "5": 63667
     },
     "themes": [
      {
       "label": "Worst / terrible",
-      "count": 2580
+      "count": 2995
      },
      {
       "label": "Slow / glitchy",
-      "count": 1775
+      "count": 1701
      },
      {
       "label": "Support unresponsive",
-      "count": 1270
-     },
-     {
-      "label": "Uninstalled",
-      "count": 374
+      "count": 1416
      },
      {
       "label": "Money stuck",
-      "count": 278
+      "count": 294
+     },
+     {
+      "label": "Uninstalled",
+      "count": 260
      }
     ],
-    "newest": "2026-12-12T12:36:40Z",
+    "newest": "2026-12-12T15:20:06Z",
     "oldest": "2020-12-28T08:02:40Z"
    }
   },
@@ -266,46 +317,46 @@
    "parquetDir": "data/insurance",
    "preset": "config/presets/insurance.json",
    "source": "scraper",
-   "appCount": 21,
-   "reviewCount": 36007,
+   "appCount": 16,
+   "reviewCount": 31724,
    "failures": 0,
-   "newestReviewDate": "2026-12-12T12:37:30Z",
+   "newestReviewDate": "2026-12-12T15:20:30Z",
    "summary": {
-    "appCount": 21,
-    "reviewCount": 36007,
-    "totalRatings": 10824619,
-    "weightedScore": 4.507,
+    "appCount": 16,
+    "reviewCount": 31724,
+    "totalRatings": 9937899,
+    "weightedScore": 4.515,
     "dist": {
-     "1": 8975,
-     "2": 733,
-     "3": 984,
-     "4": 2775,
-     "5": 22540
+     "1": 8527,
+     "2": 666,
+     "3": 843,
+     "4": 2354,
+     "5": 19334
     },
     "themes": [
      {
       "label": "Worst / terrible",
-      "count": 1660
+      "count": 1641
      },
      {
       "label": "Support unresponsive",
-      "count": 1069
+      "count": 1056
      },
      {
       "label": "Slow / glitchy",
-      "count": 419
+      "count": 415
      },
      {
       "label": "Debited, not credited",
-      "count": 176
+      "count": 174
      },
      {
       "label": "Money stuck",
       "count": 70
      }
     ],
-    "newest": "2026-12-12T12:37:30Z",
-    "oldest": "2016-06-20T19:07:42Z"
+    "newest": "2026-12-12T15:20:30Z",
+    "oldest": "2019-01-02T07:01:14Z"
    }
   }
  ]

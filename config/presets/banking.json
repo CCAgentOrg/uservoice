@@ -1,0 +1,186 @@
+{
+  "_comment": "UserVoice preset: Banking \u2014 top 50 large Indian bank apps (>=1M installs, banking-apps-india inventory, excluding passbook/OTP/lite duplicates and apps already in themed lists). Source=scraper so --all-reviews paginates past the deployed gplayapi 500/app ceiling.",
+  "source": "scraper",
+  "apps": [
+    {
+      "appId": "com.sbi.lotusintouch",
+      "category": "bank"
+    },
+    {
+      "appId": "com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge",
+      "category": "bank"
+    },
+    {
+      "appId": "com.canarabank.mobility",
+      "category": "bank"
+    },
+    {
+      "appId": "com.bankofbaroda.mconnect",
+      "category": "bank"
+    },
+    {
+      "appId": "com.infrasoft.uboi",
+      "category": "bank"
+    },
+    {
+      "appId": "com.idfcfirstbank.optimus",
+      "category": "bank"
+    },
+    {
+      "appId": "com.lcode.ucomobilebanking",
+      "category": "bank"
+    },
+    {
+      "appId": "com.hdfcbank.android.now",
+      "category": "bank"
+    },
+    {
+      "appId": "com.ge.capital.konysbiapp",
+      "category": "bank"
+    },
+    {
+      "appId": "com.indusind.indie",
+      "category": "bank"
+    },
+    {
+      "appId": "com.rbl.rblmycard",
+      "category": "bank"
+    },
+    {
+      "appId": "com.fedmobile",
+      "category": "bank"
+    },
+    {
+      "appId": "com.dbs.in.digitalbank",
+      "category": "bank"
+    },
+    {
+      "appId": "com.iexceed.ib.digitalbankingprod",
+      "category": "bank"
+    },
+    {
+      "appId": "com.sbi.sbiquick",
+      "category": "bank"
+    },
+    {
+      "appId": "com.finopaymentbank.mobile",
+      "category": "bank"
+    },
+    {
+      "appId": "com.boi.ua.android",
+      "category": "bank"
+    },
+    {
+      "appId": "src.com.dop",
+      "category": "bank"
+    },
+    {
+      "appId": "com.kotak.bank.mobile",
+      "category": "bank"
+    },
+    {
+      "appId": "in.irisbyyes.app",
+      "category": "bank"
+    },
+    {
+      "appId": "com.centralbank.retail.omni",
+      "category": "bank"
+    },
+    {
+      "appId": "com.rblbank.mobank",
+      "category": "bank"
+    },
+    {
+      "appId": "com.ausmallfinancebank.amb",
+      "category": "bank"
+    },
+    {
+      "appId": "com.SIBMobile",
+      "category": "bank"
+    },
+    {
+      "appId": "com.iob.iobconnect",
+      "category": "bank"
+    },
+    {
+      "appId": "com.bandhan.mBandhan",
+      "category": "bank"
+    },
+    {
+      "appId": "com.lcode.jkbmpay",
+      "category": "bank"
+    },
+    {
+      "appId": "com.ujjivanbank.voice",
+      "category": "bank"
+    },
+    {
+      "appId": "com.nsdlpb.jiffy",
+      "category": "bank"
+    },
+    {
+      "appId": "com.icicibank.pockets",
+      "category": "bank"
+    },
+    {
+      "appId": "com.lcode.kblmbank",
+      "category": "bank"
+    },
+    {
+      "appId": "com.janabank.mtc",
+      "category": "bank"
+    },
+    {
+      "appId": "com.dcb",
+      "category": "bank"
+    },
+    {
+      "appId": "com.equitas.elevate",
+      "category": "bank"
+    },
+    {
+      "appId": "in.hsbc.hsbcindia",
+      "category": "bank"
+    },
+    {
+      "appId": "air.app.scb.breeze.android.main.in.prod",
+      "category": "bank"
+    },
+    {
+      "appId": "com.psb.omniretail",
+      "category": "bank"
+    },
+    {
+      "appId": "com.iexceed.appzillon.ippbMB",
+      "category": "bank"
+    },
+    {
+      "appId": "com.apbl.merchant",
+      "category": "bank"
+    },
+    {
+      "appId": "com.sbi.pensionseva",
+      "category": "bank"
+    },
+    {
+      "appId": "com.finwizard.minvest",
+      "category": "bank"
+    },
+    {
+      "appId": "com.canarabank.candimerchant",
+      "category": "bank"
+    },
+    {
+      "appId": "com.uboi.user.sarasubi",
+      "category": "bank"
+    },
+    {
+      "appId": "com.ubi.parivar",
+      "category": "bank"
+    },
+    {
+      "appId": "com.bom.lifestylebanking",
+      "category": "bank"
+    }
+  ]
+}

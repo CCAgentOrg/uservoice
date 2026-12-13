@@ -15,13 +15,15 @@ and roadmap.
 > - **CashlessConsumer instance** (`config/instance.json`, deployed on
 >   GitHub Pages) — one site, multiple discrete fintech lists (top 50 apps
 >   per theme by installs, from the banking-apps-india inventory):
->   - **eRupee Voice** (`config/presets/erupee.json`) — 24 CBDC apps in
+>   - **eRupee** (`config/presets/erupee.json`) — 24 CBDC apps in
 >     India (retail / merchant / loan).
->   - **AePS Voice** (`config/presets/aeps.json`) — BHIM Aadhaar (AePS)
+>   - **AePS** (`config/presets/aeps.json`) — BHIM Aadhaar (AePS)
 >     apps (bank merchant + agent apps), top 48 by installs.
->   - **UPI Voice** (`config/presets/upi.json`), **Lending Voice**
->     (`config/presets/lending.json`), **Investment Voice**
->     (`config/presets/investment.json`), **Insurance Voice**
+>   - **Banking** (`config/presets/banking.json`) — large Indian bank apps
+>     (PSU/private/SFB/payment/rural banks), top 50 by installs.
+>   - **UPI** (`config/presets/upi.json`), **Lending**
+>     (`config/presets/lending.json`), **Investment**
+>     (`config/presets/investment.json`), **Insurance**
 >     (`config/presets/insurance.json`) — top 50 per theme.
 >
 > Or skip the manual steps: the dashboard's **Demo instances** panel has a
@@ -196,7 +198,7 @@ rebuilds the site.
 scripts/publish.sh
 
 # Refresh data and republish the active demo:
-scripts/publish.sh --fetch --title "eRupee Voice"
+scripts/publish.sh --fetch --title "eRupee"
 
 # Explicit target / overrides:
 scripts/publish.sh CCAgentOrg/uservoice --fetch
@@ -215,7 +217,7 @@ themes → verbatim quality-ranked review quotes → outro. Demo identity is
 passed in (`--title`/`--subtitle`/`--site-line`), never hardcoded.
 
 ```sh
-python3 scripts/make_video.py --title "eRupee Voice" \
+python3 scripts/make_video.py --title "eRupee" \
   --subtitle "What India says about its CBDC apps" \
   --site-line "ccagentorg.github.io/uservoice" \
   --out video-projects/erupee-voice
@@ -232,7 +234,7 @@ with crossfades, loudness-normalised, and faded in/out:
 ```sh
 # --music takes any generated bed (wav/mp3); the committed extended bed
 # re-renders the shipped film as-is:
-python3 scripts/make_video.py --title "eRupee Voice" \
+python3 scripts/make_video.py --title "eRupee" \
   --music video-projects/erupee-voice/assets/bgm/music-bed.mp3 \
   --out video-projects/erupee-voice --render
 ```

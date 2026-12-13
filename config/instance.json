@@ -22,6 +22,15 @@
       "parquetDir": "data/aeps"
     },
     {
+      "id": "banking",
+      "title": "Banking",
+      "subtitle": "What customers say about India's big bank apps",
+      "preset": "config/presets/banking.json",
+      "appsData": "data/banking-apps.json",
+      "parquetDir": "data/banking",
+      "maxReviewsPerApp": 2000
+    },
+    {
       "id": "upi",
       "title": "UPI",
       "subtitle": "What India says about its UPI apps",

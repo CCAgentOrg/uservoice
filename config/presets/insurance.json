@@ -7,10 +7,6 @@
       "category": "insurance"
     },
     {
-      "appId": "com.vehicle.rto.vahan.status.information.register",
-      "category": "insurance"
-    },
-    {
       "appId": "com.acko.android",
       "category": "insurance"
     },
@@ -31,10 +27,6 @@
       "category": "insurance"
     },
     {
-      "appId": "info.vehicle.rto.car",
-      "category": "insurance"
-    },
-    {
       "appId": "in.mintpro",
       "category": "insurance"
     },
@@ -44,10 +36,6 @@
     },
     {
       "appId": "com.moneytap.bnpl.app",
-      "category": "insurance"
-    },
-    {
-      "appId": "br.com.youse",
       "category": "insurance"
     },
     {
@@ -76,14 +64,6 @@
     },
     {
       "appId": "in.farmguide.farmerapp.central",
-      "category": "insurance"
-    },
-    {
-      "appId": "fr.maif.digital.maifetmoi",
-      "category": "insurance"
-    },
-    {
-      "appId": "com.shtrafua.android.shtrafua",
       "category": "insurance"
     }
   ]

@@ -7,8 +7,8 @@
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "maxInstalls": null,
-  "score": 4.2088943,
-  "ratingsCount": 101111,
+  "score": 4.207966,
+  "ratingsCount": 101157,
   "developerEmail": "aadhaar-app.support@uidai.net.in",
   "icon": "https://play-lh.googleusercontent.com/exHzb_IAERW025aVyAOysLGdKwC5cnB--O5P1y9sbXMx9v0Utcyd3jCjpkqMiLwxayd1a3EzyrXlBunD7x0oYw",
   "url": "https://play.google.com/store/apps/details?id=in.gov.uidai.pehchaan&hl=en&gl=in",
@@ -16,15 +16,16 @@
   "version": "1.5.8",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://uidai.gov.in/en/website-policies#privacy-policy",
+  "presetCategory": "agent",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 3.513,
+   "avgScore": 3.509,
    "dist": {
-    "1": 614,
+    "1": 617,
     "2": 81,
-    "3": 67,
-    "4": 141,
-    "5": 1097
+    "3": 66,
+    "4": 140,
+    "5": 1096
    },
    "themes": [
     {
@@ -40,13 +41,12 @@
      "count": 25
     }
    ],
-   "newest": "2026-12-12T12:14:08Z",
-   "oldest": "2026-10-30T15:36:47Z"
+   "newest": "2026-12-12T14:16:16Z",
+   "oldest": "2026-10-31T01:46:14Z"
   },
   "aiSummary": "Users who have a positive experience praise the app as a convenient, user-friendly platform for managing digital identity, updating contact details, and verifying credentials. However, the app suffers from a polarized rating distribution, with a significant number of one-star reviews citing technical failures such as security violation errors, login issues, and persistent OTP verification problems. Many users express frustration over the inability to perform essential updates, like changing mobile numbers or correcting personal data, often forcing them to visit physical service centers instead. A recurring theme involves users struggling with the transition from the older mAadhar app, reporting issues like lost profiles, payment errors, and repetitive data syncing requirements.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "agent"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.bnb.paynearby",
@@ -56,8 +56,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.4602284,
-  "ratingsCount": 250205,
+  "score": 4.460272,
+  "ratingsCount": 250206,
   "developerEmail": "customercare@paynearby.in",
   "icon": "https://play-lh.googleusercontent.com/_mvkG6kXhJC7i9x-_PfhOHjcd_hTbwOvdaRrxhHhfs8RrcrgaB5DmVGir6P1ZafBsO0RB7ICvNoy3scxMIKd",
   "url": "https://play.google.com/store/apps/details?id=com.bnb.paynearby&hl=en&gl=in",
@@ -65,6 +65,7 @@
   "version": "7.8.1",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://cdn.paynearby.in/privacy-policy/retailer",
+  "presetCategory": "agent",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.205,
@@ -94,8 +95,7 @@
   },
   "aiSummary": "Users primarily utilize PayNearby as a digital banking and financial service platform for their shops, with positive reviews highlighting the app as a secure, easy-to-use, and efficient tool for managing transactions. However, the platform faces significant criticism regarding unresponsive customer support, transaction failures, and delays in service activation. A notable recurring complaint involves the mandatory SIM card verification, which prevents users on Wi-Fi-only devices from accessing the service. While the overall rating remains high, the review distribution shows a polarized experience, with a substantial number of one-star ratings centered on unresolved financial issues and technical glitches.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "agent"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "in.spicemudra",
@@ -105,24 +105,25 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 4.490568,
-  "ratingsCount": 168212,
+  "score": 4.490806,
+  "ratingsCount": 168213,
   "developerEmail": "customercare@spicemoney.com",
   "icon": "https://play-lh.googleusercontent.com/4eIfJJHFWr4ZwyjhTZ_HgCfHXr9AyOmW3StRphBcgXT4O604Ze5INpSF8ZxeTki0o-gOEgOYpdnC12m9u7dYTA",
   "url": "https://play.google.com/store/apps/details?id=in.spicemudra&hl=en&gl=in",
-  "updated": "2026-12-11T17:05:36Z",
-  "version": "6.6.74",
+  "updated": "2026-12-13T11:41:01Z",
+  "version": "6.6.76",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://b2b.spicemoney.com/main/html/cr/prvPol.html",
+  "presetCategory": "agent",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.329,
+   "avgScore": 4.331,
    "dist": {
-    "1": 238,
+    "1": 237,
     "2": 34,
     "3": 62,
     "4": 164,
-    "5": 1502
+    "5": 1503
    },
    "themes": [
     {
@@ -138,13 +139,12 @@
      "count": 8
     }
    ],
-   "newest": "2026-12-12T12:02:55Z",
+   "newest": "2026-12-12T14:40:58Z",
    "oldest": "2026-03-18T12:31:27Z"
   },
   "aiSummary": "Users primarily praise the app for its ability to generate income through services like AEPS, money transfers, and account opening. However, the experience is marred by a significant number of negative reviews, with the most frequent complaint being unresponsive or ineffective customer support. Users often report frustration over blocked accounts, unexplained ID suspensions, and technical errors such as invalid geo-codes or failed transactions. The app is used by retailers who rely on it for daily business operations, and while many provide high ratings, the notable volume of one-star reviews highlights deep dissatisfaction with the company's resolution processes.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "agent"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.services.relipay",
@@ -154,8 +154,8 @@
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "maxInstalls": null,
-  "score": 4.1739545,
-  "ratingsCount": 10545,
+  "score": 4.1709404,
+  "ratingsCount": 10546,
   "developerEmail": "info@rnfiservices.com",
   "icon": "https://play-lh.googleusercontent.com/XVtxAg8k0W1bDSim2Os0tv8Kguhlfwt_-059Yu9tgO5o3NHJH3sGVsiPIOSHQGM4N6GKGgYLhsIcReZkWkp3SQ",
   "url": "https://play.google.com/store/apps/details?id=com.services.relipay&hl=en&gl=in",
@@ -163,6 +163,7 @@
   "version": "7.9.6",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://partner.rnfi.in/privacy.html",
+  "presetCategory": "agent",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 3.542,
@@ -192,8 +193,7 @@
   },
   "aiSummary": "Users who view the app favorably appreciate the platform's growth, the inclusion of UPI withdrawal services, and the support provided by some distributors and area managers. However, the app suffers from a polarized rating distribution, with a significant number of one-star reviews highlighting severe dissatisfaction. The primary complaints focus on unresponsive customer support, aggressive sales tactics regarding unwanted subscription plans, and issues with money being debited without being credited. Users, who appear to be retailers or agents, also suggest that the transaction history interface needs improvement to be more user-friendly.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "agent"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.payworld.phoneapp",
@@ -212,6 +212,7 @@
   "version": "5.56.046",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.payworldindia.com/privacy-policy.html",
+  "presetCategory": "agent",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 3.909,
@@ -241,8 +242,7 @@
   },
   "aiSummary": "Users who enjoy the app appreciate its user-friendly interface and the convenience of accessing services like bill payments and mobile recharges on the go. However, the app suffers from a polarized rating distribution, with a significant number of one-star reviews highlighting severe dissatisfaction. The primary complaints focus on unresponsive customer support, issues with wallet funds not activating services, and technical glitches related to AEPS and IRCTC bookings. Many users appear to be small business owners or agents who rely on the platform for professional services, and they frequently report frustration over lost money, deactivated accounts, and uncompetitive pricing for flight tickets compared to other providers.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "agent"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.aebas.aebas_client",
@@ -252,8 +252,8 @@
   "installs": "1,000,000+",
   "minInstalls": 1000000,
   "maxInstalls": null,
-  "score": 2.8452594,
-  "ratingsCount": 10570,
+  "score": 2.8455358,
+  "ratingsCount": 10572,
   "developerEmail": "bas.admn@nic.in",
   "icon": "https://play-lh.googleusercontent.com/kovldIpi-x-dslhZTfLsdwJP-ESxdXza3O_mDS7evJ0_kKlmtV752MY34NqnfYoNP0QD0C-RkEWTA8NHDpTo",
   "url": "https://play.google.com/store/apps/details?id=com.aebas.aebas_client&hl=en&gl=in",
@@ -261,15 +261,16 @@
   "version": "10.0791",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://jeevanpramaan.gov.in/attendancepp/",
+  "presetCategory": "agent",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 1.928,
+   "avgScore": 1.926,
    "dist": {
-    "1": 1427,
+    "1": 1428,
     "2": 79,
     "3": 70,
     "4": 59,
-    "5": 365
+    "5": 364
    },
    "themes": [
     {
@@ -285,12 +286,11 @@
      "count": 62
     }
    ],
-   "newest": "2026-12-12T10:38:13Z",
-   "oldest": "2026-07-14T05:20:04Z"
+   "newest": "2026-12-12T14:21:17Z",
+   "oldest": "2026-07-14T11:29:17Z"
   },
   "aiSummary": "Users primarily rely on the AadhaarBAS app to mark their daily work attendance, but the experience is overwhelmingly negative, as evidenced by a low average rating of 1.928 stars in the sampled reviews. The most frequent complaints involve persistent technical errors, such as Error Code 330, failure to detect GPS locations, and recurring messages falsely claiming the app was not downloaded from an authentic source. Users report that the app is unreliable, frequently stops working after updates, and requires complex troubleshooting or reinstallation to function. While some users manage to use the app for government or institutional attendance tracking, many others find it too glitchy and unstable for consistent daily use.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "agent"
+  "aiSummaryReviews": 12
  }
 ]
