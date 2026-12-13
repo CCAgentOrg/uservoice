@@ -1,7 +1,8 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 import { Play, Pause, SkipBack, SkipForward, Shuffle, Star, Quote } from "lucide-react";
-import { Link } from "react-router-dom";
-import { DATA_URL, theme } from "../config";
+import { Link, useSearchParams } from "react-router-dom";
+import { theme } from "../config";
+import { fetchApps, fetchManifest, pickDashboard } from "../data";
 
 const MIN_REVIEW_LENGTH = 20;
 const ROTATE_INTERVAL_MS = 12000;
@@ -43,7 +44,7 @@ function buildCommentPool(apps) {
   return all;
 }
 
-function ReviewCard({ review, fade, onPrev, onNext, onPause, paused, total, idx, onShuffle }) {
+function ReviewCard({ review, fade, onPrev, onNext, onPause, paused, total, idx, onShuffle, backTo = "/dashboard" }) {
   const stars = Math.round(review.score);
   const dateStr = review.date ? new Date(review.date).toLocaleDateString("en-IN", { year: "numeric", month: "short", day: "numeric" }) : "";
   return (
@@ -53,7 +54,7 @@ function ReviewCard({ review, fade, onPrev, onNext, onPause, paused, total, idx,
         opacity: fade ? 0 : 1, transition: `opacity ${TRANSITION_DURATION}ms ease-in-out`, color: theme.fg
       }}>
       <div className="w-full max-w-3xl flex items-center justify-between mb-8">
-        <Link to="/dashboard" className="text-xs hover:underline" style={{ color: theme.muted }}>← App Dashboard</Link>
+        <Link to={backTo} className="text-xs hover:underline" style={{ color: theme.muted }}>← App Dashboard</Link>
         <span className="text-xs font-mono" style={{ color: theme.muted }}>{idx + 1} / {total}</span>
       </div>
 
@@ -120,17 +121,26 @@ export default function Reviews() {
     timerRef.current = setInterval(() => rotate(1), ROTATE_INTERVAL_MS);
   }, [paused]);
 
+  // Same dashboard selection as the directory page: ?list=<id> picks a
+  // dashboard from the instance manifest (legacy single-file fallback).
+  const [searchParams] = useSearchParams();
+  const listId = searchParams.get("list");
   useEffect(() => {
-    fetch(DATA_URL)
-      .then(r => r.json())
-      .then(data => {
+    let alive = true;
+    (async () => {
+      try {
+        const manifest = await fetchManifest();
+        const entry = pickDashboard(manifest, listId);
+        const data = await fetchApps(entry);
+        if (!alive) return;
         const p = buildCommentPool(data);
         setPool(p);
         poolRef.current = p;
-        setLoading(false);
-      })
-      .catch(() => setLoading(false));
-  }, []);
+      } catch { /* fall through to empty state */ }
+      if (alive) setLoading(false);
+    })();
+    return () => { alive = false; };
+  }, [listId]);
 
   // Start timer whenever paused or pool changes
   useEffect(() => {
@@ -204,6 +214,7 @@ export default function Reviews() {
       onPrev={() => rotate(-1)} onNext={() => rotate(1)}
       onPause={togglePause} paused={paused}
       total={pool.length} idx={currentIdx} onShuffle={shuffle}
+      backTo={`/dashboard${listId ? `?list=${listId}` : ""}`}
     />
   );
 }

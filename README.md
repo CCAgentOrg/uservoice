@@ -12,11 +12,14 @@ and roadmap.
 > `config/presets/` + a title from env. Nothing demo-specific is hardcoded
 > in `src/`. Shipped demos:
 >
-> - **eRupee Voice** (`config/presets/erupee.json`, currently active in
->   `config/apps.json`) — CashlessConsumer advocacy dashboard over 24 CBDC
->   apps in India (retail / merchant / loan), data via gplayapi.
+> - **CashlessConsumer instance** (`config/instance.json`, deployed on
+>   GitHub Pages) — one site, multiple dashboards with an in-page selector:
+>   - **eRupee Voice** (`config/presets/erupee.json`) — 24 CBDC apps in
+>     India (retail / merchant / loan), data via gplayapi.
+>   - **AePS Voice** (`config/presets/aeps.json`) — the 6 bank-issued
+>     BHIM Aadhaar (AePS) merchant apps, data via gplayapi.
 > - **AgriStack Farmers' Voice** (`config/presets/agristack.json`) — the
->   original 26-app sample this engine was split out of.
+>   original 26-app sample this engine was split out of (single-preset demo).
 >
 > Or skip the manual steps: the dashboard's **Demo instances** panel has a
 > 1-click **Copy prompt** button per demo — paste it into your agent and it
@@ -34,7 +37,8 @@ bun run lint
 Pages: `#/dashboard` (app directory, incl. demo-instance prompts) and
 `#/reviews` (review rotator). Hash routing is used so the built site works
 from any static sub-path (e.g. GitHub Pages project sites) without server
-rewrites.
+rewrites. On a multi-dashboard instance the directory page shows a
+dashboard selector; the selection travels as `?list=<id>`.
 
 ## Use it for your own apps (or switch demos)
 
@@ -67,19 +71,46 @@ Fetch fresh data:
 ```sh
 pip install google-play-scraper   # only needed for the scraper backend
 python3 scripts/fetch_reviews.py            # → public/apps.json
-python3 scripts/fetch_reviews.py --help     # options: --count, --lang, --country,
-                                            #   --only <appId>, --source, --base-url
+python3 scripts/fetch_reviews.py --help     # options: --count, --all-reviews,
+                                            #   --max-reviews-per-app, --instance,
+                                            #   --lang, --country, --only <appId>,
+                                            #   --source, --base-url
 ```
 
 Both backends write the identical schema below; swapping `source` never
 requires UI changes. Rebuild/redeploy: `bun run build`.
+
+Review volume: `--count N` (default 200) per app, honoured by both
+backends. `--all-reviews` paginates to exhaustion — gplayapi via its
+streaming export endpoint where deployed (10k/app cap), else `num=500`
+token pages (older deployments cap at one 500-review page/app); scraper
+via continuation tokens. `--max-reviews-per-app N` caps an all-reviews run.
+
+### Multiple dashboards in one instance
+
+An *instance* (e.g. CashlessConsumer) hosts several dashboard lists/views
+in one deployment. Declare them in `config/instance.json` (preset + data
+file + title/subtitle per dashboard), then fetch everything at once:
+
+```sh
+python3 scripts/fetch_reviews.py --instance config/instance.json --all-reviews
+# → public/dashboards.json (manifest) + public/data/<id>.json per dashboard
+#   + public/apps.json mirrored from the first dashboard (legacy compat)
+```
+
+The site reads the manifest, shows a dashboard selector, and carries the
+selection in `?list=<id>` (directory → rotator links preserve it). Without
+a manifest it falls back to the single `apps.json`/`VITE_DATA_URL` file,
+so single-preset deploys are unchanged. `scripts/publish.sh --fetch` uses
+instance mode automatically when `config/instance.json` exists.
 
 ### Optional configuration (`src/config.js` / env)
 
 | Env var | Default | Purpose |
 |---|---|---|
 | `VITE_APP_TITLE` | `UserVoice` | Heading shown on the dashboard (demo instances override) |
-| `VITE_DATA_URL` | `<base>/apps.json` | Data file URL (external JSON allowed) |
+| `VITE_DATA_URL` | `<base>/apps.json` | Data file URL (external JSON allowed; fallback when no manifest) |
+| `VITE_DASHBOARD_MANIFEST` | `<base>/dashboards.json` | Multi-dashboard manifest URL (instance deployments) |
 | `VITE_BASE` | `/` | Build base path (the deploy workflow sets this) |
 
 ## Data schema (`public/apps.json`)

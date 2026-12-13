@@ -1,0 +1,31 @@
+{
+  "_comment": "UserVoice demo preset: AePS Voice — bank-issued BHIM Aadhaar (AePS) merchant apps in India, per the banking-apps-india inventory (source=banking_apps_india, Aadhaar titles). Third-party AePS agent apps are out of scope for this list. Activate via config/instance.json (CashlessConsumer instance) or by copying to config/apps.json. category=merchant: these are merchant/agent acceptance apps.",
+  "source": "gplayapi",
+  "baseUrl": "https://gplayapi.cashlessconsumer.in",
+  "apps": [
+    {
+      "appId": "com.bankofbaroda.merchant.tcs.bob",
+      "category": "merchant"
+    },
+    {
+      "appId": "integra.canara.aadhaarpay",
+      "category": "merchant"
+    },
+    {
+      "appId": "integra.ubi.aadhaarpay",
+      "category": "merchant"
+    },
+    {
+      "appId": "integra.indianbank.aadhaarpay",
+      "category": "merchant"
+    },
+    {
+      "appId": "ganaseva.jkbmerchant.pay",
+      "category": "merchant"
+    },
+    {
+      "appId": "com.tcs.merchant.cags.iob",
+      "category": "merchant"
+    }
+  ]
+}

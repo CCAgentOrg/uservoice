@@ -10,6 +10,15 @@ export const APP_TITLE =
 export const DATA_URL =
   import.meta.env.VITE_DATA_URL || `${import.meta.env.BASE_URL}apps.json`;
 
+export const BASE_URL = import.meta.env.BASE_URL;
+
+// Multi-dashboard instances (config/instance.json built by
+// scripts/fetch_reviews.py --instance) publish a manifest at
+// dashboards.json listing each dashboard's data file. Single-file
+// deploys have no manifest and fall back to DATA_URL above.
+export const MANIFEST_URL =
+  import.meta.env.VITE_DASHBOARD_MANIFEST || `${BASE_URL}dashboards.json`;
+
 export const theme = {
   bg: "#10100f",
   fg: "#f5f1e8",

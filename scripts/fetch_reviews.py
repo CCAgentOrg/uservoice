@@ -16,11 +16,32 @@ Data source is swappable through config: the config may carry top-level
 Both backends map into the exact same output schema; the UI never knows
 which one produced the file.
 
+Review volume:
+  - Default: --count reviews per app (both backends honour it; the
+    gplayapi backend passes num=<count> instead of its 100 default).
+  - --all-reviews: paginate until the backend is exhausted (gplayapi:
+    streaming export endpoint where available, else num=500 token
+    pages; scraper: continuation-token loop). Note some deployments
+    cap pages (export cap 10k/app; older gplayapi builds return at
+    most one 500-review page with an empty token — the fetch logs what
+    it got per app, and manifest/output counts stay honest).
+  - --max-reviews-per-app N caps --all-reviews runs (0 = no extra cap).
+
+Multi-dashboard instances:
+    python3 scripts/fetch_reviews.py --instance config/instance.json --all-reviews
+fetches every dashboard preset listed in the instance file to
+public/<data> per dashboard, writes the public/dashboards.json manifest
+the site switches on, and mirrors the first dashboard to public/apps.json
+for backward compatibility (video script, legacy single-file deploys).
+
 Usage:
     pip install google-play-scraper   # only for the scraper backend
     python3 scripts/fetch_reviews.py [--config config/apps.json]
                                      [--out public/apps.json]
-                                     [--count 200] [--lang en] [--country in]
+                                     [--instance config/instance.json]
+                                     [--count 200] [--all-reviews]
+                                     [--max-reviews-per-app 0]
+                                     [--lang en] [--country in]
                                      [--only com.example.app]
                                      [--source scraper|gplayapi]
                                      [--base-url https://gplayapi.cashlessconsumer.in]
@@ -73,12 +94,22 @@ def map_review(r, app_id):
     }
 
 
-def fetch_one_scraper(entry, *, count, lang, country):
+def fetch_one_scraper(entry, *, wanted, lang, country):
     from google_play_scraper import app as scraper_app, reviews as scraper_reviews
 
     app_id = entry["appId"]
     meta = scraper_app(app_id, lang=lang, country=country)
-    raw_reviews, _ = scraper_reviews(app_id, lang=lang, country=country, count=count)
+    if wanted is None:  # all reviews: continuation-token loop to exhaustion
+        raw_reviews, token = [], None
+        while True:
+            data, token = scraper_reviews(
+                app_id, lang=lang, country=country, count=1000,
+                continuation_token=token)
+            raw_reviews.extend(data)
+            if not data or not token:
+                break
+    else:
+        raw_reviews, _ = scraper_reviews(app_id, lang=lang, country=country, count=wanted)
     return {
         "appId": app_id,
         "name": meta.get("title") or app_id,
@@ -108,28 +139,80 @@ def _http_get_json(url):
 
 
 def map_review_gplayapi(r, app_url):
-    # gplayapi reviews carry no userName; keep the schema's null-tolerant
-    # shape and link to the app page (api review ids are not Play reviewIds,
-    # so do not fabricate a Play deep link).
+    # Paged v1 reviews carry no userName; export rows may. Keep the
+    # schema's null-tolerant shape and link to the app page (api review
+    # ids are not Play reviewIds, so do not fabricate a Play deep link).
+    # Handles both shapes: paged {id,date,text} and export {reviewId,at,content}.
     return {
-        "id": r.get("id"),
+        "id": r.get("id") or r.get("reviewId"),
         "userName": r.get("userName") or "Anonymous",
-        "date": to_iso(r.get("date")),
+        "date": to_iso(r.get("date") or r.get("at")),
         "score": r.get("score"),
         "scoreText": str(r.get("score")) if r.get("score") is not None else None,
         "url": app_url,
         "title": r.get("title"),
-        "text": (r.get("text") or "").strip(),
+        "text": (r.get("text") or r.get("content") or "").strip(),
     }
 
 
-def fetch_one_gplayapi(entry, *, count, base_url):
+def _gplayapi_export(base, quoted):
+    """Stream all reviews via the export endpoint (newer deployments).
+    Returns the review list, or None when the endpoint is absent (404)
+    so the caller can fall back to paged v1 reviews."""
+    url = f"{base}/api/apps/{quoted}/reviews/export?format=ndjson"
+    req = urllib.request.Request(url, headers={"User-Agent": "uservoice-fetch/1.0"})
+    try:
+        resp = urllib.request.urlopen(req, timeout=300)
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return None
+        raise
+    rows = []
+    with resp:
+        for line in resp:
+            line = line.strip()
+            if line:
+                rows.append(json.loads(line.decode("utf-8")))
+    return rows
+
+
+def fetch_reviews_gplayapi(base, app_id, wanted):
+    """All reviews (`wanted is None`) or up to `wanted`, from gplayapi.
+
+    All-mode tries the streaming export first (server-capped, currently
+    10k/app), then falls back to num=500 pages following
+    nextPaginationToken until the page is short or the token empties.
+    Older deployments expose neither export nor a token, which caps a
+    run at one 500-review page — visible in the per-app counts we log.
+    """
+    quoted = urllib.parse.quote(app_id, safe="")
+    if wanted is None:
+        exported = _gplayapi_export(base, quoted)
+        if exported is not None:
+            return exported
+    collected, token = [], None
+    while wanted is None or len(collected) < wanted:
+        num = 500 if wanted is None else min(500, wanted - len(collected))
+        params = {"num": num, "sort": "newest"}
+        if token:
+            params["nextPaginationToken"] = token
+        url = f"{base}/api/apps/{quoted}/reviews?" + urllib.parse.urlencode(params)
+        raw = _http_get_json(url)
+        results = raw.get("results", {}) if isinstance(raw, dict) else {}
+        data = results.get("data", [])
+        collected.extend(data)
+        token = (results.get("nextPaginationToken") or "").strip()
+        if not data or len(data) < num or not token:
+            break
+    return collected if wanted is None else collected[:wanted]
+
+
+def fetch_one_gplayapi(entry, *, wanted, base_url):
     app_id = entry["appId"]
     quoted = urllib.parse.quote(app_id, safe="")
     base = base_url.rstrip("/")
     meta = _http_get_json(f"{base}/api/apps/{quoted}")
-    raw = _http_get_json(f"{base}/api/apps/{quoted}/reviews")
-    reviews_data = raw.get("results", {}).get("data", []) if isinstance(raw, dict) else []
+    reviews_data = fetch_reviews_gplayapi(base, app_id, wanted)
     app_url = (
         meta.get("playstoreUrl")
         or f"https://play.google.com/store/apps/details?id={app_id}"
@@ -153,21 +236,80 @@ def fetch_one_gplayapi(entry, *, count, base_url):
         "version": meta.get("version"),
         "contentRating": meta.get("contentRating"),
         "privacyPolicy": meta.get("privacyPolicy"),
-        "reviews": [map_review_gplayapi(r, app_url) for r in reviews_data[:count]],
+        "reviews": [map_review_gplayapi(r, app_url) for r in reviews_data],
     }
 
 
-def fetch_one(entry, *, count, lang, country, source, base_url):
+def fetch_one(entry, *, wanted, lang, country, source, base_url):
     if source == "gplayapi":
-        return fetch_one_gplayapi(entry, count=count, base_url=base_url)
-    return fetch_one_scraper(entry, count=count, lang=lang, country=country)
+        return fetch_one_gplayapi(entry, wanted=wanted, base_url=base_url)
+    return fetch_one_scraper(entry, wanted=wanted, lang=lang, country=country)
+
+
+class FetchConfigError(Exception):
+    pass
+
+
+def fetch_entries(entries, cfg, *, wanted, lang, country, source_override,
+                  base_override, only):
+    """Fetch one preset's apps. `wanted` is reviews-per-app (None = all).
+    Returns (apps, failures, source, base_url); raises FetchConfigError
+    for config-level problems (bad source, missing scraper dep, --only
+    matched nothing). Per-app failures are logged and skipped."""
+    source = source_override or cfg.get("source") or "scraper"
+    if source not in ("scraper", "gplayapi"):
+        raise FetchConfigError(
+            f"unknown source {source!r} in config (expected scraper|gplayapi)")
+    base_url = base_override or cfg.get("baseUrl") or cfg.get("base_url") \
+        or "https://gplayapi.cashlessconsumer.in"
+    print(f"source: {source}" + (f" ({base_url})" if source == "gplayapi" else "")
+          + f"  wanted: {'all' if wanted is None else wanted} reviews/app")
+
+    if source == "scraper":
+        try:
+            from google_play_scraper import app as _  # noqa: F401
+        except ImportError:
+            raise FetchConfigError(
+                "google-play-scraper not installed. Run: pip install google-play-scraper")
+    if only:
+        entries = [e for e in entries if e.get("appId") == only]
+        if not entries:
+            raise FetchConfigError(f"appId {only} not found in config")
+
+    apps, failures = [], 0
+    for entry in entries:
+        app_id = entry.get("appId")
+        try:
+            result = fetch_one(entry, wanted=wanted, lang=lang, country=country,
+                               source=source, base_url=base_url)
+            apps.append(result)
+            print(f"ok    {app_id}: {len(result['reviews'])} reviews, score={result['score']}")
+        except Exception as e:  # keep going: one bad app must not kill the refresh
+            failures += 1
+            print(f"FAIL  {app_id}: {type(e).__name__}: {e}", file=sys.stderr)
+    return apps, failures, source, base_url
+
+
+def _resolve(path_str, instance_dir):
+    p = Path(path_str)
+    if p.is_absolute():
+        return p
+    for cand in (ROOT / p, instance_dir / p, p):
+        if cand.exists():
+            return cand
+    return ROOT / p
 
 
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument("--config", default=str(ROOT / "config" / "apps.json"))
     p.add_argument("--out", default=str(ROOT / "public" / "apps.json"))
+    p.add_argument("--instance", help="instance file (multi-dashboard mode; overrides --config/--out)")
     p.add_argument("--count", type=int, default=200, help="reviews per app (default 200)")
+    p.add_argument("--all-reviews", action="store_true",
+                   help="paginate to exhaustion instead of --count (see docstring for backend caps)")
+    p.add_argument("--max-reviews-per-app", type=int, default=0,
+                   help="cap for --all-reviews runs (0 = no extra cap)")
     p.add_argument("--lang", default="en")
     p.add_argument("--country", default="in")
     p.add_argument("--only", help="fetch only this appId (config entry still supplies labels)")
@@ -176,6 +318,71 @@ def main(argv=None):
     p.add_argument("--base-url", help="gplayapi base URL (default: config 'baseUrl')")
     args = p.parse_args(argv)
 
+    wanted = (args.max_reviews_per_app or None) if args.all_reviews else args.count
+    fetch_kw = dict(wanted=wanted, lang=args.lang, country=args.country,
+                    source_override=args.source, base_override=args.base_url,
+                    only=args.only)
+
+    # --- Multi-dashboard instance mode -------------------------------------
+    if args.instance:
+        instance_path = _resolve(args.instance, ROOT / "config")
+        try:
+            instance = json.loads(instance_path.read_text())
+            dashboards = instance["dashboards"]
+        except Exception as e:
+            print(f"error: cannot read instance {instance_path}: {e}", file=sys.stderr)
+            return 2
+        manifest, first_data = [], None
+        for d in dashboards:
+            print(f"\n=== dashboard {d.get('id')}: {d.get('title', '')} ===")
+            preset_path = _resolve(d["preset"], instance_path.parent)
+            try:
+                cfg_doc = json.loads(preset_path.read_text())
+                entries = cfg_doc["apps"] if isinstance(cfg_doc, dict) else cfg_doc
+                cfg = cfg_doc if isinstance(cfg_doc, dict) else {}
+                apps, failures, source, _base = fetch_entries(entries, cfg, **fetch_kw)
+            except FetchConfigError as e:
+                print(f"skip dashboard {d.get('id')}: {e}", file=sys.stderr)
+                continue
+            except Exception as e:
+                print(f"skip dashboard {d.get('id')}: cannot read preset {preset_path}: {e}",
+                      file=sys.stderr)
+                continue
+            if not apps:
+                print(f"skip dashboard {d.get('id')}: no apps fetched", file=sys.stderr)
+                continue
+            out_path = ROOT / "public" / d["data"]
+            out_path.parent.mkdir(parents=True, exist_ok=True)
+            out_path.write_text(json.dumps(apps, ensure_ascii=False, indent=1))
+            reviews = [r for a in apps for r in a["reviews"]]
+            manifest.append({
+                "id": d["id"],
+                "title": d.get("title", d["id"]),
+                "subtitle": d.get("subtitle", ""),
+                "data": d["data"],
+                "preset": d["preset"],
+                "source": source,
+                "appCount": len(apps),
+                "reviewCount": len(reviews),
+                "failures": failures,
+                "newestReviewDate": max((r.get("date") or "" for r in reviews), default=None),
+            })
+            if first_data is None:
+                first_data = apps
+            print(f"wrote {len(apps)} apps ({failures} failed, "
+                  f"{len(reviews)} reviews) -> {out_path}")
+        if not manifest:
+            print("error: no dashboards fetched; leaving output untouched", file=sys.stderr)
+            return 1
+        manifest_path = ROOT / "public/dashboards.json"
+        manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n")
+        legacy_path = ROOT / "public/apps.json"
+        legacy_path.write_text(json.dumps(first_data, ensure_ascii=False, indent=1))
+        print(f"\nwrote manifest -> {manifest_path} "
+              f"({len(manifest)} dashboards) and legacy {legacy_path} (first dashboard)")
+        return 0
+
+    # --- Single-preset mode (original behaviour) ----------------------------
     try:
         config = json.loads(Path(args.config).read_text())
         entries = config["apps"] if isinstance(config, dict) else config
@@ -184,37 +391,11 @@ def main(argv=None):
         return 2
 
     cfg = config if isinstance(config, dict) else {}
-    source = args.source or cfg.get("source") or "scraper"
-    if source not in ("scraper", "gplayapi"):
-        print(f"error: unknown source {source!r} in config (expected scraper|gplayapi)", file=sys.stderr)
+    try:
+        apps, failures, _source, _base = fetch_entries(entries, cfg, **fetch_kw)
+    except FetchConfigError as e:
+        print(f"error: {e}", file=sys.stderr)
         return 2
-    base_url = args.base_url or cfg.get("baseUrl") or cfg.get("base_url") \
-        or "https://gplayapi.cashlessconsumer.in"
-    print(f"source: {source}" + (f" ({base_url})" if source == "gplayapi" else ""))
-
-    if source == "scraper":
-        try:
-            from google_play_scraper import app as _  # noqa: F401
-        except ImportError:
-            print("error: google-play-scraper not installed. Run: pip install google-play-scraper", file=sys.stderr)
-            return 2
-    if args.only:
-        entries = [e for e in entries if e.get("appId") == args.only]
-        if not entries:
-            print(f"error: appId {args.only} not found in config", file=sys.stderr)
-            return 2
-
-    apps, failures = [], 0
-    for entry in entries:
-        app_id = entry.get("appId")
-        try:
-            result = fetch_one(entry, count=args.count, lang=args.lang, country=args.country,
-                               source=source, base_url=base_url)
-            apps.append(result)
-            print(f"ok    {app_id}: {len(result['reviews'])} reviews, score={result['score']}")
-        except Exception as e:  # keep going: one bad app must not kill the refresh
-            failures += 1
-            print(f"FAIL  {app_id}: {type(e).__name__}: {e}", file=sys.stderr)
 
     if not apps:
         print("error: no apps fetched; leaving output untouched", file=sys.stderr)

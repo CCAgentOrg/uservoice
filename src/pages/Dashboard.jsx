@@ -1,8 +1,9 @@
 import { useState, useEffect, useMemo } from "react";
 import { Search, ArrowUpDown, Star, Smartphone, Download, MessageSquare, ExternalLink, Copy, Check } from "lucide-react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import React from "react";
-import { APP_TITLE, DATA_URL, theme, categoryColor, prettifyCategory } from "../config";
+import { APP_TITLE, theme, categoryColor, prettifyCategory } from "../config";
+import { fetchApps, fetchManifest, pickDashboard } from "../data";
 // Demo instances are data (config/demo-prompts.json): title, blurb and the
 // 1-click agent prompt that recreates the demo from this generic engine.
 import demoPrompts from "../../config/demo-prompts.json";
@@ -31,7 +32,9 @@ function ScoreBar({ score }) {
 
 export default function Dashboard() {
   const [apps, setApps] = useState([]);
-  const [loading, setLoading] = useState(true);
+  // Which dashboard's data is currently loaded (derived loading state:
+  // while switching dashboards the previously loaded data is stale).
+  const [loadedFor, setLoadedFor] = useState(null);
   const [search, setSearch] = useState("");
   const [sortKey, setSortKey] = useState("installs");
   const [sortDir, setSortDir] = useState("desc");
@@ -54,12 +57,35 @@ export default function Dashboard() {
     setTimeout(() => setCopiedId(null), 2000);
   };
 
+  // Multi-dashboard instances: dashboards.json lists the available
+  // dashboards; ?list=<id> selects one (see src/data.js). No manifest
+  // (legacy single-file deploy) falls back to apps.json via a synthetic
+  // default entry.
+  const [searchParams, setSearchParams] = useSearchParams();
+  const listId = searchParams.get("list");
+  const [dashboards, setDashboards] = useState([]);
   useEffect(() => {
-    fetch(DATA_URL)
-      .then(r => r.json())
-      .then(d => { setApps(d); setLoading(false); })
-      .catch(() => setLoading(false));
+    let alive = true;
+    fetchManifest().then((m) => { if (alive && m) setDashboards(m); });
+    return () => { alive = false; };
   }, []);
+  const activeEntry = useMemo(
+    () => pickDashboard(dashboards, listId), [dashboards, listId]);
+  const activeKey = `${activeEntry?.id || "default"}:${activeEntry?.data || ""}`;
+  useEffect(() => {
+    let alive = true;
+    fetchApps(activeEntry)
+      .then((d) => { if (alive) { setApps(d); setLoadedFor(activeKey); } })
+      .catch(() => { if (alive) setLoadedFor(activeKey); });
+    return () => { alive = false; };
+  }, [activeEntry, activeKey]);
+  const loading = loadedFor !== activeKey;
+
+  const selectDashboard = (id) => {
+    const next = new URLSearchParams(searchParams);
+    next.set("list", id);
+    setSearchParams(next);
+  };
 
   const toggleSort = (key) => {
     if (sortKey === key) setSortDir(d => d === "asc" ? "desc" : "asc");
@@ -137,7 +163,7 @@ export default function Dashboard() {
           </h1>
           <p className="mt-1 flex items-center gap-3" style={{ color: theme.muted }}>
             <span>{apps.length} apps · {totalInstalls >= 10000000 ? (totalInstalls/10000000).toFixed(1) + " Cr+" : (totalInstalls/100000).toFixed(1) + " L+"} combined installs · {totalReviews.toLocaleString()} play store reviews</span>
-            <Link to="/reviews" className="text-xs hover:underline px-3 py-1 rounded-full" style={{ background: theme.card, color: theme.accent, border: "1px solid rgba(255,255,255,0.06)" }}>
+            <Link to={`/reviews${activeEntry?.id && activeEntry.id !== "default" ? `?list=${activeEntry.id}` : ""}`} className="text-xs hover:underline px-3 py-1 rounded-full" style={{ background: theme.card, color: theme.accent, border: "1px solid rgba(255,255,255,0.06)" }}>
               Browse reviews →
             </Link>
           </p>
@@ -146,6 +172,28 @@ export default function Dashboard() {
             {newestReviewDate && <> · newest review {newestReviewDate}</>}
             {" "}· counts above are the fetched sample; per-app rating totals are in the table.
           </p>
+          {activeEntry?.subtitle && (
+            <p className="mt-1 text-sm" style={{ color: theme.fg }}>
+              <span className="font-semibold">{activeEntry.title}</span>
+              <span style={{ color: theme.muted }}> — {activeEntry.subtitle}</span>
+            </p>
+          )}
+          {dashboards.length > 1 && (
+            <div className="mt-4 flex flex-wrap gap-1.5" role="tablist" aria-label="Dashboards">
+              {dashboards.map((d) => (
+                <button key={d.id} role="tab" aria-selected={d.id === activeEntry?.id}
+                  onClick={() => selectDashboard(d.id)}
+                  className="px-3 py-1.5 rounded-lg text-xs font-medium transition-all"
+                  style={{
+                    background: d.id === activeEntry?.id ? theme.accent : theme.card,
+                    color: d.id === activeEntry?.id ? "#10100f" : theme.muted,
+                    border: "1px solid rgba(255,255,255,0.06)",
+                  }}>
+                  {d.title}
+                </button>
+              ))}
+            </div>
+          )}
         </div>
 
         <div className="flex flex-wrap gap-3 mb-4 items-center">

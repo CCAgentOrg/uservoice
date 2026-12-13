@@ -1,0 +1,26 @@
+[
+ {
+  "id": "erupee",
+  "title": "eRupee Voice",
+  "subtitle": "What India says about its CBDC apps",
+  "data": "data/erupee.json",
+  "preset": "config/presets/erupee.json",
+  "source": "gplayapi",
+  "appCount": 24,
+  "reviewCount": 8055,
+  "failures": 0,
+  "newestReviewDate": "2026-12-12T00:00:00Z"
+ },
+ {
+  "id": "aeps",
+  "title": "AePS Voice",
+  "subtitle": "BHIM Aadhaar (AePS) apps from Indian banks, in users' own words",
+  "data": "data/aeps.json",
+  "preset": "config/presets/aeps.json",
+  "source": "gplayapi",
+  "appCount": 6,
+  "reviewCount": 1208,
+  "failures": 0,
+  "newestReviewDate": "2026-11-21T00:00:00Z"
+ }
+]

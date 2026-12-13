@@ -41,6 +41,11 @@ the exported data (G7 demos, Roadmap), not by a backend inside this repo.
 - Apps are data, not code: the app set comes from a JSON data file
   (`public/apps.json`, schema in README) produced from the active config
   (`config/apps.json`, copied from a preset in `config/presets/`).
+- One deployed *instance* can host multiple dashboards (lists/views):
+  `config/instance.json` + `fetch_reviews.py --instance …` publish a
+  `public/dashboards.json` manifest with one data file per dashboard
+  (`public/data/<id>.json`); the UI switches between them via `?list=<id>`.
+  The CashlessConsumer instance ships eRupee Voice + AePS Voice.
 - Directory view: search, category filter, sortable columns (name, installs,
   rating, review count, state/region), expandable per-app detail.
 - Explicitly *not* hardcoded to any sector, sponsor, state, or category set.
@@ -66,6 +71,13 @@ the exported data (G7 demos, Roadmap), not by a backend inside this repo.
 - `scripts/fetch_reviews.py` refetches app metadata + reviews into the exact
   schema the UI consumes. Refresh is a single command; the site itself never
   scrapes at runtime.
+- Review volume: `--count N` per app by default (honoured by both
+  backends — no silent 100-review truncation); `--all-reviews` paginates
+  to exhaustion (gplayapi: streaming export where deployed, else
+  `num=500` token pages; scraper: continuation-token loop), optionally
+  capped by `--max-reviews-per-app`. Backend/deployment caps (export
+  10k/app; older gplayapi builds at one 500 page) stay visible in the
+  logged per-app counts — never silently presented as complete.
 - Backend is selected by config (`source` + optional `baseUrl` in the active
   preset), overridable per-run with `--source`/`--base-url`:
   - `scraper` (default): `google-play-scraper`, direct from the Play Store.
@@ -142,7 +154,9 @@ Done for a demo instance (e.g. eRupee Voice) when **all** of these hold:
 ## Roadmap
 
 - **Now (v1):** split done, generic UI, fetcher script with swappable
-  scraper/gplayapi backends, AgriStack + eRupee Voice presets, 1-click demo
+  scraper/gplayapi backends and `--all-reviews` pagination, AgriStack +
+  eRupee Voice + AePS Voice presets, multi-dashboard instances
+  (CashlessConsumer: eRupee + AePS lists in one deployment), 1-click demo
   prompts on the dashboard, HyperFrames video generation from `apps.json`
   (`scripts/make_video.py` + `skills/uservoice-video/`).
 - **Next:** scheduled data refresh (GitHub Actions cron committing

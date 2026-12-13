@@ -68,8 +68,13 @@ gh auth status --hostname github.com >/dev/null
 
 # --- 1. Optional data refresh ---------------------------------------------
 if [ "$FETCH" = 1 ]; then
-  echo "==> Fetching reviews (scripts/fetch_reviews.py, active preset)"
-  python3 scripts/fetch_reviews.py
+  if [ -f config/instance.json ]; then
+    echo "==> Fetching all dashboards (instance mode, all reviews)"
+    python3 scripts/fetch_reviews.py --instance config/instance.json --all-reviews
+  else
+    echo "==> Fetching reviews (scripts/fetch_reviews.py, active preset)"
+    python3 scripts/fetch_reviews.py
+  fi
 fi
 
 # --- 2. Verify: lint + build ----------------------------------------------

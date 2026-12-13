@@ -23,10 +23,10 @@ jobs:
         env:
           # GitHub Pages project sites are served from /<repo>/.
           VITE_BASE: /${{ github.event.repository.name }}/
-          # Deployed site = active demo instance (config/presets/erupee.json).
-          # Title is deployment config, not product code; switch preset +
-          # title here to deploy a different demo of the generic engine.
-          VITE_APP_TITLE: eRupee Voice
+          # Deployed site = the CashlessConsumer instance
+          # (config/instance.json: multiple dashboards, selector in the UI).
+          # Title is deployment config, not product code.
+          VITE_APP_TITLE: UserVoice · CashlessConsumer
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
