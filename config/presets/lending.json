@@ -167,10 +167,6 @@
       "category": "fintech"
     },
     {
-      "appId": "in.pocketmitra",
-      "category": "fintech"
-    },
-    {
       "appId": "com.iifl.mobile.hfc",
       "category": "fintech"
     },
@@ -200,6 +196,10 @@
     },
     {
       "appId": "com.chinmay.io",
+      "category": "fintech"
+    },
+    {
+      "appId": "tech.fplabs.score",
       "category": "fintech"
     }
   ]

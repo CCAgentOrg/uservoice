@@ -181,6 +181,26 @@
     {
       "appId": "com.bom.lifestylebanking",
       "category": "bank"
+    },
+    {
+      "appId": "com.paytm.business",
+      "category": "bank"
+    },
+    {
+      "appId": "com.dbs.in.cbcards",
+      "category": "bank"
+    },
+    {
+      "appId": "com.fss.indiapostpaymentbank_mpos",
+      "category": "bank"
+    },
+    {
+      "appId": "com.isg.mobile.creditcard.pnb",
+      "category": "bank"
+    },
+    {
+      "appId": "com.slice.nesfb.merchant",
+      "category": "bank"
     }
   ]
 }

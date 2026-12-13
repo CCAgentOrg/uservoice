@@ -7,8 +7,8 @@
   "installs": "1,000,000,000+",
   "minInstalls": 1000000000,
   "maxInstalls": null,
-  "score": 4.4265323,
-  "ratingsCount": 14434956,
+  "score": 4.426511,
+  "ratingsCount": 14435642,
   "developerEmail": "support@phonepe.com",
   "icon": "https://play-lh.googleusercontent.com/ARGoCZk-5QCKPpyTsGhn1WahhPbVMa95T1U7clwnI8gjtW-YNY96rAANqFkuENbU35IbYF2Gjg2UjZXA495x0A",
   "url": "https://play.google.com/store/apps/details?id=com.phonepe.app&hl=en&gl=in",
@@ -16,20 +16,21 @@
   "version": "26.11.13.0",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "http://www.phonepe.com/en/policy.html",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.346,
    "dist": {
-    "1": 219,
+    "1": 218,
     "2": 34,
-    "3": 62,
-    "4": 206,
-    "5": 1479
+    "3": 67,
+    "4": 200,
+    "5": 1481
    },
    "themes": [
     {
      "label": "Support unresponsive",
-     "count": 23
+     "count": 21
     },
     {
      "label": "Worst / terrible",
@@ -37,16 +38,15 @@
     },
     {
      "label": "Slow / glitchy",
-     "count": 14
+     "count": 13
     }
    ],
-   "newest": "2026-12-12T12:33:18Z",
-   "oldest": "2026-12-06T01:31:28Z"
+   "newest": "2026-12-12T19:25:22Z",
+   "oldest": "2026-12-06T08:04:07Z"
   },
   "aiSummary": "Users praise the app for providing financial freedom and convenience in everyday tasks like sending and receiving money, paying bills, and making mobile recharges through a fast, user-friendly, and reliable interface. Conversely, the main complaints and failure modes involve unresponsive or nonexistent customer support, missing or deleted transaction histories, delayed or pending payments, failed transactions where money is still deducted, and safety or transparency issues with bank transfers and wrong recipients. Users typically rely on the app for daily digital payments and financial management. Notably, the store rating is a high 4.4 out of 5 stars based on over 14 million ratings, and the sampled reviews reflect this positive sentiment with a large majority of five-star ratings alongside a minority of one-star complaints.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.myairtelapp",
@@ -56,8 +56,8 @@
   "installs": "500,000,000+",
   "minInstalls": 500000000,
   "maxInstalls": null,
-  "score": 4.050977,
-  "ratingsCount": 7949399,
+  "score": 4.050942,
+  "ratingsCount": 7949522,
   "developerEmail": "Socialcare@airtel.com",
   "icon": "https://play-lh.googleusercontent.com/v00UJ-fq2PRJgxukJtiZY5JVGcP-uEi44zRWWIgTaB7kw6lZ8KOxpqTsIQe-MLcS_ojUT3XXY-XfoiCUL1J9lg",
   "url": "https://play.google.com/store/apps/details?id=com.myairtelapp&hl=en&gl=in",
@@ -65,37 +65,37 @@
   "version": "4.156.2",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "http://www.airtel.in/forme/privacy-policy/",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 2.098,
+   "avgScore": 2.096,
    "dist": {
-    "1": 1352,
+    "1": 1355,
     "2": 71,
-    "3": 61,
+    "3": 56,
     "4": 62,
-    "5": 454
+    "5": 456
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 380
+     "count": 384
     },
     {
      "label": "Support unresponsive",
-     "count": 214
+     "count": 215
     },
     {
      "label": "Slow / glitchy",
      "count": 98
     }
    ],
-   "newest": "2026-12-12T12:31:30Z",
-   "oldest": "2026-11-14T17:15:04Z"
+   "newest": "2026-12-12T18:37:31Z",
+   "oldest": "2026-11-15T06:42:25Z"
   },
   "aiSummary": "Users praise the app and network for offering good 4G and 5G speeds, reliable connectivity, and unlimited data plans that help with tasks like online studying. However, the sampled reviews show a notably poor overall sentiment with a low average rating driven largely by a high volume of one-star reviews. The primary complaints focus on terrible overall service, unresponsive or unhelpful customer support, and slow, glitchy app performance alongside unstable Wi-Fi and mobile internet connections. Users rely on the app and network for managing telecom services, internet data plans, and banking details, but frequently express frustration over unresolved technical issues and unwanted billing notifications after disconnection.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.whizdm.moneyview.loans",
@@ -105,8 +105,8 @@
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "maxInstalls": null,
-  "score": 4.7784886,
-  "ratingsCount": 4394455,
+  "score": 4.7784657,
+  "ratingsCount": 4395094,
   "developerEmail": "care@moneyview.in",
   "icon": "https://play-lh.googleusercontent.com/ZrvmGQIVuFwS986HmHTCZPWpPY8DUQv0W0MMNg81MG45ja1l9EotFGRTUGUzxa9SEkYM1ggKwc4-4jEMDMYABg",
   "url": "https://play.google.com/store/apps/details?id=com.whizdm.moneyview.loans&hl=en&gl=in",
@@ -114,20 +114,21 @@
   "version": "KOI-7711.750",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://moneyview.in/privacy-policy-loans",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.465,
+   "avgScore": 4.463,
    "dist": {
-    "1": 191,
-    "2": 24,
-    "3": 33,
-    "4": 168,
-    "5": 1584
+    "1": 194,
+    "2": 25,
+    "3": 31,
+    "4": 160,
+    "5": 1590
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 26
+     "count": 25
     },
     {
      "label": "Support unresponsive",
@@ -138,13 +139,12 @@
      "count": 8
     }
    ],
-   "newest": "2026-12-12T12:33:20Z",
-   "oldest": "2026-12-06T21:25:37Z"
+   "newest": "2026-12-12T19:24:01Z",
+   "oldest": "2026-12-07T05:24:36Z"
   },
   "aiSummary": "Based on the provided sample, users praise the app for faster loan disbursals and for providing financial support and approving loans even for individuals with lower CIBIL scores. However, the main complaints and failure modes include unresponsive customer support, delays where loan amounts are debited or stuck in processing without being credited, technical bugs such as app crashes and screen overlay payment errors, and verification issues with selfie steps. Users also report dissatisfaction with high interest rates, processing and foreclosure fees, hidden charges, and delayed loan approvals or status updates even after timely EMI repayments. The recurring context shows that users turn to the app during financial emergencies to secure personal loans. The rating pattern is notable for being generally positive overall—averaging around 4.47 stars in the sample with a high volume of 5-star ratings—while still containing a distinct group of 1-star reviews detailing severe service and technical frustrations.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "org.altruist.BajajExperia",
@@ -154,8 +154,8 @@
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "maxInstalls": null,
-  "score": 4.7249527,
-  "ratingsCount": 7863865,
+  "score": 4.724944,
+  "ratingsCount": 7864161,
   "developerEmail": "mobility@bajajfinserv.in",
   "icon": "https://play-lh.googleusercontent.com/yfo76ZSCEwPH1C_h8-EzFLgrdoKPRN8O3ooRKB05H1Sm5e5WRF3b022dLL0bxfh_ZjfIQdAvE3mU0H2zfmsg9Ys",
   "url": "https://play.google.com/store/apps/details?id=org.altruist.BajajExperia&hl=en&gl=in",
@@ -163,15 +163,16 @@
   "version": "P.26.1.6",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.bajajfinserv.in/privacy-policy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.555,
+   "avgScore": 4.568,
    "dist": {
-    "1": 161,
+    "1": 156,
     "2": 20,
     "3": 40,
-    "4": 106,
-    "5": 1673
+    "4": 100,
+    "5": 1684
    },
    "themes": [
     {
@@ -187,13 +188,12 @@
      "count": 9
     }
    ],
-   "newest": "2026-12-12T12:32:48Z",
-   "oldest": "2026-12-05T04:30:24Z"
+   "newest": "2026-12-12T19:06:43Z",
+   "oldest": "2026-12-05T07:07:10Z"
   },
   "aiSummary": "The sampled store data shows a high overall average of about 4.56 stars with predominantly five-star ratings, though a notable group of users left one-star reviews. Users praise the app for providing small financial support, fast loan approvals above one lakh, and affordability when payments are clear. The main complaints and failure modes include slow performance with blank loading screens and freezing, unresponsive customer support, unexpected or hidden ECS charges, and frustrating technical issues when trying to view loan details or check application statuses. Customers primarily use the application to manage personal loans, check loan records and availability of goods, handle EMI payments, and utilize financial services.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.kreditbee.android",
@@ -203,8 +203,8 @@
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "maxInstalls": null,
-  "score": 4.6045113,
-  "ratingsCount": 1929333,
+  "score": 4.6045275,
+  "ratingsCount": 1929371,
   "developerEmail": "help@kreditbee.in",
   "icon": "https://play-lh.googleusercontent.com/yTQEiD4niS2Ls-cuA8CsU8ijX8KY-Sn1hyfCtbxt57qt1xLMZMZO6t6l-jHyQyhKnJGy0Z1teMQxc2Q54z2y_s0",
   "url": "https://play.google.com/store/apps/details?id=com.kreditbee.android&hl=en&gl=in",
@@ -212,15 +212,16 @@
   "version": "2.3.8",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.kreditbee.in/privacy-policy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.633,
+   "avgScore": 4.631,
    "dist": {
-    "1": 164,
+    "1": 165,
     "2": 10,
     "3": 12,
     "4": 24,
-    "5": 1790
+    "5": 1789
    },
    "themes": [
     {
@@ -236,13 +237,12 @@
      "count": 6
     }
    ],
-   "newest": "2026-12-12T12:31:32Z",
-   "oldest": "2026-12-04T07:09:56Z"
+   "newest": "2026-12-12T19:26:10Z",
+   "oldest": "2026-12-04T07:42:57Z"
   },
   "aiSummary": "Users generally give the app high praise for its fast, smooth, and user-friendly loan application process, timely approvals, and transparent services, reflected in an overall average of over 4.6 stars in the sampled reviews. Conversely, the main complaints focus on unprofessional lending practices, unresponsive customer support, blocked or locked wallets, and predatory collection behavior, such as rude or threatening recovery tactics toward borrowers and their family members. Additional failure modes include unexpected drops in loan eligibility or credit limit offers after clearing previous loans, and issues regarding incorrect MSME certificate registrations. Users rely on the platform primarily to secure personal loans and manage loan repayment tenures, though some report severe distress when payments are delayed due to emergencies.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.mobikwik_new",
@@ -252,8 +252,8 @@
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "maxInstalls": null,
-  "score": 4.4179945,
-  "ratingsCount": 3630391,
+  "score": 4.418047,
+  "ratingsCount": 3630701,
   "developerEmail": "feedback@mobikwik.com",
   "icon": "https://play-lh.googleusercontent.com/Uvs56Ws0HOjsm7iOkl7nWaPHutFkZBwr6JoMu4bGCSGyQUyGD8FwzPF-LdrkTZC9M2vVDIF9ocznlv2y334Z",
   "url": "https://play.google.com/store/apps/details?id=com.mobikwik_new&hl=en&gl=in",
@@ -261,20 +261,21 @@
   "version": "23.78.1",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.mobikwik.com/privacypolicy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 3.896,
+   "avgScore": 3.89,
    "dist": {
-    "1": 447,
-    "2": 33,
-    "3": 85,
-    "4": 151,
-    "5": 1284
+    "1": 449,
+    "2": 34,
+    "3": 86,
+    "4": 150,
+    "5": 1281
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 60
+     "count": 59
     },
     {
      "label": "Support unresponsive",
@@ -282,16 +283,15 @@
     },
     {
      "label": "Blocked / locked wallet",
-     "count": 15
+     "count": 14
     }
    ],
-   "newest": "2026-12-12T12:35:04Z",
-   "oldest": "2026-11-23T18:36:50Z"
+   "newest": "2026-12-12T19:24:37Z",
+   "oldest": "2026-11-24T04:52:52Z"
   },
   "aiSummary": "Users appreciate the app for its user-friendly interface and the ability to maintain a digital wallet without a bank account. However, the overall rating is polarized, with a significant number of one-star reviews highlighting frustration over unresponsive customer support, unexplained account or wallet blocks, and failed referral rewards. Common technical complaints include issues with SMS verification, aggressive security alerts that flag legitimate software, and the limited utility of the Supercash reward system. Users frequently express dissatisfaction with investment returns and the lack of specific features like UPI fingerprint authentication or UPI Lite.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.phonepe.app.business",
@@ -301,8 +301,8 @@
   "installs": "100,000,000+",
   "minInstalls": 100000000,
   "maxInstalls": null,
-  "score": 3.9606836,
-  "ratingsCount": 491098,
+  "score": 3.9604194,
+  "ratingsCount": 491121,
   "developerEmail": "merchant-desk@phonepe.com",
   "icon": "https://play-lh.googleusercontent.com/oHYfGapMDGZ5VPxzMTegkFXfA7re_a-4Gqm8DETZuiKhiumj8CxzPguMV5gbom_-sm_P6M1feGh58wY4EWsDT-Y",
   "url": "https://play.google.com/store/apps/details?id=com.phonepe.app.business&hl=en&gl=in",
@@ -310,37 +310,37 @@
   "version": "26.10.28.0",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.phonepe.com/en/policy.html",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 2.451,
+   "avgScore": 2.45,
    "dist": {
-    "1": 1170,
+    "1": 1171,
     "2": 71,
-    "3": 60,
-    "4": 84,
-    "5": 615
+    "3": 59,
+    "4": 85,
+    "5": 614
    },
    "themes": [
     {
      "label": "Support unresponsive",
-     "count": 239
+     "count": 237
     },
     {
      "label": "Worst / terrible",
-     "count": 209
+     "count": 212
     },
     {
      "label": "Slow / glitchy",
      "count": 23
     }
    ],
-   "newest": "2026-12-11T09:34:24Z",
-   "oldest": "2026-05-31T08:52:45Z"
+   "newest": "2026-12-12T17:32:29Z",
+   "oldest": "2026-06-01T03:37:32Z"
   },
   "aiSummary": "Users primarily utilize the PhonePe Business app for merchant payment collection and managing business transactions. While some appreciate the platform for its ease of use and transparency in money transfers, the overall sentiment is heavily negative, reflected by a low average rating of 2.45 stars in the sample compared to the store's higher lifetime average. The most frequent complaints center on unresponsive customer support, hidden or unexpected monthly charges for hardware like smart speakers and POS machines, and persistent issues with the KYC and onboarding process. Additionally, merchants express frustration over loan application failures that negatively impact their credit scores and report technical glitches that hinder their daily business operations.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.fastbanking",
@@ -350,8 +350,8 @@
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "maxInstalls": null,
-  "score": 4.8581343,
-  "ratingsCount": 1573063,
+  "score": 4.857849,
+  "ratingsCount": 1573096,
   "developerEmail": "care@kissht.com",
   "icon": "https://play-lh.googleusercontent.com/pLwO2Jjjg14NwVvIcdOm6uEHoNCDahsyH9rTE7G6G6WNPGCGLMao9N9TUcKTmpSSJnzFDHT9HzVD_P_eYTmFWZk",
   "url": "https://play.google.com/store/apps/details?id=com.fastbanking&hl=en&gl=in",
@@ -359,6 +359,7 @@
   "version": "3.0.6",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.kissht.com/privacy-policy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.827,
@@ -366,8 +367,8 @@
     "1": 78,
     "2": 4,
     "3": 3,
-    "4": 16,
-    "5": 1899
+    "4": 15,
+    "5": 1900
    },
    "themes": [
     {
@@ -383,13 +384,12 @@
      "count": 1
     }
    ],
-   "newest": "2026-12-12T12:35:26Z",
-   "oldest": "2026-12-06T04:12:52Z"
+   "newest": "2026-12-12T19:28:59Z",
+   "oldest": "2026-12-06T07:24:21Z"
   },
   "aiSummary": "Based on the sampled data, users who praise the app highlight its smooth, quick, and efficient application process that delivers fast loan approvals and funds hitting accounts sooner than expected, with some noting clear terms and helpful support for specific issues. Conversely, main complaints focus on terrible overall experiences, unresponsive support, delayed loan disbursements, and unexpected charges such as high interest rates, late interest, and EMI bounce penalties. Users also report aggressive recovery tactics when missing payments, poorly managed e-mandate and payment options, and an inability to cancel pending applications. Customers use the app for instant personal loans during financial needs. The rating pattern is notable for being heavily skewed toward five-star ratings out",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.ideopay.user",
@@ -399,8 +399,8 @@
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "maxInstalls": null,
-  "score": 4.8337374,
-  "ratingsCount": 1238704,
+  "score": 4.833729,
+  "ratingsCount": 1238852,
   "developerEmail": "developer@paywithring.com",
   "icon": "https://play-lh.googleusercontent.com/3Mt-M4vwdPmo3sxzrHpT9crQ5ayTOsNnQHzDYgu92Yu6ubvgNKccQyXPAzjAnPpxjKVgATN0gH-0TGCxQwX7",
   "url": "https://play.google.com/store/apps/details?id=com.ideopay.user&hl=en&gl=in",
@@ -408,37 +408,37 @@
   "version": "3.0.6",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.kissht.com/privacy-policy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.886,
+   "avgScore": 4.897,
    "dist": {
-    "1": 50,
-    "2": 4,
+    "1": 44,
+    "2": 5,
     "3": 2,
-    "4": 11,
-    "5": 1933
+    "4": 10,
+    "5": 1939
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 6
+     "count": 4
     },
     {
      "label": "Support unresponsive",
-     "count": 2
+     "count": 1
     },
     {
      "label": "Debited, not credited",
      "count": 1
     }
    ],
-   "newest": "2026-12-12T12:35:18Z",
-   "oldest": "2026-12-09T06:39:46Z"
+   "newest": "2026-12-12T19:29:55Z",
+   "oldest": "2026-12-09T10:25:36Z"
   },
   "aiSummary": "Users who praise the app highlight its fast, digital, and hassle-free onboarding and KYC process, noting that loan approvals and disbursements can occur within minutes. Conversely, negative reviews frequently label the app as fraudulent, citing issues such as failure to approve loans after login, unexpected charges for services like CIBIL score improvements, and difficulties with payment history reconciliation. While the overall store rating is exceptionally high at 4.8, a small but vocal segment of users expresses strong distrust, warning others against using the service due to perceived financial risks. The app is primarily used by individuals seeking quick personal loans, with some users reporting that the platform is understanding of their specific repayment circumstances.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.balancehero.truebalance",
@@ -448,8 +448,8 @@
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "maxInstalls": null,
-  "score": 4.6529284,
-  "ratingsCount": 2889572,
+  "score": 4.652942,
+  "ratingsCount": 2890145,
   "developerEmail": "cs@balancehero.com",
   "icon": "https://play-lh.googleusercontent.com/8yEh8oF4g8UefFVLRxqiX1Z8yzOedT7u1dGys-N34xfUUfygvq7hjhvdqqI5wgldm3nGrUAIm4zfYzd22S5EZRY",
   "url": "https://play.google.com/store/apps/details?id=com.balancehero.truebalance&hl=en&gl=in",
@@ -457,20 +457,21 @@
   "version": "7.37.00",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.truebalance.io/terms-and-conditions/privacy-policy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.489,
+   "avgScore": 4.495,
    "dist": {
-    "1": 156,
-    "2": 28,
-    "3": 73,
-    "4": 168,
-    "5": 1575
+    "1": 152,
+    "2": 29,
+    "3": 72,
+    "4": 171,
+    "5": 1576
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 16
+     "count": 18
     },
     {
      "label": "Support unresponsive",
@@ -481,13 +482,12 @@
      "count": 3
     }
    ],
-   "newest": "2026-12-12T12:34:55Z",
-   "oldest": "2026-12-03T13:58:06Z"
+   "newest": "2026-12-12T19:09:16Z",
+   "oldest": "2026-12-04T00:41:59Z"
   },
   "aiSummary": "The overall sentiment in the sampled reviews is largely positive, reflected in a high average sample rating of about 4.49 stars alongside the store's 4.65 rating. Users who praise the app highlight its quick, seamless payment processes and its usefulness during peak times or for obtaining multiple loans when repaid on time. However, the main complaints focus on poor or unresponsive customer service, unexpected loan denials or failure to increase credit limits after full or early repayments, high interest rates and fees, and issues with automatic or duplicate EMI deductions. Customers use the app as a fintech platform to secure and repay personal loans, though some express frustration over broken promises regarding higher loan limits after closing previous balances.",
   "aiSummaryProvider": "gemini:gemini-2.5-flash",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.branch_international.branch.branch_demo_android",
@@ -497,8 +497,8 @@
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "maxInstalls": null,
-  "score": 4.605758,
-  "ratingsCount": 3726676,
+  "score": 4.605669,
+  "ratingsCount": 3726860,
   "developerEmail": "support@branch.co",
   "icon": "https://play-lh.googleusercontent.com/Mn0LffqPzTVjY3-WBTNXqudshEgojnS4zlGsZ9Z3XGEd0YcX6vwgjfLEe9rUyOuMmeQLz5Cjl7T_vMjQMZr5",
   "url": "https://play.google.com/store/apps/details?id=com.branch_international.branch.branch_demo_android&hl=en&gl=in",
@@ -506,15 +506,16 @@
   "version": "Varies with device",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://branch.co/pp",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 3.889,
+   "avgScore": 3.893,
    "dist": {
-    "1": 462,
-    "2": 45,
-    "3": 52,
-    "4": 135,
-    "5": 1306
+    "1": 460,
+    "2": 44,
+    "3": 54,
+    "4": 134,
+    "5": 1308
    },
    "themes": [
     {
@@ -523,20 +524,19 @@
     },
     {
      "label": "Worst / terrible",
-     "count": 75
+     "count": 76
     },
     {
      "label": "Debited, not credited",
      "count": 25
     }
    ],
-   "newest": "2026-12-12T12:34:28Z",
-   "oldest": "2026-12-02T16:50:10Z"
+   "newest": "2026-12-12T19:01:16Z",
+   "oldest": "2026-12-03T03:45:23Z"
   },
   "aiSummary": "Based on the provided review sample, users with positive experiences praise the clear procedure requiring just a mobile number, PAN card, and Aadhaar card for quick verification, with some noting that past loans were credited smoothly and on time. However, the sample shows a notable polarization with a high number of one-star ratings alongside the five-star reviews. The main complaints center on unresponsive customer support, delayed or missing disbursements where loan statuses show as in progress or disbursed without funds reaching bank accounts, and automated AI systems repeatedly calling and threatening legal notice despite payments already being made. Additionally, users report issues with ballooning outstanding repayment amounts during financial difficulties, and returning users express frustration over suddenly becoming ineligible for new loans despite maintaining good repayment histories.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.mpokket.app",
@@ -546,8 +546,8 @@
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "maxInstalls": null,
-  "score": 4.59241,
-  "ratingsCount": 2948978,
+  "score": 4.592387,
+  "ratingsCount": 2949069,
   "developerEmail": "info@mpokket.com",
   "icon": "https://play-lh.googleusercontent.com/M9-TIks2_8gWJDSn6pjtt74hxNUGOOoxnLA3ge0h_ZqwmoiqsqbfqsehoZILiFIcmb4utf0ByvI6joGtSJ7BAA",
   "url": "https://play.google.com/store/apps/details?id=com.mpokket.app&hl=en&gl=in",
@@ -555,37 +555,37 @@
   "version": "4.5.1",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.mpokket.in/privacy-and-data-storage-policy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.324,
+   "avgScore": 4.317,
    "dist": {
-    "1": 293,
-    "2": 30,
+    "1": 297,
+    "2": 28,
     "3": 21,
-    "4": 49,
-    "5": 1607
+    "4": 52,
+    "5": 1602
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 47
+     "count": 46
     },
     {
      "label": "Support unresponsive",
-     "count": 34
+     "count": 35
     },
     {
      "label": "Blocked / locked wallet",
      "count": 11
     }
    ],
-   "newest": "2026-12-12T12:35:04Z",
-   "oldest": "2026-11-29T08:30:09Z"
+   "newest": "2026-12-12T19:23:41Z",
+   "oldest": "2026-11-29T12:05:43Z"
   },
   "aiSummary": "Users generally praise mPokket for providing quick access to small loans, making it a convenient financial resource for students and young professionals during emergencies. However, the app faces significant criticism regarding high interest rates, excessive penalty charges, and a lack of responsive customer support. Many long-term users express frustration over stagnant or reduced credit limits despite maintaining good repayment histories, as well as difficulties in managing or canceling automatic payment mandates. While the app maintains a high overall store rating, the review distribution shows a notable polarization, with a substantial number of one-star ratings highlighting issues with account blocking and technical errors.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.csam.icici.bank.imobile",
@@ -595,8 +595,8 @@
   "installs": "50,000,000+",
   "minInstalls": 50000000,
   "maxInstalls": null,
-  "score": 4.6036515,
-  "ratingsCount": 6738147,
+  "score": 4.603717,
+  "ratingsCount": 6738303,
   "developerEmail": "imobileapps@icicibank.com",
   "icon": "https://play-lh.googleusercontent.com/dmco3u7SKC9ldQVrGknBkeNeaMUVYAcWzo1hNtb4AbxIcR_EP-0drTWvDhi3C_wC7ul5oynYpKJBVZhKr4GCAA",
   "url": "https://play.google.com/store/apps/details?id=com.csam.icici.bank.imobile&hl=en&gl=in",
@@ -604,15 +604,16 @@
   "version": "32.0",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.icici.bank.in/privacy.page",
+  "presetCategory": "bank",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 3.644,
+   "avgScore": 3.643,
    "dist": {
-    "1": 538,
-    "2": 70,
+    "1": 539,
+    "2": 69,
     "3": 91,
-    "4": 167,
-    "5": 1134
+    "4": 168,
+    "5": 1133
    },
    "themes": [
     {
@@ -621,20 +622,19 @@
     },
     {
      "label": "Slow / glitchy",
-     "count": 63
+     "count": 65
     },
     {
      "label": "Support unresponsive",
-     "count": 58
+     "count": 59
     }
    ],
-   "newest": "2026-12-12T12:28:06Z",
-   "oldest": "2026-11-07T08:17:26Z"
+   "newest": "2026-12-12T17:59:21Z",
+   "oldest": "2026-11-07T11:12:15Z"
   },
   "aiSummary": "Users generally appreciate the app for its utility in managing credit cards and tracking payments, with many long-term customers finding it helpful for banking tasks. However, the app suffers from a polarized rating distribution, as evidenced by a high volume of one-star reviews that frequently cite poor performance, glitches, and unresponsive customer support. Common technical complaints include issues with dark mode visibility, forced app closures, and confusing navigation regarding payment receipts and autopay status. Users also express frustration over mandatory Android version upgrades and security concerns regarding unauthorized transactions.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "bank"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "app.oolka.com",
@@ -644,8 +644,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.8313446,
-  "ratingsCount": 192176,
+  "score": 4.8320107,
+  "ratingsCount": 192651,
   "developerEmail": "help@oolka.in",
   "icon": "https://play-lh.googleusercontent.com/R6NKEKiz_FSvakgVa45mfKR_MVxLwt8kUHvCH3LtCqD3ElXdIAi6PyInlvBj6Q0bVrkGfXjhYV90uqiqSiaGyg",
   "url": "https://play.google.com/store/apps/details?id=app.oolka.com&hl=en&gl=in",
@@ -653,15 +653,16 @@
   "version": "2.6.91",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.oolka.in/privacy-policy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.769,
+   "avgScore": 4.771,
    "dist": {
     "1": 77,
     "2": 6,
-    "3": 15,
-    "4": 107,
-    "5": 1795
+    "3": 14,
+    "4": 105,
+    "5": 1798
    },
    "themes": [
     {
@@ -677,13 +678,12 @@
      "count": 1
     }
    ],
-   "newest": "2026-12-12T12:32:38Z",
-   "oldest": "2026-12-01T05:35:10Z"
+   "newest": "2026-12-12T19:23:14Z",
+   "oldest": "2026-12-01T12:14:59Z"
   },
   "aiSummary": "Users generally praise the app for its user-friendly interface and helpful customer support, with many reviewers expressing satisfaction with the convenience of having financial information in one place. However, significant complaints center on privacy concerns regarding the requirement to provide PAN card details and subscription fees before accessing credit scores. Some users report negative experiences involving unauthorized payments, persistent marketing calls, and a lack of effective resolution from support when issues arise. The app appears to be used primarily by individuals seeking to manage credit scores and loan information, though the high overall rating contrasts with specific reports of technical glitches and perceived fraudulent activity.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "in.rebase.app",
@@ -693,8 +693,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.791503,
-  "ratingsCount": 710730,
+  "score": 4.791186,
+  "ratingsCount": 710947,
   "developerEmail": "help@smartcoin.co.in",
   "icon": "https://play-lh.googleusercontent.com/1--Q3ae8OkzRSV91drw7cd7iuMTk5axiiMQ7RRL3xVKfzVbALP0eUGwMaqZ-xJqruooENVRvt99Mt4A1Z6iIoA",
   "url": "https://play.google.com/store/apps/details?id=in.rebase.app&hl=en&gl=in",
@@ -702,14 +702,15 @@
   "version": "6.3.5",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.smartcoin.co.in/images/app/consent/document/english/privacy_policy_v5.html",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.324,
+   "avgScore": 4.32,
    "dist": {
-    "1": 273,
+    "1": 276,
     "2": 28,
-    "3": 29,
-    "4": 119,
+    "3": 27,
+    "4": 118,
     "5": 1551
    },
    "themes": [
@@ -719,20 +720,19 @@
     },
     {
      "label": "Worst / terrible",
-     "count": 53
+     "count": 55
     },
     {
      "label": "Debited, not credited",
      "count": 30
     }
    ],
-   "newest": "2026-12-12T12:24:36Z",
-   "oldest": "2026-11-28T03:09:36Z"
+   "newest": "2026-12-12T19:29:41Z",
+   "oldest": "2026-11-28T07:23:09Z"
   },
   "aiSummary": "Users generally praise Olyv for its quick loan disbursal, low interest rates, and the availability of discounts for first-time borrowers. However, the app faces significant criticism regarding unresponsive customer support and failures to disburse approved loan amounts within promised timeframes. Some users also report technical issues such as duplicate EMI charges or difficulties reapplying for new loans after clearing previous ones. While many users utilize the platform for urgent, small-scale financial needs, the high volume of one-star reviews highlights a notable polarization between satisfied repeat customers and those experiencing unresolved transaction delays.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.ltfs.d2c",
@@ -742,8 +742,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.713813,
-  "ratingsCount": 217566,
+  "score": 4.714397,
+  "ratingsCount": 217629,
   "developerEmail": "ltfs-mobileapp@ltfs.com",
   "icon": "https://play-lh.googleusercontent.com/tBCtFJlN0F03OKR1m3XDjqJY7iKpIbdv_2XafSQNoFdH_D5GZNGZDsXc9avatrX-q6WouoRy60ammI_QjsABvA",
   "url": "https://play.google.com/store/apps/details?id=com.ltfs.d2c&hl=en&gl=in",
@@ -751,20 +751,21 @@
   "version": "3.3.6",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.ltfinance.com/privacy-policy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.644,
+   "avgScore": 4.651,
    "dist": {
-    "1": 143,
+    "1": 140,
     "2": 10,
     "3": 22,
-    "4": 65,
-    "5": 1760
+    "4": 64,
+    "5": 1764
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 23
+     "count": 22
     },
     {
      "label": "Support unresponsive",
@@ -775,13 +776,12 @@
      "count": 4
     }
    ],
-   "newest": "2026-12-12T05:49:46Z",
-   "oldest": "2026-10-02T03:57:33Z"
+   "newest": "2026-12-12T18:26:28Z",
+   "oldest": "2026-10-03T01:29:06Z"
   },
   "aiSummary": "The L&T Finance PLANET app maintains a high average rating of 4.64 stars, with the vast majority of users awarding it five stars for its quick loan disbursement, efficient service, and straightforward interface. Conversely, dissatisfied users frequently label the experience as poor, citing unresponsive customer support, rude interactions with staff, and a lack of transparency regarding loan details and additional charges. Common complaints include frustration over EMI bounce fees, aggressive collection reminders, and technical issues such as inaccurate loan status displays. Users primarily utilize the platform for vehicle financing and personal loans, though some note a lack of features like foreclosure or part-payment options.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.flexsalary",
@@ -791,8 +791,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.5860624,
-  "ratingsCount": 69077,
+  "score": 4.585834,
+  "ratingsCount": 69078,
   "developerEmail": "kushi@flexsalary.com",
   "icon": "https://play-lh.googleusercontent.com/Z-lVD5UD43IEo-XSCx1rZuqKSmVLgHDGxkEpRPhRckmqFA-VqKuqhOpF5wX3zu4z3K3kgehhsT04HFc2A7_0bwY",
   "url": "https://play.google.com/store/apps/details?id=com.flexsalary&hl=en&gl=in",
@@ -800,15 +800,16 @@
   "version": "4.4.5",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.flexsalary.com/terms-and-conditions.php",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.166,
+   "avgScore": 4.165,
    "dist": {
     "1": 390,
     "2": 19,
-    "3": 12,
+    "3": 13,
     "4": 27,
-    "5": 1552
+    "5": 1551
    },
    "themes": [
     {
@@ -824,13 +825,12 @@
      "count": 26
     }
    ],
-   "newest": "2026-12-12T09:12:32Z",
-   "oldest": "2026-09-03T06:41:57Z"
+   "newest": "2026-12-12T16:40:21Z",
+   "oldest": "2026-09-03T06:42:34Z"
   },
   "aiSummary": "Users generally appreciate the app for its ability to provide quick financial assistance during emergencies, with some reporting fast loan approvals. However, the app has a polarized rating distribution, with a significant number of one-star reviews highlighting issues like unresponsive customer support, technical failures during the e-mandate process, and instances where funds were debited but not credited. Common complaints also include high interest rates, aggressive marketing through excessive SMS and unsolicited calls, and difficulties with loan foreclosure. Users often turn to this app for urgent monetary needs, but many express frustration over poor communication and perceived lack of transparency regarding billing and repayment.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.finance.loan.emicalculator",
@@ -840,8 +840,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.637875,
-  "ratingsCount": 138117,
+  "score": 4.6382504,
+  "ratingsCount": 138136,
   "developerEmail": "emicalculator@cred.club",
   "icon": "https://play-lh.googleusercontent.com/47xWu7_v1hFB0HQNpZPQRl3mpRkIG9lh_7pmZRmG4jHAlnCiYy22y521GPbXiVczx-dMv9ms2UgoPld8-ZBkLw",
   "url": "https://play.google.com/store/apps/details?id=com.finance.loan.emicalculator&hl=en&gl=in",
@@ -849,15 +849,16 @@
   "version": "22.0.4",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://cred.club/emicalculator/privacy-policy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.074,
+   "avgScore": 4.075,
    "dist": {
     "1": 315,
     "2": 49,
-    "3": 101,
+    "3": 100,
     "4": 242,
-    "5": 1293
+    "5": 1294
    },
    "themes": [
     {
@@ -873,13 +874,12 @@
      "count": 6
     }
    ],
-   "newest": "2026-12-12T06:27:13Z",
-   "oldest": "2025-06-09T06:53:35Z"
+   "newest": "2026-12-12T16:25:43Z",
+   "oldest": "2025-06-09T09:57:20Z"
   },
   "aiSummary": "Users generally appreciate the app for its ability to calculate EMIs, compare loans, and provide helpful investment tools. However, the overall experience is significantly hampered by an excessive volume of advertisements that often trigger upon clicking buttons or navigating the interface. Many long-term users have expressed frustration with recent updates, citing a difficult new design, the removal of previously available features like principal balance tracking, and the introduction of subscription fees. The app appears to be used by individuals for financial planning, though some users find the frequent interruptions and technical glitches make it nearly unusable in professional or client-facing settings. While the store rating remains high at 4.6, the sample data shows a polarized distribution with a notable number of one-star reviews centered on these usability and monetization concerns.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.lendingplate",
@@ -889,8 +889,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.5412827,
-  "ratingsCount": 367140,
+  "score": 4.5411625,
+  "ratingsCount": 367196,
   "developerEmail": "care@lendingplate.com",
   "icon": "https://play-lh.googleusercontent.com/QhHzweBRLTbhJzowtRROu9No_IX85haCAsHcz7pvcO_0hADZJLADPQ72GM_c1bDhzLtcLXnAHcYrCJa92a-qEdA",
   "url": "https://play.google.com/store/apps/details?id=com.lendingplate&hl=en&gl=in",
@@ -898,20 +898,21 @@
   "version": "12.9",
   "contentRating": "Rated for 18+",
   "privacyPolicy": "https://lendingplate.com/policies#policies",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.561,
+   "avgScore": 4.554,
    "dist": {
-    "1": 199,
+    "1": 202,
     "2": 10,
     "3": 6,
-    "4": 41,
-    "5": 1744
+    "4": 42,
+    "5": 1740
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 38
+     "count": 40
     },
     {
      "label": "Support unresponsive",
@@ -922,13 +923,12 @@
      "count": 10
     }
    ],
-   "newest": "2026-12-12T12:30:03Z",
-   "oldest": "2026-12-01T00:25:33Z"
+   "newest": "2026-12-12T18:00:38Z",
+   "oldest": "2026-12-01T00:40:50Z"
   },
   "aiSummary": "The app maintains a high average rating of 4.56 stars, with the vast majority of users providing 5-star feedback. Satisfied customers frequently use the platform to fund personal milestones, educational courses, or household purchases when traditional bank loans are inaccessible. Conversely, negative reviews highlight significant frustration regarding high interest rates, excessive processing fees, and unprofessional conduct by recovery agents. Other common failure modes include technical glitches during the e-sign or verification process, unresponsive customer support, and reports of funds being debited without proper credit.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.hdbfs.myportal",
@@ -938,8 +938,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.596712,
-  "ratingsCount": 183674,
+  "score": 4.597749,
+  "ratingsCount": 183770,
   "developerEmail": "customer.support@hdbfs.com",
   "icon": "https://play-lh.googleusercontent.com/cCz9hmw6-CdTqK19_lgdWKKpOv61cCsyRF89kwJi9UGZ2gv-oM6JJKGYwuFwEx9RrqQ2nQjfy3oEB5kaZPqT",
   "url": "https://play.google.com/store/apps/details?id=com.hdbfs.myportal&hl=en&gl=in",
@@ -947,15 +947,16 @@
   "version": "2.9.0",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.hdbfs.com/app-privacy-policy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.152,
+   "avgScore": 4.154,
    "dist": {
-    "1": 309,
+    "1": 307,
     "2": 36,
-    "3": 91,
+    "3": 92,
     "4": 171,
-    "5": 1393
+    "5": 1394
    },
    "themes": [
     {
@@ -971,13 +972,12 @@
      "count": 11
     }
    ],
-   "newest": "2026-12-12T12:20:43Z",
-   "oldest": "2026-10-11T08:05:24Z"
+   "newest": "2026-12-12T19:20:35Z",
+   "oldest": "2026-10-11T11:50:09Z"
   },
   "aiSummary": "Users generally praise the app for its quick and smooth loan application process, with some customers reporting approvals in as little as five minutes. However, the app holds a polarized rating distribution, as many users report significant frustrations with technical glitches, login failures, and unresponsive customer support. Common complaints involve misleading information regarding interest rates, unexpected charges, and aggressive recovery practices that do not align with the terms initially presented by staff. The app is primarily used for managing personal, two-wheeler, and mobile loans, though users frequently express concerns over a lack of transparency regarding hidden fees and repayment schedules.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.citrus.citruspay",
@@ -987,8 +987,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.5902033,
-  "ratingsCount": 597201,
+  "score": 4.590191,
+  "ratingsCount": 597226,
   "developerEmail": "hello@lazypay.in",
   "icon": "https://play-lh.googleusercontent.com/gRxyrXv9acUb6Nynr-E_7KQy7PHvL28FTK2gPZFS3TK8AXdLfWI_dVgZKu73Q-MvaDxERb-07YJMigzfjFvDlQ",
   "url": "https://play.google.com/store/apps/details?id=com.citrus.citruspay&hl=en&gl=in",
@@ -996,15 +996,16 @@
   "version": "14.37.0",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://secure.lazypay.in/mobile/privacy-policy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 3.291,
+   "avgScore": 3.289,
    "dist": {
-    "1": 767,
+    "1": 768,
     "2": 45,
     "3": 47,
     "4": 121,
-    "5": 1020
+    "5": 1019
    },
    "themes": [
     {
@@ -1020,13 +1021,12 @@
      "count": 32
     }
    ],
-   "newest": "2026-12-12T10:31:25Z",
-   "oldest": "2026-04-03T15:19:36Z"
+   "newest": "2026-12-12T16:11:05Z",
+   "oldest": "2026-04-03T17:20:31Z"
   },
   "aiSummary": "Users appreciate the app for its convenient one-tap checkout and its utility in managing daily expenses for services like Zomato and grocery platforms. However, the app faces significant criticism, reflected in a polarized rating distribution where nearly 40 percent of sampled reviews are one-star, driven by reports of unresponsive customer support and blocked accounts. Common complaints include unauthorized loan activations, unexpected impacts on CIBIL credit scores, and issues with payment processing or billing cycles. Users typically rely on the app for small-scale credit limits and express loans, though many express frustration over security concerns and perceived unethical practices regarding repayment reporting.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.rupeeredee.app",
@@ -1036,8 +1036,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.5747733,
-  "ratingsCount": 411453,
+  "score": 4.5758667,
+  "ratingsCount": 411478,
   "developerEmail": "care@rupeeredee.com",
   "icon": "https://play-lh.googleusercontent.com/zg1XeWKGCXcBFPmBHxkFPXn6WkY4nqKdM4A2I2XpeOygzH2ynFuhifQb2GQSTvUs2jOXCVtaus1hv8VpK1Rd",
   "url": "https://play.google.com/store/apps/details?id=com.rupeeredee.app&hl=en&gl=in",
@@ -1045,15 +1045,16 @@
   "version": "3.46.2",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://rupeeredee.com/MM_PRIVACY_POLICY.html/",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 3.534,
+   "avgScore": 3.536,
    "dist": {
-    "1": 633,
-    "2": 51,
+    "1": 631,
+    "2": 52,
     "3": 57,
     "4": 134,
-    "5": 1125
+    "5": 1126
    },
    "themes": [
     {
@@ -1069,13 +1070,12 @@
      "count": 45
     }
    ],
-   "newest": "2026-12-12T12:19:26Z",
-   "oldest": "2026-09-26T20:49:13Z"
+   "newest": "2026-12-12T19:23:07Z",
+   "oldest": "2026-09-27T03:06:12Z"
   },
   "aiSummary": "Users who rate the app highly often describe it as a helpful resource during financial emergencies and appreciate its speed and reliability in providing loans. However, the app has a polarized rating distribution, with a significant number of one-star reviews highlighting severe frustrations. The most frequent complaints involve loans being approved without the funds actually being credited to the user's account, alongside reports of unresponsive customer support and high penalty charges for late payments. Users also express concerns regarding high interest rates and difficulties in obtaining an NOC after repayment, with some noting that the app occasionally fails to log them in or process auto-payments correctly.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.earlysalary.android",
@@ -1085,8 +1085,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.5718284,
-  "ratingsCount": 595584,
+  "score": 4.5736327,
+  "ratingsCount": 595707,
   "developerEmail": "care@fibe.in",
   "icon": "https://play-lh.googleusercontent.com/pPMBFSh6KthfSK7-R3AxOP33okP8XpZmoaMNfyaAgO0TB9oFbZklhrSt9dNjGYogXTSes4tKNb6pzNl6wodaJxw",
   "url": "https://play.google.com/store/apps/details?id=com.earlysalary.android&hl=en&gl=in",
@@ -1094,20 +1094,21 @@
   "version": "3.7.7",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://fibe.in/privacy-policy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.521,
+   "avgScore": 4.574,
    "dist": {
-    "1": 216,
+    "1": 194,
     "2": 8,
-    "3": 24,
-    "4": 23,
-    "5": 1729
+    "3": 16,
+    "4": 21,
+    "5": 1761
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 42
+     "count": 38
     },
     {
      "label": "Support unresponsive",
@@ -1118,13 +1119,12 @@
      "count": 2
     }
    ],
-   "newest": "2026-12-12T12:36:06Z",
-   "oldest": "2026-11-23T17:08:22Z"
+   "newest": "2026-12-12T19:05:20Z",
+   "oldest": "2026-11-25T16:25:37Z"
   },
   "aiSummary": "Users generally praise the app for its clean, intuitive interface, smooth KYC process, and the speed at which funds are credited to their accounts. While the overall rating is high, a significant portion of negative feedback centers on unprofessional behavior, alleged harassment by recovery agents, and concerns regarding data privacy. Some users report frustration with customer support, unexpected daily charges, and issues with the auto-debit or disbursement process. The app is primarily used by salaried individuals seeking quick access to personal loans and credit facilities.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.pocketly",
@@ -1134,8 +1134,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.560668,
-  "ratingsCount": 318117,
+  "score": 4.558819,
+  "ratingsCount": 318286,
   "developerEmail": "support@pocketly.in",
   "icon": "https://play-lh.googleusercontent.com/r6IRF45uAwjc-Pn3aJ-qrLGjr0pOaHbjtxW5bbbMMqSDvFrmPqbwWWj5rL3Sn_eN28MN7twafAelUwf427snug",
   "url": "https://play.google.com/store/apps/details?id=com.pocketly&hl=en&gl=in",
@@ -1143,37 +1143,37 @@
   "version": "8.5",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://pocketly.in/privacy-policy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.231,
+   "avgScore": 4.229,
    "dist": {
-    "1": 260,
-    "2": 42,
+    "1": 262,
+    "2": 43,
     "3": 84,
-    "4": 203,
-    "5": 1411
+    "4": 198,
+    "5": 1413
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 24
+     "count": 25
     },
     {
      "label": "Support unresponsive",
-     "count": 12
+     "count": 13
     },
     {
      "label": "Blocked / locked wallet",
      "count": 2
     }
    ],
-   "newest": "2026-12-12T12:34:50Z",
-   "oldest": "2026-11-25T11:54:42Z"
+   "newest": "2026-12-12T18:41:19Z",
+   "oldest": "2026-11-25T15:23:48Z"
   },
   "aiSummary": "Users generally praise the app for providing quick access to funds during financial emergencies and for increasing credit limits after timely repayments. However, the app receives a notable number of negative reviews from users who experience sudden loan rejections or restricted credit limits despite maintaining a perfect repayment history. Common complaints include unresponsive customer support, technical issues with transaction processing, and frustration over unexpected policy changes during the disbursement stage. Many users appear to rely on the service for urgent personal or medical expenses, leading to significant dissatisfaction when the promised funds are not delivered at the final step.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.zype.mobile",
@@ -1183,8 +1183,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.555745,
-  "ratingsCount": 93377,
+  "score": 4.5560317,
+  "ratingsCount": 93382,
   "developerEmail": "support@getzype.com",
   "icon": "https://play-lh.googleusercontent.com/t5bWbUnpJljuhoCvhQIM2T-U4sBl6D31zBWJdcCn2eXHd5EKgYQto0fRblWM3mRCv11KKyAfWetZ5uE38gbR",
   "url": "https://play.google.com/store/apps/details?id=com.zype.mobile&hl=en&gl=in",
@@ -1192,20 +1192,21 @@
   "version": "2.6.9",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.getzype.com/privacy-policy/",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.525,
+   "avgScore": 4.524,
    "dist": {
-    "1": 183,
+    "1": 184,
     "2": 12,
     "3": 19,
-    "4": 144,
+    "4": 143,
     "5": 1642
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 32
+     "count": 33
     },
     {
      "label": "Support unresponsive",
@@ -1216,13 +1217,12 @@
      "count": 3
     }
    ],
-   "newest": "2026-12-12T12:31:45Z",
-   "oldest": "2026-10-24T09:32:59Z"
+   "newest": "2026-12-12T17:38:57Z",
+   "oldest": "2026-10-24T10:29:04Z"
   },
   "aiSummary": "Users frequently praise Zype for its smooth, user-friendly interface and the speed of its loan disbursement process, often describing it as a reliable solution for financial emergencies. Conversely, the primary complaints center on the aggressive and unprofessional behavior of the collection team, including reports of harassment toward borrowers and their contacts. Other significant failure modes involve unresponsive customer support and technical issues regarding the accurate reflection of payments or loan foreclosures. While the app maintains a high overall rating, the negative feedback highlights a stark divide between those who value the quick access to funds and those who experience distress due to rigid collection practices and poor service communication.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.portal.hcin",
@@ -1232,8 +1232,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.5532165,
-  "ratingsCount": 787605,
+  "score": 4.5532827,
+  "ratingsCount": 787669,
   "developerEmail": "care@homecredit.co.in",
   "icon": "https://play-lh.googleusercontent.com/ptaUdyCdh7qvyie6CCGjAWzeJe1njvBWoecUDTRShj_L35c8mgHfjQxQEWhMWsDKG7d44rp_brGyo40im6L3",
   "url": "https://play.google.com/store/apps/details?id=com.portal.hcin&hl=en&gl=in",
@@ -1241,37 +1241,37 @@
   "version": "4.67.1",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.homecredit.co.in/privacy-policy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.164,
+   "avgScore": 4.162,
    "dist": {
-    "1": 317,
+    "1": 318,
     "2": 36,
     "3": 84,
-    "4": 128,
-    "5": 1435
+    "4": 129,
+    "5": 1433
    },
    "themes": [
     {
      "label": "Support unresponsive",
-     "count": 43
+     "count": 44
     },
     {
      "label": "Worst / terrible",
-     "count": 29
+     "count": 30
     },
     {
      "label": "Blocked / locked wallet",
      "count": 8
     }
    ],
-   "newest": "2026-12-12T12:10:07Z",
-   "oldest": "2026-10-11T11:27:55Z"
+   "newest": "2026-12-12T17:37:29Z",
+   "oldest": "2026-10-11T16:37:03Z"
   },
   "aiSummary": "Users appreciate the app for its accessibility, noting that it provides easy loan approvals for first-time borrowers with minimal documentation and does not strictly require a high credit score. Conversely, the primary complaints center on unresponsive customer support, with users frequently reporting that emails and calls fail to resolve issues regarding blocked accounts, delayed loan disbursements, or payment settlement errors. Some users also express frustration over high interest rates and aggressive collection tactics during personal hardships. The app maintains a generally positive rating, though the significant number of one-star reviews highlights a recurring pattern of dissatisfaction with the company's communication and administrative processes.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.innofinsolutions.instamoney",
@@ -1281,8 +1281,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.49916,
-  "ratingsCount": 2496913,
+  "score": 4.4991803,
+  "ratingsCount": 2497061,
   "developerEmail": "cs@instamoney.app",
   "icon": "https://play-lh.googleusercontent.com/Cxip-TmlZ1GgtTjX9_rYk3-O8U-8MxtXwk2mhBoVXe20_-rQFaJL7nIVg2zDIv8gqhPmQ2eEO8AFBXE0hUbi",
   "url": "https://play.google.com/store/apps/details?id=com.innofinsolutions.instamoney&hl=en&gl=in",
@@ -1290,37 +1290,37 @@
   "version": "5.9.4",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.instamoney.app/privacy-policy/",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 3.671,
+   "avgScore": 3.67,
    "dist": {
-    "1": 574,
+    "1": 576,
     "2": 26,
-    "3": 55,
-    "4": 174,
-    "5": 1171
+    "3": 54,
+    "4": 171,
+    "5": 1173
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 60
+     "count": 63
     },
     {
      "label": "Support unresponsive",
-     "count": 15
+     "count": 14
     },
     {
      "label": "Debited, not credited",
-     "count": 12
+     "count": 11
     }
    ],
-   "newest": "2026-12-12T12:15:59Z",
-   "oldest": "2026-12-03T12:17:30Z"
+   "newest": "2026-12-12T18:22:55Z",
+   "oldest": "2026-12-03T14:12:10Z"
   },
   "aiSummary": "Users who have a positive experience with the app appreciate the convenience of obtaining loans during financial emergencies and find the interface clear for navigating loan information. However, the app has a polarized rating distribution, with a significant number of one-star reviews highlighting serious concerns regarding upfront processing fees that are charged even when loan applications are subsequently rejected. Many users report frustration with unresponsive customer support and a lack of clear channels to resolve issues like account updates or missing funds. The app is primarily used by individuals seeking quick access to credit, but many report feeling misled by the application process and the high cost of service fees.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "in.hanafintech",
@@ -1330,8 +1330,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.5014915,
-  "ratingsCount": 2921831,
+  "score": 4.5015564,
+  "ratingsCount": 2922176,
   "developerEmail": "service@payrupikloan.in",
   "icon": "https://play-lh.googleusercontent.com/3x3YDgscVLaiazupNTHX4dVLWWPK4UirZo0NoDYWX7EZna3jRIQm07YilgLvjhrZlYmd1NYpS6ZjGVBTNdLy",
   "url": "https://play.google.com/store/apps/details?id=in.hanafintech&hl=en&gl=in",
@@ -1339,37 +1339,37 @@
   "version": "3.0.6",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://app-api.payrupikloan.in/wap/agreement?name=Privacy_Policy&system=Agreements",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.215,
+   "avgScore": 4.21,
    "dist": {
-    "1": 244,
-    "2": 56,
-    "3": 103,
-    "4": 220,
-    "5": 1377
+    "1": 246,
+    "2": 58,
+    "3": 100,
+    "4": 221,
+    "5": 1375
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 29
+     "count": 28
     },
     {
      "label": "Support unresponsive",
-     "count": 8
+     "count": 7
     },
     {
      "label": "Debited, not credited",
      "count": 3
     }
    ],
-   "newest": "2026-12-12T12:35:24Z",
-   "oldest": "2026-11-30T15:24:53Z"
+   "newest": "2026-12-12T19:28:58Z",
+   "oldest": "2026-11-30T19:19:56Z"
   },
   "aiSummary": "Users frequently praise the app for its fast loan disbursal and its utility during financial emergencies, with some noting the availability of multilingual customer support. Conversely, negative reviews highlight aggressive collection practices, including harassment of contacts, and complaints regarding hidden fees, high interest rates, and short repayment windows. Many users express frustration over sudden loan application rejections despite having a history of timely repayments. The app is primarily used for quick access to personal funds, and while it maintains a high average rating, the review distribution shows a significant polarization between satisfied customers and those reporting severe service issues.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.nirafinance.customer",
@@ -1379,8 +1379,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.458387,
-  "ratingsCount": 365551,
+  "score": 4.458611,
+  "ratingsCount": 365542,
   "developerEmail": "support@nirafinance.com",
   "icon": "https://play-lh.googleusercontent.com/QD9N_gocl2cQzgLtmQLXKOEna2_Lf2wMeHQOWE2sp6t1Yq6yJ2a9Zu1ZoXMuxO98ZSOOb5lMbVjLD7OwluYkFA",
   "url": "https://play.google.com/store/apps/details?id=com.nirafinance.customer&hl=en&gl=in",
@@ -1388,6 +1388,7 @@
   "version": "8.2.4",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://nirafinance.com/privacy-policy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.276,
@@ -1405,7 +1406,7 @@
     },
     {
      "label": "Support unresponsive",
-     "count": 22
+     "count": 21
     },
     {
      "label": "Debited, not credited",
@@ -1413,12 +1414,11 @@
     }
    ],
    "newest": "2026-12-12T11:49:51Z",
-   "oldest": "2026-11-05T00:18:14Z"
+   "oldest": "2026-11-04T17:01:48Z"
   },
   "aiSummary": "Users who rate the NIRA app highly praise its quick loan disbursement process and its effectiveness in helping them manage or improve their credit scores. Conversely, negative reviews frequently highlight significant technical failures, particularly regarding the app's payment portal, which prevents users from repaying EMIs on time. Many dissatisfied customers report that auto-debit systems fail to trigger, leading to frustration when they are subsequently penalized for late payments despite their attempts to resolve the issue. Support responsiveness is a recurring point of contention, with users expressing difficulty in reaching the team via email or WhatsApp to address these technical glitches. The app is often used by individuals seeking urgent financial assistance for personal or medical needs, though some users report being stuck in the application process without clear feedback on their status.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.fatakpay",
@@ -1428,8 +1428,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.4692607,
-  "ratingsCount": 363228,
+  "score": 4.4689054,
+  "ratingsCount": 363548,
   "developerEmail": "support@fatakpay.com",
   "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaO2YDnyRFUJibHHj4Oua54x6YJPDeMrk5pBYT-PSpvYyRWQ7aeXbw9JyOFjlO5EbAPwC1faJivhcRsy9F1C2iz_Dit8Yo-",
   "url": "https://play.google.com/store/apps/details?id=com.fatakpay&hl=en&gl=in",
@@ -1437,20 +1437,21 @@
   "version": "6.26.1",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://fatakpay.com/privacy-policy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.571,
+   "avgScore": 4.559,
    "dist": {
-    "1": 178,
+    "1": 182,
     "2": 12,
-    "3": 23,
-    "4": 65,
-    "5": 1722
+    "3": 26,
+    "4": 67,
+    "5": 1713
    },
    "themes": [
     {
      "label": "Support unresponsive",
-     "count": 32
+     "count": 33
     },
     {
      "label": "Worst / terrible",
@@ -1461,13 +1462,12 @@
      "count": 16
     }
    ],
-   "newest": "2026-12-12T12:25:34Z",
-   "oldest": "2026-12-09T02:22:19Z"
+   "newest": "2026-12-12T19:06:13Z",
+   "oldest": "2026-12-09T02:32:59Z"
   },
   "aiSummary": "Users who rate the app highly praise its clean interface, the convenience of a fully digital loan application process, and its utility for accessing emergency funds. Conversely, the most frequent complaints center on significant delays or failures in loan disbursement, with many users reporting that funds were not credited to their bank accounts despite approval. Other critical issues include unresponsive customer support, difficulties completing EMI payments, and reports of aggressive collection tactics. The app maintains a high overall rating, yet the significant volume of one-star reviews highlights a recurring pattern of frustration regarding technical reliability and poor service communication.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.muthootfinance.imuthoot",
@@ -1477,8 +1477,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.3981996,
-  "ratingsCount": 231019,
+  "score": 4.3984084,
+  "ratingsCount": 231021,
   "developerEmail": "muthootfinanceapp@gmail.com",
   "icon": "https://play-lh.googleusercontent.com/38VUlnNABSbofoYtQCs3aLf6gKno6klUgh8hs51rfBY2CU5Bzy52LxQ1T3aPXR7wjuyjgpZmLqDezKMbPabrLQ",
   "url": "https://play.google.com/store/apps/details?id=com.muthootfinance.imuthoot&hl=en&gl=in",
@@ -1486,6 +1486,7 @@
   "version": "v5.2",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://imuthoot.muthootfinance.com/Privacy/PrivacyPolicy.html",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 3.751,
@@ -1493,8 +1494,8 @@
     "1": 514,
     "2": 57,
     "3": 66,
-    "4": 139,
-    "5": 1224
+    "4": 140,
+    "5": 1223
    },
    "themes": [
     {
@@ -1503,20 +1504,19 @@
     },
     {
      "label": "Support unresponsive",
-     "count": 32
+     "count": 33
     },
     {
      "label": "Slow / glitchy",
      "count": 12
     }
    ],
-   "newest": "2026-12-12T07:45:07Z",
-   "oldest": "2026-08-06T00:52:05Z"
+   "newest": "2026-12-12T13:37:56Z",
+   "oldest": "2026-08-06T04:05:09Z"
   },
   "aiSummary": "The app holds an overall store rating of about 4.4 out of 5 stars based on over 230,000 ratings, though the sampled reviews average 3.75 stars with a polarized distribution heavily leaning toward five-star and one-star reviews. Users who leave positive feedback praise the app for offering a quick and easy way to manage gold loans and transact without visiting a branch in person, alongside compliments for supportive branch staff. Conversely, main complaints focus on terrible service, unresponsive support, slow or glitchy performance, high interest rates, extra bounce or late charges, and difficulties and strict daily limits when trying to repay loans or release pledged gold. Reviewers also report login frustrations caused by recent security updates requiring SIM card verification, as well as confusion among multiple similarly named Muthoot apps. The app is primarily used by customers managing personal and gold loans, including long-term and short-term repayment tracking.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.postpe.app",
@@ -1526,8 +1526,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.628125,
-  "ratingsCount": 290261,
+  "score": 4.630817,
+  "ratingsCount": 290374,
   "developerEmail": "playstore@bharatpe.com",
   "icon": "https://play-lh.googleusercontent.com/ka_wU0H6udlxGYhqU9GT3fKEXdqhAyyTe1k5Kqi1vAP2iND-xar0HL-Fudce63-CFABrTjW6EE-LdnePBoJ5",
   "url": "https://play.google.com/store/apps/details?id=com.postpe.app&hl=en&gl=in",
@@ -1535,6 +1535,7 @@
   "version": "7.6.4",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://postpe.app/privacy.html?v=1",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.093,
@@ -1542,30 +1543,29 @@
     "1": 368,
     "2": 19,
     "3": 39,
-    "4": 207,
-    "5": 1367
+    "4": 208,
+    "5": 1366
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 31
+     "count": 32
     },
     {
      "label": "Support unresponsive",
-     "count": 28
+     "count": 29
     },
     {
      "label": "Uninstalled",
      "count": 11
     }
    ],
-   "newest": "2026-12-12T12:30:33Z",
-   "oldest": "2026-10-23T11:10:43Z"
+   "newest": "2026-12-12T17:55:02Z",
+   "oldest": "2026-10-23T13:55:45Z"
   },
   "aiSummary": "Based on the provided sample, users use the BharatPe app for transactions, loans, flex payments, and rewards. While some reviewers praise smooth transactions, the overall review pattern is notably polarized, with a high count of five-star ratings contrasted by over 350 one-star reviews. The main complaints focus on terrible service, unresponsive customer support, unexplained or unexpected fee deductions, loan eligibility confusion, sudden login or account blocking issues, and slow interface performance. Additionally, users report frustrating technical hurdles such as location permission loops, OTP auto-detection failures, and disappearing reward points.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "in.bajajfinservmarkets.app",
@@ -1575,8 +1575,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.3743854,
-  "ratingsCount": 229120,
+  "score": 4.37494,
+  "ratingsCount": 229142,
   "developerEmail": "contact@bajajfinservmarkets.in",
   "icon": "https://play-lh.googleusercontent.com/qoKtfIL8j7V57eoKc0sH5em4uPnzLN1bsDOcBO-J5fbdxHVGyWewe_gUozPQyEwb5zS5tlopd06zflv9iMn6",
   "url": "https://play.google.com/store/apps/details?id=in.bajajfinservmarkets.app&hl=en&gl=in",
@@ -1584,15 +1584,16 @@
   "version": "8.7.8",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.bajajfinservmarkets.in/legal-and-compliance/privacy-policy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.812,
+   "avgScore": 4.81,
    "dist": {
-    "1": 69,
+    "1": 70,
     "2": 12,
     "3": 15,
     "4": 34,
-    "5": 1870
+    "5": 1869
    },
    "themes": [
     {
@@ -1608,13 +1609,12 @@
      "count": 1
     }
    ],
-   "newest": "2026-12-12T12:27:27Z",
-   "oldest": "2026-10-11T03:31:54Z"
+   "newest": "2026-12-12T18:10:10Z",
+   "oldest": "2026-10-12T01:43:47Z"
   },
   "aiSummary": "Users generally praise the app for its convenience as a centralized platform to compare and apply for financial products like loans, credit cards, and investment accounts. Many reviewers report a smooth, digital-first experience, particularly for instant loan disbursements and opening demat accounts. Conversely, negative feedback centers on poor customer service, difficulties with product returns or refunds for e-commerce purchases, and technical glitches that prevent users from completing loan applications or viewing account details. Some users also express frustration regarding aggressive collection practices for late EMI payments and unexpected extra charges. While the vast majority of the 2,000 sampled reviews are highly positive, the small minority of critical reviews highlight significant friction in the post-purchase and loan management processes.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "io.attabot.app.paymeindia",
@@ -1624,8 +1624,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.3742857,
-  "ratingsCount": 207744,
+  "score": 4.3771286,
+  "ratingsCount": 207812,
   "developerEmail": "grievance@paymeindia.in",
   "icon": "https://play-lh.googleusercontent.com/UUSVNFWU8GqOo94TjyW6xR2gY4E4ErvgWiLCGrtTDDN-WoETV_u3lnyByg0OM-h_350xwSmP8iwSN5tJE6O1Cwk",
   "url": "https://play.google.com/store/apps/details?id=io.attabot.app.paymeindia&hl=en&gl=in",
@@ -1633,37 +1633,37 @@
   "version": "22.8.3",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.paymeindia.in/privacy-policy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 3.482,
+   "avgScore": 3.493,
    "dist": {
-    "1": 678,
+    "1": 674,
     "2": 35,
-    "3": 47,
-    "4": 124,
-    "5": 1116
+    "3": 45,
+    "4": 123,
+    "5": 1123
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 133
+     "count": 129
     },
     {
      "label": "Support unresponsive",
-     "count": 61
+     "count": 59
     },
     {
      "label": "Debited, not credited",
-     "count": 26
+     "count": 27
     }
    ],
-   "newest": "2026-12-12T12:13:04Z",
-   "oldest": "2026-10-21T08:53:19Z"
+   "newest": "2026-12-12T18:20:12Z",
+   "oldest": "2026-10-22T17:44:37Z"
   },
   "aiSummary": "Users generally appreciate the app for providing access to loan amounts when the service functions as intended. However, the experience is highly polarized, as evidenced by a significant number of one-star reviews alongside the positive ratings. The primary complaints involve slow disbursement times that exceed the promised windows, unresponsive customer support, and aggressive or rude behavior from the collection team. Users also report technical frustrations such as login failures, OTP issues, and concerns regarding high interest rates and discrepancies between approved loan amounts and the actual funds received. The app is primarily used by individuals seeking urgent financial assistance, though many warn that it is unreliable for emergency needs due to these operational delays and communication difficulties.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "co.tslc.cashe.android",
@@ -1673,8 +1673,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.366127,
-  "ratingsCount": 400123,
+  "score": 4.3660536,
+  "ratingsCount": 400129,
   "developerEmail": "support@cashe.co.in",
   "icon": "https://play-lh.googleusercontent.com/EJHmBvsrIoKubksnO6JzDuCH-vYJrKFAdIEp0N016wnveOaFwoOiTsbngjIDgn_bJZX3y4Qag4gMcfCQdimz",
   "url": "https://play.google.com/store/apps/details?id=co.tslc.cashe.android&hl=en&gl=in",
@@ -1682,20 +1682,21 @@
   "version": "9.3.3",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://info.cashe.co.in/privacy-policy.html",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 3.155,
+   "avgScore": 3.152,
    "dist": {
-    "1": 842,
+    "1": 843,
     "2": 48,
     "3": 35,
     "4": 109,
-    "5": 966
+    "5": 965
    },
    "themes": [
     {
      "label": "Worst / terrible",
-     "count": 138
+     "count": 139
     },
     {
      "label": "Support unresponsive",
@@ -1706,13 +1707,12 @@
      "count": 23
     }
    ],
-   "newest": "2026-12-12T10:55:09Z",
-   "oldest": "2026-04-12T12:44:22Z"
+   "newest": "2026-12-12T16:37:19Z",
+   "oldest": "2026-04-12T13:27:47Z"
   },
   "aiSummary": "Users who have a positive experience describe the app as a helpful tool for emergency financial needs, though even satisfied customers often note that the interest rates are high and the process can be slow. The most frequent complaints center on unresponsive customer support, long delays in loan disbursement, and applications that remain stuck in verification or processing stages before being rejected. Many users express frustration regarding high processing fees, unexpected deductions, and difficulties in obtaining a No Objection Certificate after settling their loans. The reviews reflect a polarized sentiment, with a notable split between a large group of five-star ratings and a significant volume of one-star reviews citing poor service and perceived lack of transparency.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.shriram.one",
@@ -1722,8 +1722,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.29734,
-  "ratingsCount": 188674,
+  "score": 4.2973104,
+  "ratingsCount": 188688,
   "developerEmail": "appsupport@shriramfinance.in",
   "icon": "https://play-lh.googleusercontent.com/mCH4I1xq7Dqq9AOzI457AWgrWXQQ0rKUBBB4dvXnhWRvun-RPBKBCKc1eovIUqK9MUP5DdyApCPW6eglffcDjec",
   "url": "https://play.google.com/store/apps/details?id=com.shriram.one&hl=en&gl=in",
@@ -1731,6 +1731,7 @@
   "version": "1.24.29",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://cdn.shriramfinance.in/Privacy_Policy_for_Shriram_One.html",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 3.352,
@@ -1755,13 +1756,12 @@
      "count": 44
     }
    ],
-   "newest": "2026-12-12T09:15:19Z",
-   "oldest": "2026-04-17T07:53:37Z"
+   "newest": "2026-12-12T18:48:22Z",
+   "oldest": "2026-04-17T11:11:35Z"
   },
   "aiSummary": "Users praise the app for being a simple, fast, and useful single platform to manage financial needs like UPI payments, bill payments, loans, fixed deposits, and cashbacks. However, the sampled rating pattern is notably polarized, featuring a high number of one-star ratings alongside five-star reviews, yielding an average of roughly 3.4 stars in the sample compared to the higher overall store rating. Main complaints and failure modes include unresponsive customer support, slow or laggy performance, failed transactions with money deducted, unupdated loan details, and issues with unauthorized or confusing loan processing. Customers seem to use the app for personal finance management, including bike loans, recharges, and everyday UPI transactions.",
   "aiSummaryProvider": "gemini:gemini-2.5-flash",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "in.zestmoney.android.zestlife",
@@ -1772,7 +1772,7 @@
   "minInstalls": 10000000,
   "maxInstalls": null,
   "score": 4.3087735,
-  "ratingsCount": 237566,
+  "ratingsCount": 237563,
   "developerEmail": "app-review@zestmoney.in",
   "icon": "https://play-lh.googleusercontent.com/enrtMeGJpWYB716cF0N7ES4cKUH45Ub9Ig3DQU4KeJCMdqs4TpUjx9FA__NJRWlGbi4MnkbqCROxoal6uFfeZw",
   "url": "https://play.google.com/store/apps/details?id=in.zestmoney.android.zestlife&hl=en&gl=in",
@@ -1780,15 +1780,16 @@
   "version": "1.40.96",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.zestmoney.in/privacy/",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 3.174,
+   "avgScore": 3.172,
    "dist": {
     "1": 845,
-    "2": 32,
+    "2": 33,
     "3": 35,
     "4": 106,
-    "5": 982
+    "5": 981
    },
    "themes": [
     {
@@ -1797,20 +1798,19 @@
     },
     {
      "label": "Support unresponsive",
-     "count": 84
+     "count": 85
     },
     {
      "label": "Blocked / locked wallet",
      "count": 18
     }
    ],
-   "newest": "2026-12-10T12:09:20Z",
-   "oldest": "2024-09-04T18:17:08Z"
+   "newest": "2026-12-12T12:56:58Z",
+   "oldest": "2024-09-04T18:40:09Z"
   },
   "aiSummary": "Users who praise the app highlight its utility for online shopping and personal loans, noting that it provides accessible credit and easy documentation for those who may struggle to get approval elsewhere. However, the app has a polarized rating distribution with a high volume of one-star reviews, reflecting significant frustration with unresponsive customer support and unresolved technical issues. Common complaints include failure to issue NOC certificates after loan repayment, delays in processing refunds, and credit reporting errors that negatively impact users' CIBIL scores. Long-term users also report sudden, unexplained account freezes and the removal of previously available EMI options, leading to a general sense of dissatisfaction regarding the service's reliability.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "in.loanfront.android",
@@ -1820,8 +1820,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.2506657,
-  "ratingsCount": 153819,
+  "score": 4.2505517,
+  "ratingsCount": 153829,
   "developerEmail": "support@loanfront.in",
   "icon": "https://play-lh.googleusercontent.com/y5yxkP-4Afjw-eLkvrGbCHBKChcMwG7LZ5PLxcnFx-U0itEZPnG9wjQPbl9nM5E4ZbYrkX66s1mPZoCaegpl_Q",
   "url": "https://play.google.com/store/apps/details?id=in.loanfront.android&hl=en&gl=in",
@@ -1829,15 +1829,16 @@
   "version": "3.0.36",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://loanfront.in/privacy-policy.html",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.638,
+   "avgScore": 4.639,
    "dist": {
     "1": 133,
     "2": 12,
-    "3": 28,
+    "3": 27,
     "4": 99,
-    "5": 1728
+    "5": 1729
    },
    "themes": [
     {
@@ -1853,13 +1854,12 @@
      "count": 2
     }
    ],
-   "newest": "2026-12-12T11:16:44Z",
-   "oldest": "2026-10-01T08:13:01Z"
+   "newest": "2026-12-12T17:56:21Z",
+   "oldest": "2026-10-01T09:05:38Z"
   },
   "aiSummary": "Users who praise LoanFront highlight its simple, user-friendly, and fast application, approval, and verification process, with some noting low interest and helpful customer support during emergencies. Conversely, negative reviewers complain about arbitrary loan rejections without explanation, money being debited without the loan being credited, unresponsive customer support, and aggressive collection tactics including threats and rude behavior. Users turn to the app for personal loans and managing urgent financial needs. The sampled reviews show a polarized rating pattern, heavily skewed toward five-star ratings alongside a distinct group of one-star complaints regarding scams and poor support.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "in.dmifinance.app",
@@ -1869,8 +1869,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 4.703836,
-  "ratingsCount": 86199,
+  "score": 4.703288,
+  "ratingsCount": 86248,
   "developerEmail": "android@dmifinance.in",
   "icon": "https://play-lh.googleusercontent.com/6bd1mF9V--kX1MOmCSyEbsasn9MAUllRBzgw82rCQ5hFKgVCKREc6yozcueIutznDCf8vAZRgrbHhcmQYVG6K1U",
   "url": "https://play.google.com/store/apps/details?id=in.dmifinance.app&hl=en&gl=in",
@@ -1878,15 +1878,16 @@
   "version": "2.4.91",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.dmifinance.in/app-privacy-policy/",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.23,
+   "avgScore": 4.233,
    "dist": {
-    "1": 305,
+    "1": 304,
     "2": 19,
     "3": 43,
-    "4": 177,
-    "5": 1456
+    "4": 175,
+    "5": 1459
    },
    "themes": [
     {
@@ -1902,13 +1903,12 @@
      "count": 10
     }
    ],
-   "newest": "2026-12-12T12:21:30Z",
-   "oldest": "2026-11-04T05:20:28Z"
+   "newest": "2026-12-12T18:35:21Z",
+   "oldest": "2026-11-04T06:07:42Z"
   },
   "aiSummary": "Users who leave positive feedback praise the helpful and polite customer support executives, the easy process, and timely financial assistance. Conversely, the most common complaints focus on unresponsive customer service, delayed or uncredited payments, multiple EMI deductions causing bounced payments and extra charges, and difficulties closing or foreclosing loans. Users primarily engage with the app for personal loans, MSME business loans, and financing purchases made through Flipkart. The store rating stands at 4.7 out of 5 stars based on over 86,000 total ratings, though the sampled reviews show a polarized mix of high ratings alongside significant 1-star complaints regarding payment and account updates.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.indigo.hdfcloans",
@@ -1918,8 +1918,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 3.1768303,
-  "ratingsCount": 66232,
+  "score": 3.1784673,
+  "ratingsCount": 66233,
   "developerEmail": "loansupport@hdfcbank.com",
   "icon": "https://play-lh.googleusercontent.com/P2p_u7kNTYZ13DJiVm7-VuMvLFd--Jj4qB5u4VTNVo6DRRLMYFOjITB3MdiumcTIfuQwkeKI7OEgPB-Gd0vRyN8",
   "url": "https://play.google.com/store/apps/details?id=com.indigo.hdfcloans&hl=en&gl=in",
@@ -1927,6 +1927,7 @@
   "version": "5.19",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.hdfcbank.com/aboutus/terms_conditions/privacy.htm",
+  "presetCategory": "bank",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 2.227,
@@ -1951,13 +1952,12 @@
      "count": 41
     }
    ],
-   "newest": "2026-12-12T07:48:28Z",
-   "oldest": "2024-06-14T01:39:55Z"
+   "newest": "2026-12-12T13:59:24Z",
+   "oldest": "2024-06-14T10:40:45Z"
   },
   "aiSummary": "The sampled reviews show a distinctly negative rating pattern, averaging 2.23 stars with a heavy majority of one-star ratings and common complaints about the app being worst or terrible. Users who praise the app highlight its convenience for tracking loan details and managing consumer or car loans, with some noting prompt customer service responses. The primary complaints and failure modes include an unresponsive login interface, errors requiring specific keyboard settings like Gboard, security violation prompts claiming devices are rooted, and concerns about unnecessary data collection. Reviewers indicate the app is used by both existing customers and consumer loan holders to track loan status and interact with HDFC Bank services.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "bank"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.gopaysense.android.boost",
@@ -1967,8 +1967,8 @@
   "installs": "10,000,000+",
   "minInstalls": 10000000,
   "maxInstalls": null,
-  "score": 3.0448616,
-  "ratingsCount": 256287,
+  "score": 3.045168,
+  "ratingsCount": 256290,
   "developerEmail": "support@gopaysense.com",
   "icon": "https://play-lh.googleusercontent.com/37Fm6SWqqE3zF3aOKGZkt25NCsV4y35kkwy0Pam6lJxe18t4Gmq96olVjhSK_XE-hGrLMURVakr_jVsmabyIhA",
   "url": "https://play.google.com/store/apps/details?id=com.gopaysense.android.boost&hl=en&gl=in",
@@ -1976,6 +1976,7 @@
   "version": "4.22.0",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://securepsweb.gopaysense.com/mobile/privacy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 2.078,
@@ -2005,57 +2006,7 @@
   },
   "aiSummary": "Users praise the app for offering quick and easy personal loans with minimal documentation and fast fund disbursement during emergencies, with a few positive experiences noting smooth loan foreclosure. However, the overall rating pattern leans negative, driven by a high volume of one-star reviews. The main complaints focus on terrible service, unresponsive customer support regarding document requests and account issues, and aggressive collection tactics such as contacting personal phone contacts when an EMI is missed. Users typically rely on the platform for personal loans and additional financing needs, though some report issues with data privacy and unfulfilled loan offers despite constant messaging.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
- },
- {
-  "appId": "in.pocketmitra",
-  "name": "PocketMitra Personal Loan App",
-  "state": null,
-  "category": "Merchant / Agent",
-  "installs": "5,000,000+",
-  "minInstalls": 5000000,
-  "maxInstalls": null,
-  "score": 4.6402736,
-  "ratingsCount": 212474,
-  "developerEmail": "service@pocketmitra.in",
-  "icon": "https://play-lh.googleusercontent.com/TWjF8JM6RRlaFvULGKpPSWlA6y9f4tBrJ9BeXa3GDcodTrpRFX3jsdXpFS3VggqLE772YERzydCEqfqCKjJO",
-  "url": "https://play.google.com/store/apps/details?id=in.pocketmitra&hl=en&gl=in",
-  "updated": "2026-10-30T12:57:53Z",
-  "version": "1.1.0",
-  "contentRating": "Rated for 3+",
-  "privacyPolicy": "https://app-api.pocketmitra.in/WapPageViewV2/AgreementPageByName?system=agreements&name=privacy_policy",
-  "summary": {
-   "reviewCount": 2000,
-   "avgScore": 3.909,
-   "dist": {
-    "1": 473,
-    "2": 37,
-    "3": 37,
-    "4": 106,
-    "5": 1347
-   },
-   "themes": [
-    {
-     "label": "Worst / terrible",
-     "count": 57
-    },
-    {
-     "label": "Support unresponsive",
-     "count": 16
-    },
-    {
-     "label": "Debited, not credited",
-     "count": 8
-    }
-   ],
-   "newest": "2026-12-12T12:12:02Z",
-   "oldest": "2026-11-01T15:06:27Z"
-  },
-  "aiSummary": "The app holds a notable split in user sentiment, reflected by an overall store rating of 4.6 out of 5 from over 212,000 ratings alongside a noticeable cluster of 473 one-star reviews. Users who leave positive or moderate feedback praise the app for quick loan approvals and the recent addition of EMI options. However, the main complaints center around severe delays or failures in loan disbursement, with funds stuck in processing and unresponsive customer support. Other frequent grievances include negative impacts on CIBIL scores despite timely repayments, unapplied repayment extensions, and drastically reduced loan limits after previous defaults. Users typically turn to the app during financial emergencies to quickly secure loans and handle repayments, but many ultimately report frustration and misleading experiences.",
-  "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.iifl.mobile.hfc",
@@ -2065,8 +2016,8 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 4.6532545,
-  "ratingsCount": 141434,
+  "score": 4.6539226,
+  "ratingsCount": 141462,
   "developerEmail": "reach@indiainfoline.com",
   "icon": "https://play-lh.googleusercontent.com/0SzQ_k8GQpRYduGfNZt-ycR984xFJ7bn3V19XUY1PbJotLMsCKHuKfLiApzhPugw6f9OeSAPKyPc1Bce7qQ-lw",
   "url": "https://play.google.com/store/apps/details?id=com.iifl.mobile.hfc&hl=en&gl=in",
@@ -2074,6 +2025,7 @@
   "version": "5.5.00",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.iifl.com/finance/privacy-policy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.337,
@@ -2081,8 +2033,8 @@
     "1": 267,
     "2": 28,
     "3": 42,
-    "4": 91,
-    "5": 1572
+    "4": 90,
+    "5": 1573
    },
    "themes": [
     {
@@ -2098,13 +2050,12 @@
      "count": 7
     }
    ],
-   "newest": "2026-12-12T11:40:20Z",
-   "oldest": "2026-07-07T09:29:42Z"
+   "newest": "2026-12-12T17:05:09Z",
+   "oldest": "2026-07-07T16:01:44Z"
   },
   "aiSummary": "Based on the sampled Google Play reviews, users primarily use the IIFL Finance app for managing various loans, including gold loans and home loans. Satisfied users praise the smooth and quick digital application process, helpful staff, and professional service. Conversely, the main complaints center around poor customer support, unresponsive staff during gold loan release processes, unexpected interest rate hikes for home loans, and app glitches such as incorrect EMI displays and limited payment options. The review distribution is notable for being predominantly positive, with the vast majority being 5-star ratings out of the 2,000 sampled reviews, despite a notable cluster of 1-star complaints regarding branch experiences and loan closures.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.tatacapital.moneyfy",
@@ -2123,6 +2074,7 @@
   "version": "2.0.47",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.tatacapital.com/privacy_commitment_mobile.html",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.763,
@@ -2152,8 +2104,7 @@
   },
   "aiSummary": "Users generally praise the app for its clean, intuitive interface and its ability to serve as a comprehensive platform for managing mutual funds, SIPs, and loans. Despite a high average rating of 4.76 stars, a subset of users reports significant frustration with unresponsive customer support across phone, email, and WhatsApp channels. Common technical failure modes include persistent app crashes, errors preventing portfolio access, and difficulties with bank account linking or application form validation. The app is primarily used by both beginners and experienced investors looking for a centralized tool for goal-based financial management and investment tracking.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.incred.customer",
@@ -2163,8 +2114,8 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 4.587999,
-  "ratingsCount": 61821,
+  "score": 4.5883684,
+  "ratingsCount": 61843,
   "developerEmail": "care@incred.com",
   "icon": "https://play-lh.googleusercontent.com/Ar2eAxovpaoPdxymnO5YY8NNOnGivJKCeBGh2RWxzTt13A2W2MjxJPnxZuS8eFPxYiaDTJhsiRF52pyc6CIyPg",
   "url": "https://play.google.com/store/apps/details?id=com.incred.customer&hl=en&gl=in",
@@ -2172,15 +2123,16 @@
   "version": "7.144.3",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.incred.com/privacypolicy.html",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 3.898,
+   "avgScore": 3.892,
    "dist": {
-    "1": 486,
+    "1": 489,
     "2": 21,
     "3": 16,
-    "4": 165,
-    "5": 1312
+    "4": 166,
+    "5": 1308
    },
    "themes": [
     {
@@ -2196,13 +2148,12 @@
      "count": 7
     }
    ],
-   "newest": "2026-12-12T12:26:08Z",
-   "oldest": "2026-04-04T15:28:33Z"
+   "newest": "2026-12-12T16:33:56Z",
+   "oldest": "2026-04-05T12:30:55Z"
   },
   "aiSummary": "The application holds a store rating of about 4.6 stars based on over 61,000 ratings, with the sampled reviews averaging around 3.9 stars and showing a polarized split between highly satisfied users and severe critics. Users who praise the app highlight fast, smooth, and hassle-free loan approvals and disbursements for urgent needs like home renovation, alongside helpful customer support from specific agents. On the other hand, the primary complaints focus on hidden or significantly higher interest rates than initially promised, opaque loan terms, forced repayment setups like NACH, unresponsiveness or difficulty with customer support and chat bots, unexpected fines for bounced payments, and aggressive harassment from recovery agents. Reviewers typically appear to be salaried individuals seeking personal financing or emergency funds, though some experience sudden loan rejections after completing video KYC or face technical bugs when trying to download documents from the app.",
   "aiSummaryProvider": "gemini:gemini-2.5-flash",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.mgc.ogl",
@@ -2212,8 +2163,8 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 4.5309315,
-  "ratingsCount": 211895,
+  "score": 4.5309534,
+  "ratingsCount": 211894,
   "developerEmail": "ogl@manappuram.com",
   "icon": "https://play-lh.googleusercontent.com/EYTKjYNEbM4AkY9UIyZYp_JOaFXA9Ac8jkLcSo77nqJ5tlz-jcTvBBSfrWf33AepV3uO78ICdjGCoKYbYj5h5Q",
   "url": "https://play.google.com/store/apps/details?id=com.mgc.ogl&hl=en&gl=in",
@@ -2221,6 +2172,7 @@
   "version": "5.0.1",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.manappuram.com/others/privacy-policy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.208,
@@ -2250,8 +2202,7 @@
   },
   "aiSummary": "Users who praise the app appreciate that it makes obtaining a loan very easy and note that the interest rates are low and trustworthy. The primary complaints focus on very poor service and unresponsiveness from offline branches when trying to release gold, long waiting times, and app glitches such as freezing during login from abroad or issues with part-payments. Customers use the app and its physical branches to manage gold loans, make transactions, and repay interest. The rating pattern shows an overall average of 4.2 stars within the fetched sample, supported by a majority of five-star ratings alongside notable one-star complaints regarding customer service and technical issues.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.finnable.customer",
@@ -2261,8 +2212,8 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 4.4857407,
-  "ratingsCount": 86894,
+  "score": 4.4854393,
+  "ratingsCount": 86920,
   "developerEmail": "info@finnable.com",
   "icon": "https://play-lh.googleusercontent.com/0YB-oH2WJJPWGOHpG5GyOKktDYskPyOx457iNzyevkLJFKttk-r2SxkvisShUiD1tmewYmbIiOPb6goAarO6",
   "url": "https://play.google.com/store/apps/details?id=com.finnable.customer&hl=en&gl=in",
@@ -2270,15 +2221,16 @@
   "version": "8.4.6f",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://pages.finnable.com/privacy_policy.html",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 3.917,
+   "avgScore": 3.913,
    "dist": {
-    "1": 477,
+    "1": 479,
     "2": 22,
     "3": 36,
-    "4": 121,
-    "5": 1344
+    "4": 120,
+    "5": 1343
    },
    "themes": [
     {
@@ -2294,13 +2246,12 @@
      "count": 8
     }
    ],
-   "newest": "2026-12-12T12:30:06Z",
-   "oldest": "2026-06-20T09:59:51Z"
+   "newest": "2026-12-12T18:19:20Z",
+   "oldest": "2026-06-22T05:42:28Z"
   },
   "aiSummary": "Users praise the app for its smooth, user-friendly interface, quick loan disbursement, and helpful customer support agents or managers who guide them through the process. Conversely, the main complaints center on terrible service, unresponsive customer support, misleading interest rates that differ from what was promised, unexpected pre-closure fees, and issues regarding loan rejections after setting up autopay mandates. Users also mention utilizing the app to secure emergency loans. The rating pattern is notable for being polarized, featuring a high number of five-star reviews alongside a significant portion of one-star ratings and complaints about unresponsiveness.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.continuum.emi.calculator",
@@ -2319,6 +2270,7 @@
   "version": "4.0.2",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://sites.google.com/view/continuumapps-privacy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
    "avgScore": 4.415,
@@ -2348,8 +2300,7 @@
   },
   "aiSummary": "Users praise the app as a wonderfully developed and useful tool that offers a simple design alongside all necessary financial calculation options, including an SIP calculator and support for business and agricultural uses. The main complaints and failure modes center around excessive and disruptive advertisements, subscription issues where users paid for lifetime or monthly plans but still encountered ads or unupdated accounts, unresponsive support, unexpected money withdrawals, unrequested and unstoppable notifications after creating a loan profile, UI errors like a dark mode chart issue, and typing limitations when trying to save loan account numbers containing letters. The app is used by individuals, including bankers and those in business or agriculture, for financial planning and loan profile management. The rating pattern is notable for being predominantly positive, with over 1,750 ratings in the 4- and 5-star categories compared to fewer than 200 one-star reviews, despite persistent issues with ads and subscriptions.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "rapidrupee.app",
@@ -2359,8 +2310,8 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 4.3524165,
-  "ratingsCount": 455395,
+  "score": 4.3538284,
+  "ratingsCount": 455757,
   "developerEmail": "care@rapidrupee.in",
   "icon": "https://play-lh.googleusercontent.com/1p99lqfI4s8gpIccXlGWqOeY7KzONj5nznT-_D-amtOepP95qvJbcdItavdeAXDAScky5qNvedyHWAIXWTBJ",
   "url": "https://play.google.com/store/apps/details?id=rapidrupee.app&hl=en&gl=in",
@@ -2368,37 +2319,37 @@
   "version": "1.60.0",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.rapidrupee.in/privacy-policy/",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 4.149,
+   "avgScore": 4.165,
    "dist": {
-    "1": 284,
+    "1": 277,
     "2": 65,
     "3": 105,
-    "4": 161,
-    "5": 1385
+    "4": 157,
+    "5": 1396
    },
    "themes": [
     {
      "label": "Debited, not credited",
-     "count": 39
+     "count": 37
     },
     {
      "label": "Support unresponsive",
-     "count": 26
+     "count": 23
     },
     {
      "label": "Worst / terrible",
      "count": 17
     }
    ],
-   "newest": "2026-12-12T12:28:01Z",
-   "oldest": "2026-11-28T16:02:45Z"
+   "newest": "2026-12-12T19:04:35Z",
+   "oldest": "2026-11-29T05:27:17Z"
   },
   "aiSummary": "Based on the provided review samples, the overall rating is relatively high at an average of about 4.15 stars out of 2000 sampled reviews, despite a notable portion of 1-star ratings. Users who leave positive feedback praise the app for approving loans quickly when other platforms reject them, providing helpful urgent funds, and offering manageable repayment terms with low interest compared to predatory apps. Conversely, the main complaints focus heavily on funds that are marked as disbursed in the app but never actually reach the user's bank account, leaving them facing unreceived loans and premature EMI due dates. Reviewers also frequently complain about unresponsive customer support, ignored emails, and difficulties making payments through the app. Customers appear to use the application when they urgently need small, quick personal loans, ranging from small amounts like ₹500 to ₹2000.",
   "aiSummaryProvider": "gemini:gemini-3.5-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
  },
  {
   "appId": "com.chinmay.io",
@@ -2408,8 +2359,8 @@
   "installs": "5,000,000+",
   "minInstalls": 5000000,
   "maxInstalls": null,
-  "score": 4.1579165,
-  "ratingsCount": 23788,
+  "score": 4.156781,
+  "ratingsCount": 23798,
   "developerEmail": "info@chinmayfinlease.com",
   "icon": "https://play-lh.googleusercontent.com/VnusVORzSN3HXpCubiU3wB5CzRrxQUsaXYbh7qeDVFbgHPjG6ul8UgBQ-FyIgwwxs4_YHkaz26GPcOOPZ-KUGg",
   "url": "https://play.google.com/store/apps/details?id=com.chinmay.io&hl=en&gl=in",
@@ -2417,15 +2368,16 @@
   "version": "2.3.104",
   "contentRating": "Rated for 3+",
   "privacyPolicy": "https://www.chinmayfinlease.com/privacy-policy",
+  "presetCategory": "fintech",
   "summary": {
    "reviewCount": 2000,
-   "avgScore": 3.911,
+   "avgScore": 3.908,
    "dist": {
-    "1": 470,
-    "2": 26,
+    "1": 471,
+    "2": 27,
     "3": 43,
     "4": 134,
-    "5": 1327
+    "5": 1325
    },
    "themes": [
     {
@@ -2441,12 +2393,60 @@
      "count": 7
     }
    ],
-   "newest": "2026-12-12T08:12:11Z",
-   "oldest": "2026-06-05T11:38:26Z"
+   "newest": "2026-12-12T14:55:21Z",
+   "oldest": "2026-06-05T11:39:58Z"
   },
   "aiSummary": "Users who have a positive experience praise the app for its smooth, professional, and fast loan disbursement process, often highlighting helpful customer support. Conversely, a significant number of users report frustration with unexplained loan application rejections despite having good credit scores and repayment histories. Other major complaints include aggressive loan recovery tactics, delays in receiving funds after approval, and unresponsive customer service. The app is primarily used by individuals seeking quick financial assistance, though some users note that high interest rates and rigid EMI structures are significant drawbacks. The rating distribution is polarized, with a high volume of five-star reviews contrasted by a notable cluster of one-star ratings.",
   "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
-  "aiSummaryReviews": 12,
-  "presetCategory": "fintech"
+  "aiSummaryReviews": 12
+ },
+ {
+  "appId": "tech.fplabs.score",
+  "name": "OneScore: Credit Score App",
+  "state": null,
+  "category": "Lending",
+  "installs": "10,000,000+",
+  "minInstalls": 10000000,
+  "maxInstalls": null,
+  "score": 4.5379276,
+  "ratingsCount": 2269093,
+  "developerEmail": "onescorehelp@onescore.app",
+  "icon": "https://play-lh.googleusercontent.com/zHRMkKPR4eexpc3s0kH8p6xAHM79fFdfpODHwJximRGyoJIw-FUJQ3-k6KGteN5E85CYnO2V3KPRVRvOmth3",
+  "url": "https://play.google.com/store/apps/details?id=tech.fplabs.score&hl=en&gl=in",
+  "updated": "2026-12-07T12:05:43Z",
+  "version": "6.7.2",
+  "contentRating": "Rated for 3+",
+  "privacyPolicy": "https://www.onescore.app/privacy/",
+  "presetCategory": "fintech",
+  "summary": {
+   "reviewCount": 2000,
+   "avgScore": 3.281,
+   "dist": {
+    "1": 736,
+    "2": 66,
+    "3": 84,
+    "4": 128,
+    "5": 986
+   },
+   "themes": [
+    {
+     "label": "Uninstalled",
+     "count": 110
+    },
+    {
+     "label": "Worst / terrible",
+     "count": 55
+    },
+    {
+     "label": "Blocked / locked wallet",
+     "count": 21
+    }
+   ],
+   "newest": "2026-12-12T10:42:54Z",
+   "oldest": "2026-08-01T16:24:13Z"
+  },
+  "aiSummary": "Users appreciate the app for its clean interface and its ability to provide organized, detailed credit reports and payment history in one place. However, the app faces significant criticism due to recent updates that have moved previously free features behind a paid subscription, leading many long-term users to uninstall the service. Negative feedback frequently highlights failures in customer support, specifically regarding unresolved technical issues with score refreshes and difficulties in deleting user accounts. While the store maintains a high overall rating, the sampled reviews show a polarized trend with a high volume of one-star ratings reflecting frustration over monetization changes and poor account management. Users primarily rely on the app to track their CIBIL and Experian credit scores and monitor their financial health.",
+  "aiSummaryProvider": "gemini:gemini-3.1-flash-lite",
+  "aiSummaryReviews": 12
  }
 ]

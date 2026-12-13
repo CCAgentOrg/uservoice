@@ -1,6 +1,6 @@
 {
  "instance": "CashlessConsumer",
- "uniqueAppCount": 209,
+ "uniqueAppCount": 214,
  "dashboards": [
   {
    "id": "erupee",
@@ -113,45 +113,45 @@
    "parquetDir": "data/banking",
    "preset": "config/presets/banking.json",
    "source": "scraper",
-   "appCount": 45,
-   "reviewCount": 84249,
+   "appCount": 50,
+   "reviewCount": 92558,
    "failures": 0,
-   "newestReviewDate": "2026-12-12T15:19:58Z",
+   "newestReviewDate": "2026-12-12T19:25:36Z",
    "summary": {
-    "appCount": 45,
-    "reviewCount": 84249,
-    "totalRatings": 19931161,
-    "weightedScore": 4.442,
+    "appCount": 50,
+    "reviewCount": 92558,
+    "totalRatings": 20635198,
+    "weightedScore": 4.426,
     "dist": {
-     "1": 27124,
-     "2": 2678,
-     "3": 2800,
-     "4": 5688,
-     "5": 45959
+     "1": 30451,
+     "2": 2916,
+     "3": 3000,
+     "4": 6047,
+     "5": 50144
     },
     "themes": [
      {
       "label": "Worst / terrible",
-      "count": 5623
+      "count": 6212
      },
      {
       "label": "Slow / glitchy",
-      "count": 2529
+      "count": 2734
      },
      {
       "label": "Support unresponsive",
-      "count": 2046
+      "count": 2355
      },
      {
       "label": "Blocked / locked wallet",
-      "count": 652
+      "count": 702
      },
      {
-      "label": "Money stuck",
-      "count": 375
+      "label": "Uninstalled",
+      "count": 428
      }
     ],
-    "newest": "2026-12-12T15:19:58Z",
+    "newest": "2026-12-12T19:25:36Z",
     "oldest": "2017-04-13T14:34:46Z"
    }
   },
@@ -218,42 +218,42 @@
    "appCount": 50,
    "reviewCount": 100000,
    "failures": 0,
-   "newestReviewDate": "2026-12-12T12:36:06Z",
+   "newestReviewDate": "2026-12-12T19:29:55Z",
    "summary": {
     "appCount": 50,
     "reviewCount": 100000,
-    "totalRatings": 74216462,
+    "totalRatings": 76279255,
     "weightedScore": 4.509,
     "dist": {
-     "1": 20804,
-     "2": 1619,
-     "3": 2286,
-     "4": 5977,
-     "5": 69314
+     "1": 21050,
+     "2": 1654,
+     "3": 2318,
+     "4": 5967,
+     "5": 69011
     },
     "themes": [
      {
       "label": "Worst / terrible",
-      "count": 3195
+      "count": 3200
      },
      {
       "label": "Support unresponsive",
-      "count": 1967
+      "count": 1962
      },
      {
       "label": "Slow / glitchy",
-      "count": 553
+      "count": 564
      },
      {
       "label": "Debited, not credited",
-      "count": 481
+      "count": 473
      },
      {
       "label": "Blocked / locked wallet",
-      "count": 243
+      "count": 261
      }
     ],
-    "newest": "2026-12-12T12:36:06Z",
+    "newest": "2026-12-12T19:29:55Z",
     "oldest": "2024-02-18T06:56:49Z"
    }
   },
