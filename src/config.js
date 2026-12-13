@@ -1,8 +1,10 @@
 // Single place for site-wide configuration. Everything app-specific is
 // data (public/apps.json / config/apps.json) — see GOALS.md G3.
 
+// Product name by default; demo instances override via VITE_APP_TITLE.
+// Demo names live in config/env, never in src/ code.
 export const APP_TITLE =
-  import.meta.env.VITE_APP_TITLE || "Google Play Reviews Dashboard";
+  import.meta.env.VITE_APP_TITLE || "UserVoice";
 
 // BASE_URL ends with '/', and already includes any VITE_BASE sub-path.
 export const DATA_URL =

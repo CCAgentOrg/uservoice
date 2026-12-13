@@ -1,0 +1,135 @@
+{
+  "_comment": "UserVoice demo preset: AgriStack Farmers Voice sample (archived starter set formerly shipped as config/apps.json). Activate by copying this file to config/apps.json. No source field = default scraper backend.",
+  "apps": [
+    {
+      "appId": "com.agristack.up.farmerregistry",
+      "category": "farmer-registry",
+      "state": "UP"
+    },
+    {
+      "appId": "com.agristack.gj.farmerregistry",
+      "category": "farmer-registry",
+      "state": "GJ"
+    },
+    {
+      "appId": "com.mh.agristack.farmerregistry",
+      "category": "farmer-registry",
+      "state": "MH"
+    },
+    {
+      "appId": "com.ap.agristack.farmerregistry",
+      "category": "farmer-registry",
+      "state": "AP"
+    },
+    {
+      "appId": "com.tl.agristack.farmerregistry",
+      "category": "farmer-registry",
+      "state": "TL"
+    },
+    {
+      "appId": "com.cg.agristack.farmerregistry",
+      "category": "farmer-registry",
+      "state": "CG"
+    },
+    {
+      "appId": "com.up.agristack.operatorapp",
+      "category": "operator",
+      "state": "UP"
+    },
+    {
+      "appId": "com.rj.agristack.operatorapp",
+      "category": "operator",
+      "state": "RJ"
+    },
+    {
+      "appId": "com.hr.agristack.operatorapp",
+      "category": "operator",
+      "state": "HR"
+    },
+    {
+      "appId": "com.mp.agristack.operatorapp",
+      "category": "operator",
+      "state": "MP"
+    },
+    {
+      "appId": "com.amnex.agristack",
+      "category": "dcs",
+      "state": "UP"
+    },
+    {
+      "appId": "com.assam.agristack",
+      "category": "dcs",
+      "state": "AS"
+    },
+    {
+      "appId": "com.gujarat.agristack",
+      "category": "dcs",
+      "state": "GJ"
+    },
+    {
+      "appId": "com.telangana.agristack",
+      "category": "dcs",
+      "state": "TL"
+    },
+    {
+      "appId": "com.hr.agristack",
+      "category": "dcs",
+      "state": "HR"
+    },
+    {
+      "appId": "com.mhdcs.agristack",
+      "category": "dcs",
+      "state": "MH"
+    },
+    {
+      "appId": "org.tnega.payiraaivu",
+      "category": "dcs",
+      "state": "TN"
+    },
+    {
+      "appId": "io.sc.eppCordova",
+      "category": "dcs",
+      "state": "MH"
+    },
+    {
+      "appId": "com.csk.farmer23_24.cropsurvey",
+      "category": "dcs",
+      "state": "KA"
+    },
+    {
+      "appId": "gov.agristack.app",
+      "category": "platform",
+      "state": "National"
+    },
+    {
+      "appId": "com.agristack.fsas",
+      "category": "platform",
+      "state": "National"
+    },
+    {
+      "appId": "com.vistaar.gov.in",
+      "category": "platform",
+      "state": "National"
+    },
+    {
+      "appId": "com.nic.project.pmkisan",
+      "category": "adjacent",
+      "state": "National"
+    },
+    {
+      "appId": "in.gov.enam",
+      "category": "adjacent",
+      "state": "National"
+    },
+    {
+      "appId": "in.farmguide.farmerapp.central",
+      "category": "adjacent",
+      "state": "National"
+    },
+    {
+      "appId": "com.agri.krishimapper",
+      "category": "adjacent",
+      "state": "National"
+    }
+  ]
+}

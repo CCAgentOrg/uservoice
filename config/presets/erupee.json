@@ -1,0 +1,103 @@
+{
+  "_comment": "UserVoice demo preset: eRupee Voice (CashlessConsumer advocacy dashboard over CBDC apps in India). Activate by copying this file to config/apps.json. category = retail | merchant | loan.",
+  "source": "gplayapi",
+  "baseUrl": "https://gplayapi.cashlessconsumer.in",
+  "apps": [
+    {
+      "appId": "org.npci.erupeeSBI",
+      "category": "retail"
+    },
+    {
+      "appId": "org.npci.token.hdfc",
+      "category": "retail"
+    },
+    {
+      "appId": "org.npci.token.bob",
+      "category": "retail"
+    },
+    {
+      "appId": "org.npci.erupeeCANARA",
+      "category": "retail"
+    },
+    {
+      "appId": "org.npci.erupeeUBI",
+      "category": "retail"
+    },
+    {
+      "appId": "com.axisbank.cbdc",
+      "category": "retail"
+    },
+    {
+      "appId": "com.icici.digitalrupee",
+      "category": "retail"
+    },
+    {
+      "appId": "org.npci.erupeeKOTAK",
+      "category": "retail"
+    },
+    {
+      "appId": "com.boi.erupee.prod",
+      "category": "retail"
+    },
+    {
+      "appId": "com.pnb.cbdc",
+      "category": "retail"
+    },
+    {
+      "appId": "org.npci.erupeeINDIAN",
+      "category": "retail"
+    },
+    {
+      "appId": "com.uco.cbdc",
+      "category": "retail"
+    },
+    {
+      "appId": "in.sarvatra.erupeeINDUSIND",
+      "category": "retail"
+    },
+    {
+      "appId": "org.npci.erupeeIDFC",
+      "category": "retail"
+    },
+    {
+      "appId": "org.npci.erupeeFEDERAL",
+      "category": "retail"
+    },
+    {
+      "appId": "com.ktkbank.digitalrupee",
+      "category": "retail"
+    },
+    {
+      "appId": "com.mahabank.digitalrupee",
+      "category": "retail"
+    },
+    {
+      "appId": "com.olive.canaramerchant",
+      "category": "merchant"
+    },
+    {
+      "appId": "com.olive.axismerchant",
+      "category": "merchant"
+    },
+    {
+      "appId": "org.erupeeUBI.merchant",
+      "category": "merchant"
+    },
+    {
+      "appId": "org.npci.indianbank.erupeeMERCHANT",
+      "category": "merchant"
+    },
+    {
+      "appId": "com.federal.erupee",
+      "category": "merchant"
+    },
+    {
+      "appId": "com.pnb.cbdcmerchant",
+      "category": "merchant"
+    },
+    {
+      "appId": "org.olive.cbdcloan",
+      "category": "loan"
+    }
+  ]
+}

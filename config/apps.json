@@ -1,135 +1,103 @@
 {
-  "_comment": "Starter app set = the AgriStack sample shipped in public/apps.json. Replace with your own appIds. category/state are optional labels used by the dashboard filters.",
+  "_comment": "UserVoice demo preset: eRupee Voice (CashlessConsumer advocacy dashboard over CBDC apps in India). Activate by copying this file to config/apps.json. category = retail | merchant | loan.",
+  "source": "gplayapi",
+  "baseUrl": "https://gplayapi.cashlessconsumer.in",
   "apps": [
     {
-      "appId": "com.agristack.up.farmerregistry",
-      "category": "farmer-registry",
-      "state": "UP"
+      "appId": "org.npci.erupeeSBI",
+      "category": "retail"
     },
     {
-      "appId": "com.agristack.gj.farmerregistry",
-      "category": "farmer-registry",
-      "state": "GJ"
+      "appId": "org.npci.token.hdfc",
+      "category": "retail"
     },
     {
-      "appId": "com.mh.agristack.farmerregistry",
-      "category": "farmer-registry",
-      "state": "MH"
+      "appId": "org.npci.token.bob",
+      "category": "retail"
     },
     {
-      "appId": "com.ap.agristack.farmerregistry",
-      "category": "farmer-registry",
-      "state": "AP"
+      "appId": "org.npci.erupeeCANARA",
+      "category": "retail"
     },
     {
-      "appId": "com.tl.agristack.farmerregistry",
-      "category": "farmer-registry",
-      "state": "TL"
+      "appId": "org.npci.erupeeUBI",
+      "category": "retail"
     },
     {
-      "appId": "com.cg.agristack.farmerregistry",
-      "category": "farmer-registry",
-      "state": "CG"
+      "appId": "com.axisbank.cbdc",
+      "category": "retail"
     },
     {
-      "appId": "com.up.agristack.operatorapp",
-      "category": "operator",
-      "state": "UP"
+      "appId": "com.icici.digitalrupee",
+      "category": "retail"
     },
     {
-      "appId": "com.rj.agristack.operatorapp",
-      "category": "operator",
-      "state": "RJ"
+      "appId": "org.npci.erupeeKOTAK",
+      "category": "retail"
     },
     {
-      "appId": "com.hr.agristack.operatorapp",
-      "category": "operator",
-      "state": "HR"
+      "appId": "com.boi.erupee.prod",
+      "category": "retail"
     },
     {
-      "appId": "com.mp.agristack.operatorapp",
-      "category": "operator",
-      "state": "MP"
+      "appId": "com.pnb.cbdc",
+      "category": "retail"
     },
     {
-      "appId": "com.amnex.agristack",
-      "category": "dcs",
-      "state": "UP"
+      "appId": "org.npci.erupeeINDIAN",
+      "category": "retail"
     },
     {
-      "appId": "com.assam.agristack",
-      "category": "dcs",
-      "state": "AS"
+      "appId": "com.uco.cbdc",
+      "category": "retail"
     },
     {
-      "appId": "com.gujarat.agristack",
-      "category": "dcs",
-      "state": "GJ"
+      "appId": "in.sarvatra.erupeeINDUSIND",
+      "category": "retail"
     },
     {
-      "appId": "com.telangana.agristack",
-      "category": "dcs",
-      "state": "TL"
+      "appId": "org.npci.erupeeIDFC",
+      "category": "retail"
     },
     {
-      "appId": "com.hr.agristack",
-      "category": "dcs",
-      "state": "HR"
+      "appId": "org.npci.erupeeFEDERAL",
+      "category": "retail"
     },
     {
-      "appId": "com.mhdcs.agristack",
-      "category": "dcs",
-      "state": "MH"
+      "appId": "com.ktkbank.digitalrupee",
+      "category": "retail"
     },
     {
-      "appId": "org.tnega.payiraaivu",
-      "category": "dcs",
-      "state": "TN"
+      "appId": "com.mahabank.digitalrupee",
+      "category": "retail"
     },
     {
-      "appId": "io.sc.eppCordova",
-      "category": "dcs",
-      "state": "MH"
+      "appId": "com.olive.canaramerchant",
+      "category": "merchant"
     },
     {
-      "appId": "com.csk.farmer23_24.cropsurvey",
-      "category": "dcs",
-      "state": "KA"
+      "appId": "com.olive.axismerchant",
+      "category": "merchant"
     },
     {
-      "appId": "gov.agristack.app",
-      "category": "platform",
-      "state": "National"
+      "appId": "org.erupeeUBI.merchant",
+      "category": "merchant"
     },
     {
-      "appId": "com.agristack.fsas",
-      "category": "platform",
-      "state": "National"
+      "appId": "org.npci.indianbank.erupeeMERCHANT",
+      "category": "merchant"
     },
     {
-      "appId": "com.vistaar.gov.in",
-      "category": "platform",
-      "state": "National"
+      "appId": "com.federal.erupee",
+      "category": "merchant"
     },
     {
-      "appId": "com.nic.project.pmkisan",
-      "category": "adjacent",
-      "state": "National"
+      "appId": "com.pnb.cbdcmerchant",
+      "category": "merchant"
     },
     {
-      "appId": "in.gov.enam",
-      "category": "adjacent",
-      "state": "National"
-    },
-    {
-      "appId": "in.farmguide.farmerapp.central",
-      "category": "adjacent",
-      "state": "National"
-    },
-    {
-      "appId": "com.agri.krishimapper",
-      "category": "adjacent",
-      "state": "National"
+      "appId": "org.olive.cbdcloan",
+      "category": "loan"
     }
   ]
 }

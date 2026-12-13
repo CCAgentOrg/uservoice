@@ -1,8 +1,11 @@
 import { useState, useEffect, useMemo } from "react";
-import { Search, ArrowUpDown, Star, Smartphone, Download, MessageSquare, ExternalLink } from "lucide-react";
+import { Search, ArrowUpDown, Star, Smartphone, Download, MessageSquare, ExternalLink, Copy, Check } from "lucide-react";
 import { Link } from "react-router-dom";
 import React from "react";
 import { APP_TITLE, DATA_URL, theme, categoryColor, prettifyCategory } from "../config";
+// Demo instances are data (config/demo-prompts.json): title, blurb and the
+// 1-click agent prompt that recreates the demo from this generic engine.
+import demoPrompts from "../../config/demo-prompts.json";
 
 function formatInstalls(n) {
   if (!n || n === 0) return "—";
@@ -34,6 +37,22 @@ export default function Dashboard() {
   const [sortDir, setSortDir] = useState("desc");
   const [catFilter, setCatFilter] = useState("all");
   const [expandedRows, setExpandedRows] = useState(new Set());
+  const [copiedId, setCopiedId] = useState(null);
+
+  const copyPrompt = async (entry) => {
+    try {
+      await navigator.clipboard.writeText(entry.prompt);
+    } catch {
+      const ta = document.createElement("textarea");
+      ta.value = entry.prompt;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      ta.remove();
+    }
+    setCopiedId(entry.id);
+    setTimeout(() => setCopiedId(null), 2000);
+  };
 
   useEffect(() => {
     fetch(DATA_URL)
@@ -92,6 +111,16 @@ export default function Dashboard() {
   const totalInstalls = useMemo(() => apps.reduce((s, a) => s + (a.maxInstalls || 0), 0), [apps]);
   const totalReviews = useMemo(() => apps.reduce((s, a) => s + (a.reviews?.length || 0), 0), [apps]);
 
+  // Provenance for the active snapshot: reviews are a fetched sample, so we
+  // show how fresh it is (newest review date) rather than implying live totals.
+  const newestReviewDate = useMemo(() => {
+    let newest = null;
+    for (const a of apps) for (const r of a.reviews || []) {
+      if (r.date && (!newest || r.date > newest)) newest = r.date;
+    }
+    return newest ? new Date(newest).toLocaleDateString("en-IN", { year: "numeric", month: "short", day: "numeric" }) : null;
+  }, [apps]);
+
   if (loading) return (
     <main className="min-h-screen flex items-center justify-center" style={{ background: theme.bg, color: theme.fg }}>
       <div className="animate-pulse flex items-center gap-3 text-lg">Loading...</div>
@@ -111,6 +140,11 @@ export default function Dashboard() {
             <Link to="/reviews" className="text-xs hover:underline px-3 py-1 rounded-full" style={{ background: theme.card, color: theme.accent, border: "1px solid rgba(255,255,255,0.06)" }}>
               Browse reviews →
             </Link>
+          </p>
+          <p className="mt-2 text-[11px]" style={{ color: theme.muted }}>
+            Reviews as posted on Google Play, fetched into a static snapshot
+            {newestReviewDate && <> · newest review {newestReviewDate}</>}
+            {" "}· counts above are the fetched sample; per-app rating totals are in the table.
           </p>
         </div>
 
@@ -235,6 +269,37 @@ export default function Dashboard() {
             </div>
           )}
         </div>
+
+        {demoPrompts?.length > 0 && (
+          <section className="mt-10">
+            <h2 className="text-lg font-semibold">Demo instances</h2>
+            <p className="mt-1 text-xs" style={{ color: theme.muted }}>
+              This dashboard is the generic UserVoice engine; demos are presets (config only).
+              Copy a prompt and paste it into your agent to recreate that demo.
+            </p>
+            <div className="mt-4 grid gap-3 md:grid-cols-2">
+              {demoPrompts.map((d) => (
+                <div key={d.id} className="rounded-xl border p-4" style={{ borderColor: "rgba(255,255,255,0.06)", background: theme.card }}>
+                  <div className="flex items-start justify-between gap-3">
+                    <div>
+                      <h3 className="text-sm font-semibold">{d.title}</h3>
+                      <p className="mt-0.5 text-[11px]" style={{ color: theme.muted }}>{d.meta}</p>
+                    </div>
+                    <button
+                      onClick={() => copyPrompt(d)}
+                      className="flex shrink-0 items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-medium transition-transform hover:scale-105"
+                      style={{ background: copiedId === d.id ? "#4ade80" : theme.accent, color: "#10100f" }}
+                    >
+                      {copiedId === d.id ? <Check size={13} /> : <Copy size={13} />}
+                      {copiedId === d.id ? "Copied" : "Copy prompt"}
+                    </button>
+                  </div>
+                  <p className="mt-2 text-xs leading-relaxed" style={{ color: theme.muted }}>{d.blurb}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
       </div>
     </main>
   );
