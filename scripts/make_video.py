@@ -217,10 +217,17 @@ def extend_music(src, dest, total, crossfade=2.0):
             prev = f"[x{i}]"
         chain.append(f"{prev}atrim=0:{total},asetpts=PTS-STARTPTS,{loud}[a]")
         filt = ";".join(chain)
+    # Re-generating from the committed bed itself (src == dest) must go
+    # via a temp file: ffmpeg refuses the same path for input and output.
+    out_file = dest
+    if src.resolve() == dest.resolve():
+        out_file = dest.with_name(dest.name + ".tmp.mp3")
     cmd = ["ffmpeg", "-y", "-v", "error", "-i", str(src),
            "-filter_complex", filt, "-map", "[a]",
-           "-c:a", "libmp3lame", "-b:a", "128k", str(dest)]
+           "-c:a", "libmp3lame", "-b:a", "128k", str(out_file)]
     subprocess.run(cmd, check=True)
+    if out_file != dest:
+        os.replace(out_file, dest)
     return "assets/bgm/music-bed.mp3"
 
 

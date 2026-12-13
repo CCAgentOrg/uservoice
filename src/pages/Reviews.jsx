@@ -44,7 +44,7 @@ function buildCommentPool(apps) {
   return all;
 }
 
-function ReviewCard({ review, fade, onPrev, onNext, onPause, paused, total, idx, onShuffle, backTo = "/dashboard" }) {
+function ReviewCard({ review, fade, onPrev, onNext, onPause, paused, total, idx, onShuffle, backTo = "/dashboard", listTo = "/reviews-list" }) {
   const stars = Math.round(review.score);
   const dateStr = review.date ? new Date(review.date).toLocaleDateString("en-IN", { year: "numeric", month: "short", day: "numeric" }) : "";
   return (
@@ -54,7 +54,10 @@ function ReviewCard({ review, fade, onPrev, onNext, onPause, paused, total, idx,
         opacity: fade ? 0 : 1, transition: `opacity ${TRANSITION_DURATION}ms ease-in-out`, color: theme.fg
       }}>
       <div className="w-full max-w-3xl flex items-center justify-between mb-8">
-        <Link to={backTo} className="text-xs hover:underline" style={{ color: theme.muted }}>← App Dashboard</Link>
+        <span className="flex gap-4">
+          <Link to={backTo} className="text-xs hover:underline" style={{ color: theme.muted }}>← App Dashboard</Link>
+          <Link to={listTo} className="text-xs hover:underline" style={{ color: theme.muted }}>Reviews list</Link>
+        </span>
         <span className="text-xs font-mono" style={{ color: theme.muted }}>{idx + 1} / {total}</span>
       </div>
 
@@ -128,6 +131,7 @@ export default function Reviews() {
   // Per-list route (/<listId>/reviews) wins; ?list= is the legacy form.
   // The pool is built only from that list's data file — never merged.
   const listId = routeListId || searchParams.get("list");
+  const appFilter = searchParams.get("app") || null;
   useEffect(() => {
     let alive = true;
     (async () => {
@@ -136,14 +140,15 @@ export default function Reviews() {
         const entry = pickDashboard(manifest, listId);
         const data = await fetchApps(entry);
         if (!alive) return;
-        const p = buildCommentPool(data);
+        const poolAll = buildCommentPool(data);
+        const p = appFilter ? poolAll.filter((x) => x.appId === appFilter) : poolAll;
         setPool(p);
         poolRef.current = p;
       } catch { /* fall through to empty state */ }
       if (alive) setLoading(false);
     })();
     return () => { alive = false; };
-  }, [listId]);
+  }, [listId, appFilter]);
 
   // Start timer whenever paused or pool changes
   useEffect(() => {
@@ -218,6 +223,7 @@ export default function Reviews() {
       onPause={togglePause} paused={paused}
       total={pool.length} idx={currentIdx} onShuffle={shuffle}
       backTo={listId ? `/${listId}/dashboard` : "/dashboard"}
+      listTo={`${listId ? `/${listId}/reviews` : "/reviews-list"}${appFilter ? `?app=${appFilter}` : ""}`}
     />
   );
 }

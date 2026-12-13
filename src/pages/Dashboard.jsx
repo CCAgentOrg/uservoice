@@ -4,6 +4,7 @@ import { Link, useParams, useSearchParams } from "react-router-dom";
 import React from "react";
 import { APP_TITLE, theme, categoryColor, prettifyCategory } from "../config";
 import { fetchApps, fetchManifest, pickDashboard } from "../data";
+import { prettyDate, summarizeApp, summarizeApps } from "../summary";
 // Demo instances are data (config/demo-prompts.json): title, blurb and the
 // 1-click agent prompt that recreates the demo from this generic engine.
 import demoPrompts from "../../config/demo-prompts.json";
@@ -39,7 +40,13 @@ export default function Dashboard() {
   const [sortKey, setSortKey] = useState("installs");
   const [sortDir, setSortDir] = useState("desc");
   const [catFilter, setCatFilter] = useState("all");
-  const [expandedRows, setExpandedRows] = useState(new Set());
+  const [searchParams] = useSearchParams();
+  const { listId: routeListId } = useParams();
+  // Deep link /<list>/dashboard?app=<appId> opens that app's summary.
+  const [expandedRows, setExpandedRows] = useState(() => {
+    const a = searchParams.get("app");
+    return a ? new Set([a]) : new Set();
+  });
   const [copiedId, setCopiedId] = useState(null);
 
   const copyPrompt = async (entry) => {
@@ -58,11 +65,9 @@ export default function Dashboard() {
   };
 
   // Multi-dashboard instances: dashboards.json lists the available
-  // dashboards; ?list=<id> selects one (see src/data.js). No manifest
-  // (legacy single-file deploy) falls back to apps.json via a synthetic
-  // default entry.
-  const [searchParams] = useSearchParams();
-  const { listId: routeListId } = useParams();
+  // dashboards; /<listId>/dashboard (or legacy ?list=<id>) selects one
+  // (see src/data.js). No manifest (legacy single-file deploy) falls
+  // back to apps.json via a synthetic default entry.
   // Per-list route (/<listId>/dashboard) wins; ?list= is the legacy form.
   const listId = routeListId || searchParams.get("list");
   const [dashboards, setDashboards] = useState([]);
@@ -146,6 +151,10 @@ export default function Dashboard() {
     return newest ? new Date(newest).toLocaleDateString("en-IN", { year: "numeric", month: "short", day: "numeric" }) : null;
   }, [apps]);
 
+  // List-level summary for the active list only (never merged across lists).
+  const listSummary = useMemo(() => summarizeApps(apps), [apps]);
+  const listBase = activeEntry?.id && activeEntry.id !== "default" ? `/${activeEntry.id}` : "";
+
   if (loading) return (
     <main className="min-h-screen flex items-center justify-center" style={{ background: theme.bg, color: theme.fg }}>
       <div className="animate-pulse flex items-center gap-3 text-lg">Loading...</div>
@@ -162,8 +171,11 @@ export default function Dashboard() {
           </h1>
           <p className="mt-1 flex items-center gap-3" style={{ color: theme.muted }}>
             <span>{apps.length} apps · {totalInstalls >= 10000000 ? (totalInstalls/10000000).toFixed(1) + " Cr+" : (totalInstalls/100000).toFixed(1) + " L+"} combined installs · {totalReviews.toLocaleString()} play store reviews</span>
-            <Link to={activeEntry?.id && activeEntry.id !== "default" ? `/${activeEntry.id}/reviews` : "/reviews"} className="text-xs hover:underline px-3 py-1 rounded-full" style={{ background: theme.card, color: theme.accent, border: "1px solid rgba(255,255,255,0.06)" }}>
+            <Link to={listBase ? `${listBase}/reviews` : "/reviews-list"} className="text-xs hover:underline px-3 py-1 rounded-full" style={{ background: theme.card, color: theme.accent, border: "1px solid rgba(255,255,255,0.06)" }}>
               Browse reviews →
+            </Link>
+            <Link to={`${listBase}/watch`} className="text-xs hover:underline px-3 py-1 rounded-full" style={{ background: theme.card, color: theme.muted, border: "1px solid rgba(255,255,255,0.06)" }}>
+              ▶ Watch (TV)
             </Link>
             {dashboards.length > 1 && (
               <Link to="/lists" className="text-xs hover:underline px-3 py-1 rounded-full" style={{ background: theme.card, color: theme.muted, border: "1px solid rgba(255,255,255,0.06)" }}>
@@ -198,6 +210,47 @@ export default function Dashboard() {
             </div>
           )}
         </div>
+
+        <section className="rounded-xl border px-4 py-4 mb-5" style={{ borderColor: "rgba(255,255,255,0.06)", background: theme.card }} aria-label="List summary">
+          <div className="flex flex-wrap gap-x-10 gap-y-3 items-end">
+            <div>
+              <div className="text-2xl font-bold" style={{ color: theme.accent }}>{listSummary.weightedScore ? listSummary.weightedScore.toFixed(2) + "★" : "—"}</div>
+              <div className="text-[11px]" style={{ color: theme.muted }}>weighted rating (by rating totals)</div>
+            </div>
+            <div>
+              <div className="text-2xl font-bold">{listSummary.totalRatings.toLocaleString()}</div>
+              <div className="text-[11px]" style={{ color: theme.muted }}>total ratings (store metadata)</div>
+            </div>
+            <div>
+              <div className="text-2xl font-bold">{listSummary.reviewCount.toLocaleString()}</div>
+              <div className="text-[11px]" style={{ color: theme.muted }}>fetched reviews in this list</div>
+            </div>
+            <div>
+              <div className="text-sm">{prettyDate(listSummary.oldest)} → {prettyDate(listSummary.newest)}</div>
+              <div className="text-[11px]" style={{ color: theme.muted }}>fetched review date range</div>
+            </div>
+          </div>
+          <div className="mt-4 flex flex-wrap gap-x-8 gap-y-2 items-center">
+            {[5, 4, 3, 2, 1].map((s) => {
+              const n = listSummary.dist[s] || 0;
+              const pct = listSummary.reviewCount ? Math.round((n / listSummary.reviewCount) * 100) : 0;
+              return (
+                <span key={s} className="flex items-center gap-2 text-[11px]" style={{ color: theme.muted }}>
+                  {s}★
+                  <span className="inline-block h-2 rounded-full overflow-hidden" style={{ width: 90, background: "rgba(255,255,255,0.08)" }}>
+                    <span className="block h-full" style={{ width: `${pct}%`, background: theme.accent }} />
+                  </span>
+                  {pct}%
+                </span>
+              );
+            })}
+            {listSummary.themes.length > 0 && (
+              <span className="text-[11px]" style={{ color: theme.muted }}>
+                Top 1–2★ themes: {listSummary.themes.map((t) => `${t.label} (${t.count})`).join(" · ")}
+              </span>
+            )}
+          </div>
+        </section>
 
         <div className="flex flex-wrap gap-3 mb-4 items-center">
           <div className="relative flex-1 min-w-[200px] max-w-md">
@@ -245,6 +298,7 @@ export default function Dashboard() {
                 {filtered.map((app) => {
                   const catColor = categoryColor(app.category, categories.indexOf(app.category));
                   const reviewCount = app.reviews?.length || 0;
+                  const appSummary = summarizeApp(app);
                   const encLabel = app.dataEncrypted === false ? "❌" : app.dataEncrypted === true ? "✅" : "—";
                   return (
                     <React.Fragment key={app.appId}>
@@ -290,6 +344,33 @@ export default function Dashboard() {
                                 <span className="block uppercase tracking-wider text-[10px] mb-1" style={{ color: theme.muted }}>Content Rating</span>
                                 <span>{app.contentRating || "—"}</span>
                               </div>
+                              <div className="col-span-2 md:col-span-2">
+                                <span className="block uppercase tracking-wider text-[10px] mb-1" style={{ color: theme.muted }}>Fetched reviews summary</span>
+                                <span>
+                                  {appSummary.reviewCount.toLocaleString()} reviews · avg {appSummary.avgScore ? appSummary.avgScore.toFixed(1) + "★" : "—"}
+                                  {" · "}{prettyDate(appSummary.oldest)} → {prettyDate(appSummary.newest)}
+                                </span>
+                                <span className="mt-1.5 flex flex-wrap gap-x-3 gap-y-1">
+                                  {[5, 4, 3, 2, 1].map((s) => {
+                                    const n = appSummary.dist[s] || 0;
+                                    const pct = appSummary.reviewCount ? Math.round((n / appSummary.reviewCount) * 100) : 0;
+                                    return (
+                                      <span key={s} className="flex items-center gap-1.5" style={{ color: theme.muted }}>
+                                        {s}★
+                                        <span className="inline-block h-1.5 rounded-full overflow-hidden" style={{ width: 56, background: "rgba(255,255,255,0.08)" }}>
+                                          <span className="block h-full" style={{ width: `${pct}%`, background: theme.accent }} />
+                                        </span>
+                                        {pct}%
+                                      </span>
+                                    );
+                                  })}
+                                </span>
+                                {appSummary.themes.length > 0 && (
+                                  <span className="mt-1 block" style={{ color: theme.muted }}>
+                                    Top 1–2★ themes: {appSummary.themes.map((t) => `${t.label} (${t.count})`).join(" · ")}
+                                  </span>
+                                )}
+                              </div>
                               <div className="col-span-2 md:col-span-4 flex gap-4">
                                 {app.url && (
                                   <a href={app.url} target="_blank" rel="noopener noreferrer"
@@ -303,6 +384,14 @@ export default function Dashboard() {
                                     <ExternalLink size={12} /> Privacy Policy
                                   </a>
                                 )}
+                                <Link to={`${listBase ? `${listBase}/reviews` : "/reviews-list"}?app=${app.appId}`}
+                                  className="flex items-center gap-1 hover:underline" style={{ color: theme.accent }}>
+                                  Reviews list for this app →
+                                </Link>
+                                <Link to={`${listBase}/watch?app=${app.appId}`}
+                                  className="flex items-center gap-1 hover:underline" style={{ color: theme.accent }}>
+                                  ▶ Watch this app
+                                </Link>
                               </div>
                             </div>
                           </td>

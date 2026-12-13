@@ -100,14 +100,18 @@ python3 scripts/fetch_reviews.py --instance config/instance.json --all-reviews
 
 Apps and reviews are **per list**: each list loads only its own data file,
 never merged. The site reads the manifest and gives every list its own
-views — `#/<listId>/dashboard` (that list's app directory) and
-`#/<listId>/reviews` (that list's rotator) — plus a `#/lists` landing page
+views — `#/<listId>/dashboard` (that list's apps, with list-level summary
+and per-app summaries in each expanded row), `#/<listId>/reviews` (that
+list's reviews **list** page: search, app/score filters, sorting), and
+`#/<listId>/watch` (that list's TV rotator) — plus a `#/lists` landing page
 with one card per list. The root URL redirects to `#/lists`. Legacy
-`#/dashboard` / `#/reviews` (optionally `?list=<id>`) keep working. Without
-a manifest the site falls back to the single `apps.json`/`VITE_DATA_URL`
-file, so single-preset deploys are unchanged. `scripts/publish.sh --fetch`
-uses instance mode automatically when `config/instance.json` exists.
-Videos are per-list too: `make_video.py --data public/data/<listId>.json`.
+`#/dashboard` / `#/reviews-list` / `#/reviews`(=Watch) / `#/watch`
+(optionally `?list=<id>`, and `?app=<appId>` to scope to one app) keep
+working. Without a manifest the site falls back to the single
+`apps.json`/`VITE_DATA_URL` file, so single-preset deploys are unchanged.
+`scripts/publish.sh --fetch` uses instance mode automatically when
+`config/instance.json` exists. Videos are per-list too, one HyperFrames
+film per list: `make_video.py --data public/data/<listId>.json`.
 
 ### Optional configuration (`src/config.js` / env)
 

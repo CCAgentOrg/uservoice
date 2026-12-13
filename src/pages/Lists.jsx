@@ -64,10 +64,15 @@ export default function Lists() {
                     style={{ background: theme.accent, color: "#10100f" }}>
                     View apps →
                   </Link>
-                  <Link to={`${base}/reviews`}
+                  <Link to={base ? `${base}/reviews` : "/reviews-list"}
                     className="px-3 py-1.5 rounded-full text-xs font-medium hover:opacity-90"
                     style={{ background: "rgba(255,255,255,0.06)", color: theme.fg }}>
-                    Watch reviews →
+                    Reviews list →
+                  </Link>
+                  <Link to={`${base}/watch`}
+                    className="px-3 py-1.5 rounded-full text-xs font-medium hover:opacity-90"
+                    style={{ background: "rgba(255,255,255,0.06)", color: theme.fg }}>
+                    ▶ Watch
                   </Link>
                 </div>
               </div>

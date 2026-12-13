@@ -45,8 +45,10 @@ the exported data (G7 demos, Roadmap), not by a backend inside this repo.
   `config/instance.json` + `fetch_reviews.py --instance …` publish a
   `public/dashboards.json` manifest with one data file per dashboard
   (`public/data/<id>.json`). Apps and reviews are per-list — never merged:
-  each list owns its views (`#/<listId>/dashboard`, `#/<listId>/reviews`,
+  each list owns its views (`#/<listId>/dashboard` with list- and per-app
+  summaries, `#/<listId>/reviews` list page, `#/<listId>/watch` TV rotator,
   linked from a `#/lists` landing page; legacy `?list=<id>` still works).
+  Videos are generated per list from that list's data file.
   The CashlessConsumer instance ships eRupee Voice + AePS Voice.
 - Directory view: search, category filter, sortable columns (name, installs,
   rating, review count, state/region), expandable per-app detail.
