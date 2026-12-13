@@ -1,6 +1,6 @@
 import { useState, useEffect, useMemo } from "react";
 import { Search, ArrowUpDown, Star, Smartphone, Download, MessageSquare, ExternalLink, Copy, Check } from "lucide-react";
-import { Link, useSearchParams } from "react-router-dom";
+import { Link, useParams, useSearchParams } from "react-router-dom";
 import React from "react";
 import { APP_TITLE, theme, categoryColor, prettifyCategory } from "../config";
 import { fetchApps, fetchManifest, pickDashboard } from "../data";
@@ -61,8 +61,10 @@ export default function Dashboard() {
   // dashboards; ?list=<id> selects one (see src/data.js). No manifest
   // (legacy single-file deploy) falls back to apps.json via a synthetic
   // default entry.
-  const [searchParams, setSearchParams] = useSearchParams();
-  const listId = searchParams.get("list");
+  const [searchParams] = useSearchParams();
+  const { listId: routeListId } = useParams();
+  // Per-list route (/<listId>/dashboard) wins; ?list= is the legacy form.
+  const listId = routeListId || searchParams.get("list");
   const [dashboards, setDashboards] = useState([]);
   useEffect(() => {
     let alive = true;
@@ -81,11 +83,8 @@ export default function Dashboard() {
   }, [activeEntry, activeKey]);
   const loading = loadedFor !== activeKey;
 
-  const selectDashboard = (id) => {
-    const next = new URLSearchParams(searchParams);
-    next.set("list", id);
-    setSearchParams(next);
-  };
+  // Apps/reviews are per list: data loads only for the active entry
+  // (activeEntry/listId above), never merged across lists.
 
   const toggleSort = (key) => {
     if (sortKey === key) setSortDir(d => d === "asc" ? "desc" : "asc");
@@ -163,9 +162,14 @@ export default function Dashboard() {
           </h1>
           <p className="mt-1 flex items-center gap-3" style={{ color: theme.muted }}>
             <span>{apps.length} apps · {totalInstalls >= 10000000 ? (totalInstalls/10000000).toFixed(1) + " Cr+" : (totalInstalls/100000).toFixed(1) + " L+"} combined installs · {totalReviews.toLocaleString()} play store reviews</span>
-            <Link to={`/reviews${activeEntry?.id && activeEntry.id !== "default" ? `?list=${activeEntry.id}` : ""}`} className="text-xs hover:underline px-3 py-1 rounded-full" style={{ background: theme.card, color: theme.accent, border: "1px solid rgba(255,255,255,0.06)" }}>
+            <Link to={activeEntry?.id && activeEntry.id !== "default" ? `/${activeEntry.id}/reviews` : "/reviews"} className="text-xs hover:underline px-3 py-1 rounded-full" style={{ background: theme.card, color: theme.accent, border: "1px solid rgba(255,255,255,0.06)" }}>
               Browse reviews →
             </Link>
+            {dashboards.length > 1 && (
+              <Link to="/lists" className="text-xs hover:underline px-3 py-1 rounded-full" style={{ background: theme.card, color: theme.muted, border: "1px solid rgba(255,255,255,0.06)" }}>
+                All lists
+              </Link>
+            )}
           </p>
           <p className="mt-2 text-[11px]" style={{ color: theme.muted }}>
             Reviews as posted on Google Play, fetched into a static snapshot
@@ -181,8 +185,7 @@ export default function Dashboard() {
           {dashboards.length > 1 && (
             <div className="mt-4 flex flex-wrap gap-1.5" role="tablist" aria-label="Dashboards">
               {dashboards.map((d) => (
-                <button key={d.id} role="tab" aria-selected={d.id === activeEntry?.id}
-                  onClick={() => selectDashboard(d.id)}
+                <Link key={d.id} to={`/${d.id}/dashboard`} role="tab" aria-selected={d.id === activeEntry?.id}
                   className="px-3 py-1.5 rounded-lg text-xs font-medium transition-all"
                   style={{
                     background: d.id === activeEntry?.id ? theme.accent : theme.card,
@@ -190,7 +193,7 @@ export default function Dashboard() {
                     border: "1px solid rgba(255,255,255,0.06)",
                   }}>
                   {d.title}
-                </button>
+                </Link>
               ))}
             </div>
           )}

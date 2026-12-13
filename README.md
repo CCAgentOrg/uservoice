@@ -98,11 +98,16 @@ python3 scripts/fetch_reviews.py --instance config/instance.json --all-reviews
 #   + public/apps.json mirrored from the first dashboard (legacy compat)
 ```
 
-The site reads the manifest, shows a dashboard selector, and carries the
-selection in `?list=<id>` (directory → rotator links preserve it). Without
-a manifest it falls back to the single `apps.json`/`VITE_DATA_URL` file,
-so single-preset deploys are unchanged. `scripts/publish.sh --fetch` uses
-instance mode automatically when `config/instance.json` exists.
+Apps and reviews are **per list**: each list loads only its own data file,
+never merged. The site reads the manifest and gives every list its own
+views — `#/<listId>/dashboard` (that list's app directory) and
+`#/<listId>/reviews` (that list's rotator) — plus a `#/lists` landing page
+with one card per list. The root URL redirects to `#/lists`. Legacy
+`#/dashboard` / `#/reviews` (optionally `?list=<id>`) keep working. Without
+a manifest the site falls back to the single `apps.json`/`VITE_DATA_URL`
+file, so single-preset deploys are unchanged. `scripts/publish.sh --fetch`
+uses instance mode automatically when `config/instance.json` exists.
+Videos are per-list too: `make_video.py --data public/data/<listId>.json`.
 
 ### Optional configuration (`src/config.js` / env)
 

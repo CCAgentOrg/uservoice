@@ -44,7 +44,9 @@ the exported data (G7 demos, Roadmap), not by a backend inside this repo.
 - One deployed *instance* can host multiple dashboards (lists/views):
   `config/instance.json` + `fetch_reviews.py --instance …` publish a
   `public/dashboards.json` manifest with one data file per dashboard
-  (`public/data/<id>.json`); the UI switches between them via `?list=<id>`.
+  (`public/data/<id>.json`). Apps and reviews are per-list — never merged:
+  each list owns its views (`#/<listId>/dashboard`, `#/<listId>/reviews`,
+  linked from a `#/lists` landing page; legacy `?list=<id>` still works).
   The CashlessConsumer instance ships eRupee Voice + AePS Voice.
 - Directory view: search, category filter, sortable columns (name, installs,
   rating, review count, state/region), expandable per-app detail.

@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 import { Play, Pause, SkipBack, SkipForward, Shuffle, Star, Quote } from "lucide-react";
-import { Link, useSearchParams } from "react-router-dom";
+import { Link, useParams, useSearchParams } from "react-router-dom";
 import { theme } from "../config";
 import { fetchApps, fetchManifest, pickDashboard } from "../data";
 
@@ -124,7 +124,10 @@ export default function Reviews() {
   // Same dashboard selection as the directory page: ?list=<id> picks a
   // dashboard from the instance manifest (legacy single-file fallback).
   const [searchParams] = useSearchParams();
-  const listId = searchParams.get("list");
+  const { listId: routeListId } = useParams();
+  // Per-list route (/<listId>/reviews) wins; ?list= is the legacy form.
+  // The pool is built only from that list's data file — never merged.
+  const listId = routeListId || searchParams.get("list");
   useEffect(() => {
     let alive = true;
     (async () => {
@@ -214,7 +217,7 @@ export default function Reviews() {
       onPrev={() => rotate(-1)} onNext={() => rotate(1)}
       onPause={togglePause} paused={paused}
       total={pool.length} idx={currentIdx} onShuffle={shuffle}
-      backTo={`/dashboard${listId ? `?list=${listId}` : ""}`}
+      backTo={listId ? `/${listId}/dashboard` : "/dashboard"}
     />
   );
 }

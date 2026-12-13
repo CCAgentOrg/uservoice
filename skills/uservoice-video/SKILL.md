@@ -32,8 +32,12 @@ python3 scripts/make_video.py \
   --site-line "ccagentorg.github.io/uservoice" \
   --out video-projects/erupee-voice
 
-# Generic product film from the active preset:
+# Generic product film from the active preset (public/apps.json):
 python3 scripts/make_video.py --out video-projects/uservoice
+
+# Per-list film on a multi-dashboard instance (apps/reviews are per list):
+python3 scripts/make_video.py --data public/data/aeps.json \
+  --title "AePS Voice" --out video-projects/aeps-voice
 
 # Generate + render in one step (draft quality):
 python3 scripts/make_video.py --title "eRupee Voice" --render \
